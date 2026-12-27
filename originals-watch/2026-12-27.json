@@ -4592,7 +4592,44 @@
      "miss",
      "streak"
     ]
-   }
+   },
+   "dataShape": [
+    "editionId:number",
+    "format:string",
+    "game:string",
+    "payload.cities[]",
+    "payload.cities[].c2:string",
+    "payload.cities[].c3:string",
+    "payload.cities[].c4:string",
+    "payload.cities[].c5:string",
+    "payload.cities[].credit:string",
+    "payload.cities[].id:string",
+    "payload.cities[].labelLat:number",
+    "payload.cities[].labelLng:number",
+    "payload.cities[].lat:number",
+    "payload.cities[].lng:number",
+    "payload.cities[].name:string",
+    "payload.cities[].orangeText:string",
+    "payload.cities[].p2:string",
+    "payload.cities[].p3:string",
+    "payload.cities[].p4:string",
+    "payload.cities[].p5:string",
+    "payload.cities[].showTriviaPicture:string",
+    "payload.cities[].sources[]",
+    "payload.cities[].sources[]:string",
+    "payload.cities[].title:string",
+    "payload.cities[].trivia:string",
+    "payload.readOrder[]",
+    "payload.readOrder[]:string",
+    "payload.scoring._comment:string",
+    "payload.scoring.roundScoring.continentFloor:number",
+    "payload.scoring.roundScoring.countryFloor:number",
+    "payload.scoring.roundScoring.scoreCap:number",
+    "payload.scoring.updated:string",
+    "payload.scoring.version:number",
+    "sourceDate:string",
+    "sourceUrl:string"
+   ]
   },
   "fermi": {
    "scripts": [
