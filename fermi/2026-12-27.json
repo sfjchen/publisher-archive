@@ -1,0 +1,32 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "fermi",
+  "editionId": 154,
+  "sourceDate": "2026-12-27",
+  "sourceUrl": "https://fermi.gg/",
+  "payload": {
+    "rounds": [
+      {
+        "id": "q807",
+        "prompt": "If 50 Cent were paid his own weight in 50 cent euro coins, how much money would he get?",
+        "unit": "euros",
+        "answer": 6100,
+        "source": "European Commission; 50 Cent (Jan 2024)"
+      },
+      {
+        "id": "q812",
+        "prompt": "How many of the world's largest cruise ship, Icon of the Seas, would it take to carry the whole population of Iceland?",
+        "unit": "ships",
+        "answer": 53,
+        "source": "Statistics Iceland; CruiseMapper"
+      },
+      {
+        "id": "q821",
+        "prompt": "In the last season of Friends, the six stars were paid $1 million each per episode. Added together, how much did they make per word they spoke?",
+        "unit": "dollars",
+        "answer": 2500,
+        "source": "Emory NLP Friends transcripts, season 10"
+      }
+    ]
+  }
+}

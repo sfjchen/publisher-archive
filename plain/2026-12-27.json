@@ -1,0 +1,39 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "plain",
+  "editionId": 71,
+  "sourceDate": "2026-12-27",
+  "sourceUrl": "https://playplain.app/archive/71",
+  "payload": {
+    "rounds": [
+      {
+        "prompt": "How long is a football (soccer) match, without stoppage time?",
+        "reveal": "Round 1 · Sport by Numbers\nHow long is a football (soccer) match, without stoppage time?\nThe answer\n90 minutes\nThat's two halves of 45 minutes, with a break of up to 15 minutes between them."
+      },
+      {
+        "prompt": "In what year did World War II end?",
+        "reveal": "Round 2 · Famous Moments\nIn what year did World War II end?\nThe answer\n1945\nGermany surrendered in May, Japan on 2 September."
+      },
+      {
+        "prompt": "How many calories are in a medium apple?",
+        "reveal": "Round 3 · Everyday Numbers\nHow many calories are in a medium apple?\nThe answer\n95 kcal\nThat's an apple of about 182 g, eaten with its skin."
+      },
+      {
+        "prompt": "How tall is the CN Tower in Toronto?",
+        "reveal": "Round 4 · Landmarks by Numbers · Golden Round\nHow tall is the CN Tower in Toronto?\nThe answer\n553 m\nIt was the world's tallest freestanding structure for 32 years."
+      },
+      {
+        "prompt": "How many time zones do the 50 US states have?",
+        "reveal": "Round 5 · Planet & Space\nHow many time zones do the 50 US states have?\nThe answer\n6 time zones\nAdd territories like Guam and Puerto Rico, and US law counts nine."
+      },
+      {
+        "prompt": "How long does a chicken egg take to hatch?",
+        "reveal": "Round 6 · Everyday Numbers\nHow long does a chicken egg take to hatch?\nThe answer\n21 days\nMost duck eggs take a week longer."
+      },
+      {
+        "prompt": "What percentage of the world's smartphones run on Android?",
+        "reveal": "Round 7 · Everyday Numbers · Finale\nWhat percentage of the world's smartphones run on Android?\nThe answer\n72%\nThat's by use in November 2026. Nearly all the others are iPhones."
+      }
+    ]
+  }
+}

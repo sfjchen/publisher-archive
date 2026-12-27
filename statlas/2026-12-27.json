@@ -1,0 +1,383 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "statlas",
+  "editionId": 30,
+  "sourceDate": "2026-12-27",
+  "sourceUrl": "https://geographido.com/statlas",
+  "payload": {
+    "quizRamp": [
+      [
+        0.9,
+        0.91,
+        0.98
+      ],
+      [
+        0.73,
+        0.77,
+        0.98
+      ],
+      [
+        0.52,
+        0.58,
+        0.94
+      ],
+      [
+        0.27,
+        0.28,
+        0.7
+      ]
+    ],
+    "rounds": [
+      {
+        "answer": {
+          "id": "local-grows-cyperus-papyrus",
+          "name": "Where papyrus grows wild",
+          "definition": "Percentage of the land within 350 km in a botanical region where Cyperus papyrus is native. Places it was brought to do not count.",
+          "legend": [
+            "0%",
+            "100%"
+          ],
+          "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+          "licence": "CC BY 3.0",
+          "group": "plants"
+        },
+        "choices": [
+          {
+            "id": "lang-chibchan-languages",
+            "name": "Chibchan languages (one location each)",
+            "definition": "Glottolog marks each language at one location, however widely people use it. This map covers the Chibchan family of Central America and Colombia. Taller columns mean more distinct languages per 10,000 km², smoothed over about 120 km.",
+            "legend": [
+              "0 per 10,000 km²",
+              "0.56 per 10,000 km² or more"
+            ],
+            "source": "Glottolog",
+            "licence": "CC BY 4.0"
+          },
+          {
+            "id": "local-near-magnitude-9",
+            "name": "Distance to a magnitude 9 earthquake",
+            "definition": "Straight-line distance to the nearest magnitude 9 earthquake. The five earthquakes since 1900 of magnitude 9 or more, measured from where each one started.",
+            "legend": [
+              "0 km",
+              "8,900 km or more"
+            ],
+            "source": "US Geological Survey",
+            "licence": "",
+            "group": "distance"
+          },
+          {
+            "id": "local-grows-cyperus-papyrus",
+            "name": "Where papyrus grows wild",
+            "definition": "Percentage of the land within 350 km in a botanical region where Cyperus papyrus is native. Places it was brought to do not count.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          },
+          {
+            "id": "local-cropshare-sorghum",
+            "name": "Share of crops that are sorghum",
+            "definition": "Percentage of the harvested land that grows sorghum, 2020. Places where under 0.5% of the land is harvested stay flat.",
+            "legend": [
+              "0%",
+              "27% or more"
+            ],
+            "source": "CROPGRIDS (Tang et al. 2024)",
+            "licence": "CC BY 4.0",
+            "group": "earth"
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-diversity-erinaceidae",
+          "name": "Hedgehog and gymnure species",
+          "definition": "Number of species in Erinaceidae whose mapped ranges include this place. Excludes humans and marine mammals. Places without data stay flat.",
+          "legend": [
+            "0 species",
+            "2 species or more"
+          ],
+          "source": "Faurby et al., PHYLACINE 1.2",
+          "licence": "CC0",
+          "group": "wildlife",
+          "focus": {
+            "lat": 39.3,
+            "lon": 57.2
+          }
+        },
+        "choices": [
+          {
+            "id": "local-diversity-erinaceidae",
+            "name": "Hedgehog and gymnure species",
+            "definition": "Number of species in Erinaceidae whose mapped ranges include this place. Excludes humans and marine mammals. Places without data stay flat.",
+            "legend": [
+              "0 species",
+              "2 species or more"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 39.3,
+              "lon": 57.2
+            }
+          },
+          {
+            "id": "local-fire-speed",
+            "name": "Wildfire speed",
+            "definition": "Average of monthly values in quarter-degree cells during months with recorded fires over the 2003–2022 fire seasons. Small fires can go undetected. Places without data stay flat.",
+            "legend": [
+              "0 km/day",
+              "2.08 km/day or more"
+            ],
+            "source": "Andela et al., Global Fire Atlas, MODIS",
+            "licence": "CC BY 4.0",
+            "group": "earth"
+          },
+          {
+            "id": "local-near-hawaii",
+            "name": "Distance to the Hawaiian Islands",
+            "definition": "Straight-line distance to the Hawaiian Islands.",
+            "legend": [
+              "0 km",
+              "15,900 km or more"
+            ],
+            "source": "Natural Earth",
+            "licence": "public domain",
+            "group": "distance"
+          },
+          {
+            "id": "local-diversity-soricidae",
+            "name": "Shrew species",
+            "definition": "Number of species in Soricidae whose mapped ranges include this place. Excludes humans and marine mammals. Places without data stay flat.",
+            "legend": [
+              "0 species",
+              "11 species or more"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 52.8,
+              "lon": 34.1
+            }
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-countries-1000",
+          "name": "Countries within 1,000 km",
+          "definition": "How many countries and territories have land within 1,000 km, counting the one you are in. A few tiny ones are smaller than the globe’s grid.",
+          "legend": [
+            "0 countries",
+            "22 countries or more"
+          ],
+          "source": "Natural Earth and Wikidata",
+          "licence": "public domain",
+          "group": "earth"
+        },
+        "choices": [
+          {
+            "id": "local-range-gazella-subgutturosa",
+            "name": "Goitered gazelle range",
+            "definition": "Percentage of land within 350 km in the mapped range of Gazella subgutturosa. This measures range, not abundance.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 38.4,
+              "lon": 65.4
+            }
+          },
+          {
+            "id": "local-countries-1000",
+            "name": "Countries within 1,000 km",
+            "definition": "How many countries and territories have land within 1,000 km, counting the one you are in. A few tiny ones are smaller than the globe’s grid.",
+            "legend": [
+              "0 countries",
+              "22 countries or more"
+            ],
+            "source": "Natural Earth and Wikidata",
+            "licence": "public domain",
+            "group": "earth"
+          },
+          {
+            "id": "local-diversity-felidae",
+            "name": "Cat family species",
+            "definition": "Number of species in Felidae whose mapped ranges include this place. Excludes humans and marine mammals. Places without data stay flat.",
+            "legend": [
+              "0 species",
+              "7 species or more"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 24.8,
+              "lon": 7.3
+            }
+          },
+          {
+            "id": "local-plants-amaryllidaceae",
+            "name": "Onion and daffodil family species",
+            "definition": "How many species of the family Amaryllidaceae are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "78 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-diversity-suidae",
+          "name": "Wild pig species",
+          "definition": "Number of species in Suidae whose mapped ranges include this place. Excludes humans and marine mammals. Places without data stay flat.",
+          "legend": [
+            "0 species",
+            "2 species or more"
+          ],
+          "source": "Faurby et al., PHYLACINE 1.2",
+          "licence": "CC0",
+          "group": "wildlife",
+          "focus": {
+            "lat": 13.8,
+            "lon": 39.2
+          }
+        },
+        "choices": [
+          {
+            "id": "local-power-prectotcorr-sum-sep",
+            "name": "Rain and snow in September",
+            "definition": "Average precipitation in September. Based on 2001–2020 averages.",
+            "legend": [
+              "0.03 mm or less",
+              "242 mm or more"
+            ],
+            "source": "NASA POWER MERRA-2",
+            "licence": "NASA open data",
+            "group": "earth"
+          },
+          {
+            "id": "local-diversity-suidae",
+            "name": "Wild pig species",
+            "definition": "Number of species in Suidae whose mapped ranges include this place. Excludes humans and marine mammals. Places without data stay flat.",
+            "legend": [
+              "0 species",
+              "2 species or more"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 13.8,
+              "lon": 39.2
+            }
+          },
+          {
+            "id": "local-range-aonyx-capensis",
+            "name": "African clawless otter range",
+            "definition": "Percentage of land within 350 km in the mapped range of Aonyx capensis. This measures range, not abundance.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 4.9,
+              "lon": 18.8
+            }
+          },
+          {
+            "id": "local-suitable-sugarbeet",
+            "name": "Suitability for growing sugar beet",
+            "definition": "How well local conditions suit this crop according to the 2024 model. A high score does not mean the crop is grown here. Places without data stay flat.",
+            "legend": [
+              "0",
+              "1"
+            ],
+            "source": "Wang and Dong, Global crop suitability",
+            "licence": "CC BY 4.0",
+            "group": "earth"
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-biome-tropical-rainforest-and-moist-forest",
+          "name": "Tropical rainforest and moist forest biome",
+          "definition": "Percentage of the land within 120 km in the tropical and subtropical moist broadleaf forests biome. It is what would grow there naturally, including land that is farmed or built on now.",
+          "legend": [
+            "0%",
+            "100%"
+          ],
+          "source": "RESOLVE, Ecoregions 2017",
+          "licence": "CC BY 4.0",
+          "group": "earth"
+        },
+        "choices": [
+          {
+            "id": "local-biome-tropical-rainforest-and-moist-forest",
+            "name": "Tropical rainforest and moist forest biome",
+            "definition": "Percentage of the land within 120 km in the tropical and subtropical moist broadleaf forests biome. It is what would grow there naturally, including land that is farmed or built on now.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "RESOLVE, Ecoregions 2017",
+            "licence": "CC BY 4.0",
+            "group": "earth"
+          },
+          {
+            "id": "lang-pama-nyungan-languages",
+            "name": "Pama-Nyungan languages (one location each)",
+            "definition": "Glottolog marks each language at one location, however widely people use it. This map covers the Pama-Nyungan family of most of Aboriginal Australia. Taller columns mean more distinct languages per 10,000 km², smoothed over about 120 km.",
+            "legend": [
+              "0 per 10,000 km²",
+              "0.98 per 10,000 km² or more"
+            ],
+            "source": "Glottolog",
+            "licence": "CC BY 4.0"
+          },
+          {
+            "id": "local-plants-tulipa",
+            "name": "Wild tulip species",
+            "definition": "How many species of the genus Tulipa are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "26 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          },
+          {
+            "id": "local-near-half-hour",
+            "name": "Distance to a half-hour time zone",
+            "definition": "Straight-line distance to the nearest place whose clocks are 30 or 45 minutes off the full hour. Such as India, Iran and Newfoundland.",
+            "legend": [
+              "0 km",
+              "7,400 km or more"
+            ],
+            "source": "Time Zone Boundary Builder, OpenStreetMap",
+            "licence": "ODbL",
+            "group": "distance"
+          }
+        ]
+      }
+    ]
+  }
+}

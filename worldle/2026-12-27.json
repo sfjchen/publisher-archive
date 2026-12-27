@@ -1,0 +1,343 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "worldle",
+  "editionId": "2026-12-27",
+  "sourceDate": "2026-12-27",
+  "sourceUrl": "https://cdn-assets.teuteuf.fr/data/worldle/games/2026/2026-12-27.json",
+  "payload": {
+    "countryCode": "CN",
+    "landmarkData": {
+      "landmarkCode": 220,
+      "imageCode": 1
+    },
+    "factData": {
+      "generalFactCode": 2,
+      "historyFactCode": 1
+    },
+    "bonus": {
+      "neighbours": [
+        "AF",
+        "BT",
+        "IN",
+        "KP",
+        "KG",
+        "LA",
+        "MN",
+        "MM",
+        "NP",
+        "PK",
+        "RU",
+        "TJ",
+        "VN",
+        "MO",
+        "KZ",
+        "HK"
+      ],
+      "capital": {
+        "capitals": [
+          {
+            "index": 138,
+            "name": "Beijing",
+            "acceptedNames": [
+              "Beijing",
+              "Pequim",
+              "Peking",
+              "Pekín",
+              "Pékin",
+              "北京",
+              "Pekin"
+            ]
+          }
+        ],
+        "pinpoint": {
+          "rightIds": [
+            "right-138"
+          ],
+          "wrongIds": [
+            "wrong-0",
+            "wrong-1",
+            "wrong-2"
+          ]
+        }
+      },
+      "orientation": {
+        "fromCapitalName": "Beijing",
+        "toCountryCode": "MO",
+        "toCountryName": "Macau",
+        "toCapitalName": "Macau",
+        "targetBearingDeg": 189,
+        "targetDistanceKm": 1990
+      },
+      "flag": {
+        "choices": [
+          "BT",
+          "KZ",
+          "AF",
+          "IN",
+          "KG",
+          "LA",
+          "HK",
+          "CN"
+        ]
+      },
+      "trivia": {
+        "facts": {
+          "mode": "true",
+          "choices": [
+            "isMonarchy",
+            "isTerritory",
+            "hasUnescoSite",
+            "bottom20PopulationDensity"
+          ],
+          "answer": "hasUnescoSite"
+        },
+        "general": {
+          "question": "In China, the massive online shopping festival held each year on November 11 is known as _______.",
+          "choices": [
+            "Singles’ Day",
+            "Golden Week",
+            "Black Friday",
+            "Dragon Boat Festival"
+          ],
+          "answer": "Singles’ Day"
+        },
+        "history": {
+          "question": "The last imperial dynasty to rule China before the establishment of the republic in 1912 was the _______ dynasty.",
+          "choices": [
+            "Song",
+            "Qing",
+            "Han",
+            "Ming"
+          ],
+          "answer": "Qing"
+        }
+      },
+      "landmark": {
+        "landmarkCode": 220,
+        "imageCode": 1,
+        "name": "CCTV Headquarters",
+        "imageChoices": [
+          {
+            "landmarkCode": 1067,
+            "imageCode": 1,
+            "countryCode": "ET",
+            "name": "Lake Karum"
+          },
+          {
+            "landmarkCode": 220,
+            "imageCode": 1,
+            "countryCode": "CN",
+            "name": "CCTV Headquarters"
+          },
+          {
+            "landmarkCode": 289,
+            "imageCode": 1,
+            "countryCode": "DM",
+            "name": "Roseau Cathedral"
+          },
+          {
+            "landmarkCode": 531,
+            "imageCode": 1,
+            "countryCode": "TF",
+            "name": "Lake Armor"
+          }
+        ],
+        "nameChoices": [
+          {
+            "landmarkCode": 844,
+            "imageCode": 1,
+            "countryCode": "SN",
+            "name": "Great Mosque of Touba"
+          },
+          {
+            "landmarkCode": 590,
+            "imageCode": 2,
+            "countryCode": "LU",
+            "name": "Grand Ducal Palace"
+          },
+          {
+            "landmarkCode": 931,
+            "imageCode": 1,
+            "countryCode": "TH",
+            "name": "Wiang Kum Kam"
+          },
+          {
+            "landmarkCode": 41,
+            "imageCode": 1,
+            "countryCode": "AQ",
+            "name": "Elephant Island"
+          },
+          {
+            "landmarkCode": 3,
+            "imageCode": 2,
+            "countryCode": "AF",
+            "name": "Band-e Amir National Park"
+          },
+          {
+            "landmarkCode": 327,
+            "imageCode": 2,
+            "countryCode": "SZ",
+            "name": "Malolotja National Park"
+          },
+          {
+            "landmarkCode": 942,
+            "imageCode": 1,
+            "countryCode": "TK",
+            "name": "Nukunonu Church"
+          },
+          {
+            "landmarkCode": 220,
+            "imageCode": 1,
+            "countryCode": "CN",
+            "name": "CCTV Headquarters"
+          }
+        ]
+      },
+      "emblem": {
+        "choices": [
+          "UG",
+          "CN",
+          "GD",
+          "TJ",
+          "MQ",
+          "CU",
+          "MO",
+          "NA"
+        ]
+      },
+      "spokenLanguages": {
+        "languages": [
+          {
+            "code": "cmn",
+            "name": "Mandarin Chinese",
+            "phrase": "我叫"
+          },
+          {
+            "code": "yue",
+            "name": "Yue Chinese (Cantonese)",
+            "phrase": "我個名叫"
+          }
+        ],
+        "choices": [
+          {
+            "code": "yue",
+            "name": "Yue Chinese (Cantonese)"
+          },
+          {
+            "code": "tsn",
+            "name": "Setswana"
+          },
+          {
+            "code": "cmn",
+            "name": "Mandarin Chinese"
+          },
+          {
+            "code": "shn",
+            "name": "Shan"
+          },
+          {
+            "code": "nau",
+            "name": "Nauruan"
+          },
+          {
+            "code": "eus",
+            "name": "Basque"
+          },
+          {
+            "code": "yuk",
+            "name": "Yuki"
+          },
+          {
+            "code": "hil",
+            "name": "Hiligaynon"
+          }
+        ]
+      },
+      "gdp": {
+        "perCapita": 15371,
+        "bracket": "$7.5K - $20K",
+        "comparisonCountries": [
+          {
+            "code": "LA",
+            "name": "Laos",
+            "gdpPerCapita": 2100
+          },
+          {
+            "code": "PK",
+            "name": "Pakistan",
+            "gdpPerCapita": 1840
+          },
+          {
+            "code": "KP",
+            "name": "North Korea",
+            "gdpPerCapita": 1317
+          },
+          {
+            "code": "CN",
+            "name": "China",
+            "gdpPerCapita": 15371
+          }
+        ],
+        "highestCode": "CN"
+      },
+      "populationCurrency": {
+        "population": {
+          "value": 1404890000,
+          "bracket": "100+ million",
+          "choices": [
+            "< 60 million",
+            "60 - 80 million",
+            "80 - 100 million",
+            "100+ million"
+          ]
+        },
+        "currency": {
+          "name": "Yuan ",
+          "choices": [
+            "Yen",
+            "Lempira",
+            "Tenge",
+            "Yuan "
+          ]
+        }
+      },
+      "populousCities": [
+        {
+          "index": 137,
+          "name": "Shanghai",
+          "population": 26875500
+        },
+        {
+          "index": 139,
+          "name": "Chongqing",
+          "population": 22251500
+        },
+        {
+          "index": 138,
+          "name": "Beijing",
+          "population": 21893095
+        },
+        {
+          "index": 1219,
+          "name": "Chengdu",
+          "population": 20937757
+        }
+      ],
+      "area": {
+        "choices": [
+          {
+            "code": "CN",
+            "name": "China",
+            "size": 9572900
+          },
+          {
+            "code": "IN",
+            "name": "India",
+            "size": 3287263
+          }
+        ],
+        "largestCode": "CN"
+      }
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "headcount",
+  "editionId": 67,
+  "sourceDate": "2026-12-26",
+  "sourceUrl": "https://headcountgame.com/archive/67",
+  "payload": {
+    "date": "2026-12-26",
+    "party": {
+      "date": "2026-12-26",
+      "number": 67,
+      "questions": [
+        {
+          "type": "split",
+          "text": "Do you name your cars?",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "crowd": [
+            62,
+            38
+          ]
+        },
+        {
+          "type": "ranking",
+          "text": "You fart in public. You...",
+          "options": [
+            "Walk away fast",
+            "Play it off",
+            "Blame someone else",
+            "Own up"
+          ],
+          "crowd": [
+            60,
+            31,
+            6,
+            3
+          ]
+        },
+        {
+          "type": "typical",
+          "text": "How many eggs could you eat in one sitting?",
+          "unit": "eggs",
+          "median": 4
+        },
+        {
+          "type": "underdog",
+          "text": "Which room do you clean first?",
+          "options": [
+            "Bedroom",
+            "Kitchen",
+            "Living room",
+            "Bathroom"
+          ],
+          "crowd": [
+            40,
+            31,
+            15,
+            14
+          ]
+        },
+        {
+          "type": "pie",
+          "text": "How do you sneeze?",
+          "options": [
+            "Normal",
+            "Loud",
+            "Silent"
+          ],
+          "crowd": [
+            61,
+            27,
+            12
+          ]
+        }
+      ]
+    }
+  }
+}

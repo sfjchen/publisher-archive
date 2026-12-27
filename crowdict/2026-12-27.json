@@ -1,0 +1,822 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "crowdict",
+  "editionId": 74,
+  "sourceDate": "2026-12-27",
+  "sourceUrl": "https://crowdict.com/archive/74",
+  "payload": {
+    "prompts": [
+      {
+        "id": "cloud-or-weather-term",
+        "text": "Name a type of cloud or a weather phenomenon",
+        "category": "body",
+        "difficulty": 3,
+        "board": [
+          {
+            "aid": 73,
+            "canonical": "Rain",
+            "band": 4
+          },
+          {
+            "aid": 6,
+            "canonical": "Hurricane",
+            "band": 3
+          },
+          {
+            "aid": 74,
+            "canonical": "Snow",
+            "band": 3
+          },
+          {
+            "aid": 5,
+            "canonical": "Tornado",
+            "band": 2
+          },
+          {
+            "aid": 7,
+            "canonical": "Thunderstorm",
+            "band": 2
+          },
+          {
+            "aid": 8,
+            "canonical": "Rainbow",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Fog",
+            "band": 1
+          },
+          {
+            "aid": 11,
+            "canonical": "Blizzard",
+            "band": 1
+          },
+          {
+            "aid": 75,
+            "canonical": "Wind",
+            "band": 1
+          },
+          {
+            "aid": 84,
+            "canonical": "Sunshine",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            73,
+            0.16
+          ],
+          [
+            6,
+            0.095
+          ],
+          [
+            74,
+            0.09
+          ],
+          [
+            5,
+            0.085
+          ],
+          [
+            7,
+            0.08
+          ]
+        ],
+        "others": 0.49
+      },
+      {
+        "id": "greek-god",
+        "text": "Name a god or goddess from Greek mythology",
+        "category": "books",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Zeus",
+            "band": 4
+          },
+          {
+            "aid": 4,
+            "canonical": "Apollo",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "Athena",
+            "band": 3
+          },
+          {
+            "aid": 1,
+            "canonical": "Poseidon",
+            "band": 2
+          },
+          {
+            "aid": 2,
+            "canonical": "Hades",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "Aphrodite",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Ares",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Hermes",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Hera",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Artemis",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.348
+          ],
+          [
+            4,
+            0.11
+          ],
+          [
+            3,
+            0.09
+          ],
+          [
+            1,
+            0.09
+          ],
+          [
+            2,
+            0.065
+          ]
+        ],
+        "others": 0.297
+      },
+      {
+        "id": "whale-kind",
+        "text": "Name a kind of whale",
+        "category": "body",
+        "difficulty": 2,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Blue whale",
+            "band": 4
+          },
+          {
+            "aid": 1,
+            "canonical": "Humpback whale",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Killer whale",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "Sperm whale",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Beluga whale",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "Narwhal",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Gray whale",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Minke whale",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Right whale",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Pilot whale",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.265
+          ],
+          [
+            1,
+            0.19
+          ],
+          [
+            2,
+            0.175
+          ],
+          [
+            3,
+            0.105
+          ],
+          [
+            4,
+            0.065
+          ]
+        ],
+        "others": 0.2
+      },
+      {
+        "id": "dfd-french-dish",
+        "text": "Name a French food or dish",
+        "category": "food",
+        "difficulty": 3,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Croissant",
+            "band": 4
+          },
+          {
+            "aid": 7,
+            "canonical": "Baguette",
+            "band": 3
+          },
+          {
+            "aid": 1,
+            "canonical": "Crêpes",
+            "band": 3
+          },
+          {
+            "aid": 6,
+            "canonical": "French onion soup",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "Escargots",
+            "band": 2
+          },
+          {
+            "aid": 2,
+            "canonical": "Ratatouille",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Crème brûlée",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Macarons",
+            "band": 1
+          },
+          {
+            "aid": 12,
+            "canonical": "Soufflé",
+            "band": 1
+          },
+          {
+            "aid": 21,
+            "canonical": "Quiche",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.17
+          ],
+          [
+            7,
+            0.07
+          ],
+          [
+            1,
+            0.07
+          ],
+          [
+            6,
+            0.05
+          ],
+          [
+            5,
+            0.05
+          ]
+        ],
+        "others": 0.59
+      },
+      {
+        "id": "oz-character",
+        "text": "Name a character from The Wizard of Oz",
+        "category": "books",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Dorothy",
+            "band": 4
+          },
+          {
+            "aid": 1,
+            "canonical": "Scarecrow",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "Tin Man",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Toto",
+            "band": 2
+          },
+          {
+            "aid": 7,
+            "canonical": "Wicked Witch of the West",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Cowardly Lion",
+            "band": 1
+          },
+          {
+            "aid": 5,
+            "canonical": "The Wizard",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Glinda",
+            "band": 1
+          },
+          {
+            "aid": 11,
+            "canonical": "Munchkins",
+            "band": 1
+          },
+          {
+            "aid": 13,
+            "canonical": "Flying Monkeys",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.315
+          ],
+          [
+            1,
+            0.115
+          ],
+          [
+            3,
+            0.11
+          ],
+          [
+            2,
+            0.095
+          ],
+          [
+            7,
+            0.095
+          ]
+        ],
+        "others": 0.27
+      },
+      {
+        "id": "sinatra-song",
+        "text": "Name a Frank Sinatra song",
+        "category": "music",
+        "difficulty": 2,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "My Way",
+            "band": 4
+          },
+          {
+            "aid": 1,
+            "canonical": "New York, New York",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Fly Me to the Moon",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "Strangers in the Night",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "That's Life",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "Come Fly with Me",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "The Way You Look Tonight",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "I've Got You Under My Skin",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Summer Wind",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Love and Marriage",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.245
+          ],
+          [
+            1,
+            0.19
+          ],
+          [
+            2,
+            0.135
+          ],
+          [
+            3,
+            0.065
+          ],
+          [
+            4,
+            0.05
+          ]
+        ],
+        "others": 0.315
+      },
+      {
+        "id": "game-2026",
+        "text": "Name a video game released in 2026",
+        "category": "books",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Grand Theft Auto VI",
+            "band": 4
+          },
+          {
+            "aid": 5,
+            "canonical": "Call of Duty: Modern Warfare 4",
+            "band": 3
+          },
+          {
+            "aid": 28,
+            "canonical": "Madden NFL 27",
+            "band": 3
+          },
+          {
+            "aid": 29,
+            "canonical": "NBA 2K27",
+            "band": 2
+          },
+          {
+            "aid": 53,
+            "canonical": "EA Sports College Football 27",
+            "band": 2
+          },
+          {
+            "aid": 1,
+            "canonical": "Resident Evil Requiem",
+            "band": 1
+          },
+          {
+            "aid": 2,
+            "canonical": "Marvel's Wolverine",
+            "band": 1
+          },
+          {
+            "aid": 3,
+            "canonical": "Forza Horizon 6",
+            "band": 1
+          },
+          {
+            "aid": 30,
+            "canonical": "EA Sports FC 27",
+            "band": 1
+          },
+          {
+            "aid": 48,
+            "canonical": "MLB The Show 26",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.33
+          ],
+          [
+            5,
+            0.06
+          ],
+          [
+            28,
+            0.04
+          ],
+          [
+            29,
+            0.03
+          ],
+          [
+            53,
+            0.03
+          ]
+        ],
+        "others": 0.51
+      },
+      {
+        "id": "candy-brand",
+        "text": "Name a candy brand",
+        "category": "food",
+        "difficulty": 3,
+        "board": [
+          {
+            "aid": 2,
+            "canonical": "Hershey's",
+            "band": 4
+          },
+          {
+            "aid": 1,
+            "canonical": "Snickers",
+            "band": 3
+          },
+          {
+            "aid": 25,
+            "canonical": "Haribo",
+            "band": 3
+          },
+          {
+            "aid": 0,
+            "canonical": "M&M's",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Skittles",
+            "band": 2
+          },
+          {
+            "aid": 3,
+            "canonical": "Reese's",
+            "band": 1
+          },
+          {
+            "aid": 5,
+            "canonical": "Kit Kat",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Twix",
+            "band": 1
+          },
+          {
+            "aid": 12,
+            "canonical": "Sour Patch Kids",
+            "band": 1
+          },
+          {
+            "aid": 24,
+            "canonical": "Cadbury",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            2,
+            0.328
+          ],
+          [
+            1,
+            0.11
+          ],
+          [
+            25,
+            0.075
+          ],
+          [
+            0,
+            0.071
+          ],
+          [
+            4,
+            0.054
+          ]
+        ],
+        "others": 0.362
+      },
+      {
+        "id": "dan-kung-fu-panda-animal",
+        "text": "Name a kind of animal in the Kung Fu Panda films",
+        "category": "body",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Panda",
+            "band": 4
+          },
+          {
+            "aid": 1,
+            "canonical": "Tiger",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Monkey",
+            "band": 3
+          },
+          {
+            "aid": 6,
+            "canonical": "Red panda",
+            "band": 2
+          },
+          {
+            "aid": 8,
+            "canonical": "Snow leopard",
+            "band": 2
+          },
+          {
+            "aid": 3,
+            "canonical": "Snake",
+            "band": 1
+          },
+          {
+            "aid": 4,
+            "canonical": "Mantis",
+            "band": 1
+          },
+          {
+            "aid": 5,
+            "canonical": "Crane",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Tortoise",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Goose",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.43
+          ],
+          [
+            1,
+            0.12
+          ],
+          [
+            2,
+            0.08
+          ],
+          [
+            6,
+            0.05
+          ],
+          [
+            8,
+            0.04
+          ]
+        ],
+        "others": 0.28
+      },
+      {
+        "id": "grand-slam-singles-champion",
+        "text": "Name a tennis Grand Slam singles champion through 2025",
+        "category": "sport",
+        "difficulty": 3,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Serena Williams",
+            "band": 4
+          },
+          {
+            "aid": 1,
+            "canonical": "Roger Federer",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Rafael Nadal",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "Novak Djokovic",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Venus Williams",
+            "band": 2
+          },
+          {
+            "aid": 9,
+            "canonical": "Andre Agassi",
+            "band": 1
+          },
+          {
+            "aid": 14,
+            "canonical": "John McEnroe",
+            "band": 1
+          },
+          {
+            "aid": 17,
+            "canonical": "Naomi Osaka",
+            "band": 1
+          },
+          {
+            "aid": 19,
+            "canonical": "Carlos Alcaraz",
+            "band": 1
+          },
+          {
+            "aid": 21,
+            "canonical": "Coco Gauff",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.17
+          ],
+          [
+            1,
+            0.11
+          ],
+          [
+            2,
+            0.08
+          ],
+          [
+            3,
+            0.07
+          ],
+          [
+            4,
+            0.05
+          ]
+        ],
+        "others": 0.52
+      }
+    ],
+    "boardVersion": "210bd752b76f"
+  }
+}
