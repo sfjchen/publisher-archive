@@ -1,0 +1,152 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "maptap",
+  "editionId": 919,
+  "sourceDate": "2026-12-27",
+  "sourceUrl": "https://maptap.gg/data/this_day_in_history/December27.js",
+  "payload": {
+    "cities": [
+      {
+        "id": "2026-12-27-beagle",
+        "title": "The Third Choice",
+        "name": "Plymouth, England",
+        "orangeText": "The Mayflower sailed from here in 1620.",
+        "showTriviaPicture": "./assets/December27/beagle1.jpeg",
+        "credit": "HMS Beagle, painted by Conrad Martens during the voyage",
+        "p2": "./assets/December27/beagle2.jpeg",
+        "c2": "Captain Robert FitzRoy in 1835 / Wellcome Collection / CC BY 2.0",
+        "p3": "./assets/December27/beagle3.jpeg",
+        "c3": "Cutaway plan of HMS Beagle, 1832 / R. T. Pritchett",
+        "p4": "./assets/December27/beagle4.jpeg",
+        "c4": "Charles Darwin in 1840, painted by George Richmond",
+        "p5": "./assets/December27/beagle4.jpeg",
+        "c5": "Charles Darwin in 1840, painted by George Richmond",
+        "lat": 50.3715,
+        "lng": -4.1427,
+        "labelLat": 35,
+        "labelLng": 20,
+        "trivia": "In 1831, the British government decided to fund an expedition to map the coastline of South America. The captain, Robert FitzRoy, was in command of the HMS Beagle. Naval captains weren't supposed to build relationships with the crew, so long voyages could be quite lonely. So Robert made an unusual request ... he wanted a naturalist who could also keep him company. The job was unpaid. The ship was small. And Robert had a reputation for a nasty temper. (p)The first choice was John Stevens Henslow, a professor of botany ... but John declined. He had a family commitment. The second choice was Leonard Jenyns, a clergyman and naturalist. Leonard accepted ... then withdrew because of his parish responsibilities.(p)So, on to his third choice, a guy named Charles Darwin. Charles was 22, unemployed, and training to become a clergyman. His father called the voyage a 'wild scheme' that would be 'disreputable to his character'. (p)Charles wasn't particularly enthusiastic about a religious life. He was fascinated by geology and the natural world. He'd never been on a long sea voyage, and was thrilled to be selected. (p)They left today, December 27, 1831. The journey was planned for 2 years. Follow his journey (to the left!)(n)(n)<---",
+        "sources": [
+          "https://www.darwinproject.ac.uk/leonard-jenyns",
+          "https://www.darwinproject.ac.uk/letter/DCP-LETT-105.xml",
+          "https://www.darwinproject.ac.uk/letter/DCP-LETT-110.xml"
+        ]
+      },
+      {
+        "id": "2026-12-27-australia",
+        "title": "The Long Way Home",
+        "name": "Bathurst, New South Wales, Australia",
+        "orangeText": "Australia's oldest inland settlement, founded in 1815.",
+        "showTriviaPicture": "./assets/December27/australia1.jpeg",
+        "credit": "Sydney Harbour ~1835 / Art Gallery of New South Wales",
+        "p2": "./assets/December27/australia2.jpeg",
+        "c2": "State Library of New South Wales",
+        "p3": "./assets/December27/australia3.jpeg",
+        "c3": "A platypus / Charles J. Sharp / CC BY-SA 4.0",
+        "p4": "./assets/December27/australia4.jpeg",
+        "c4": "Cambridge Philosophical Society / Darwin Online",
+        "p5": "./assets/December27/australia4.jpeg",
+        "c5": "Cambridge Philosophical Society / Darwin Online",
+        "lat": -33.4198,
+        "lng": 149.5743,
+        "labelLat": 30,
+        "labelLng": 140,
+        "trivia": "In January 1836, the Beagle reached Australia. Charles rode inland to a sheep farm called Wallerawang, and watched platypuses diving and playing in a chain of ponds. He thought about how strange Australia's animals were compared with the rest of the world. \"Surely two distinct Creators must have been at work\". (p)By now, Charles had been away for more than 4 years, and he had been seasick for much of it. Then, FitzRoy decided to extend their journey a few weeks longer ... they would sail all the way back to Brazil, so he could recheck his measurements. (p)\"I hate every wave of the ocean\", Charles wrote to a friend. To his sister, \"I loathe, I abhor the sea and all ships which sail on it.\"(p)Charles didn't know it, but he was becoming famous. Back in Cambridge, his old professor John Henslow had read Charles's letters aloud to scientists, and they were printed as a little book. When Charles learned of it, he was horrified ... he had written them carelessly. The geologist Adam Sedgwick said, \"There was some risk of Charles turning out an idle man ... he will instead have a great name among the Naturalists of Europe.\"(n)(n)On October 2, 1836, the Beagle reached England. Charles would never leave Britain again.",
+        "sources": [
+          "https://australian.museum/learn/teachers/learning/darwin-antlion/",
+          "https://www.darwinproject.ac.uk/letter/DCP-LETT-306.xml",
+          "https://www.darwinproject.ac.uk/letter/DCP-LETT-288.xml"
+        ]
+      },
+      {
+        "id": "2026-12-27-galapagos",
+        "title": "The Mockingbirds",
+        "name": "Puerto Baquerizo Moreno, Galápagos, Ecuador",
+        "orangeText": "Named for the first president to visit.",
+        "showTriviaPicture": "./assets/December27/galapagos1.jpeg",
+        "credit": "Bex-Lemon / CC BY-SA 4.0",
+        "p2": "./assets/December27/galapagos2.jpeg",
+        "c2": "The San Cristóbal mockingbird, ~1839",
+        "p3": "./assets/December27/galapagos3.jpeg",
+        "c3": "1845 edition of Darwin's Journal of Researches",
+        "p4": "./assets/December27/galapagos4.jpeg",
+        "c4": "Cambridge University Library",
+        "p5": "./assets/December27/galapagos4.jpeg",
+        "c5": "Cambridge University Library",
+        "lat": -0.9017,
+        "lng": -89.6102,
+        "labelLat": 25,
+        "labelLng": -162,
+        "trivia": "In September 1835, the Beagle reached the Galápagos Islands, ~600 miles (1,000 km) off the coast of Ecuador. The sailors were thrilled ... there were giant tortoises everywhere, and they were delicious. The vice-governor, Nicholas Lawson, told Charles that he could tell which island a giant tortoise came from just by looking at its shell. Charles wrote later, \"I did not pay sufficient attention to this statement\".(p)He did notice the mockingbirds. They were so tame that one landed on the cup in his hand, and shared his drink. The mockingbirds looked slightly different on different islands ... so he labelled each one with the island it came from. (p)In the early 1800s, ~everyone believed each species had been created in its final form, and never changed. Sailing home, Charles kept coming back to these birds. The islands were in sight of each other ... why would each island have its own kind of mockingbird?  (p)In July 1837, Charles started a new notebook. He was starting to think about whether one species could slowly, over time, turn into another. He drew a line ... then the line split, and split again. It looked like a small tree. A single ancestor branching into many different species. Above the drawing, he wrote the words \"I think\".",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/944",
+          "https://en.wikipedia.org/wiki/Inception_of_Darwin%27s_theory"
+        ]
+      },
+      {
+        "id": "2026-12-27-capeverde",
+        "title": "The White Band",
+        "name": "Praia, Cape Verde",
+        "orangeText": "Praia is Portuguese for \"beach\".",
+        "showTriviaPicture": "./assets/December27/cape1.jpeg",
+        "credit": "Barcelo",
+        "p2": "./assets/December27/cape1.jpeg",
+        "c2": "Barcelo",
+        "p3": "./assets/December27/cape2.jpeg",
+        "c3": "Fabio Tours",
+        "p4": "./assets/December27/cape2.jpeg",
+        "c4": "Fabio Tours",
+        "lat": 14.933,
+        "lng": -23.5133,
+        "labelLat": 35,
+        "labelLng": -45,
+        "trivia": "On January 16, 1832, the Beagle arrived at the island of Santiago in Cape Verde, off the west coast of Africa. They had been sailing for 20 days, and Charles spent most of this time terribly seasick. He wrote to his father, \"The misery I endured from sea-sickness is far far beyond what I ever guessed.\"(p)At the time, most geologists believed Earth had been shaped by sudden catastrophes ... great floods or violent upheavals. A few argued the opposite. Ordinary forces, like earthquakes and erosion, working slowly over long spans of time, could build anything. Before the voyage, Charles's professor recommended the newest book making that case, Charles Lyell's 'Principles of Geology'.(p)From the harbor in Cape Verde, Charles could see a perfectly horizontal white band running along the dark volcanic cliffs, ~45 feet (14m) above the sea. He got up close to it, and saw it was packed with seashells. Nearly all were species still living in the water below.(p)At some point, this cliff had once been the sea floor. Lava had poured across it underwater, and then the whole island had slowly risen ... just the kind of change Lyell had described.(p)Decades later, Charles would say that this was the first moment, resting on the cliff, and looking at the seashells, that he realized he might write a book. ",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/944",
+          "https://www.darwinproject.ac.uk/letter/DCP-LETT-158.xml",
+          "https://www.gutenberg.org/ebooks/2087"
+        ]
+      },
+      {
+        "id": "2026-12-27-jemmy",
+        "title": "Jemmy Goes Home",
+        "name": "Puerto Williams, Chile",
+        "orangeText": "Founded in 1953, on Navarino Island.",
+        "showTriviaPicture": "./assets/December27/jemmy1.jpeg",
+        "credit": "Jemmy Button in England, 1831 / John Hayter (attrib.) ",
+        "p2": "./assets/December27/jemmy2.jpeg",
+        "c2": "Marca Chile / CC BY-SA 2.0",
+        "p3": "./assets/December27/jemmy2.jpeg",
+        "c3": "Marca Chile / CC BY-SA 2.0",
+        "p4": "./assets/December27/jemmy3.jpeg",
+        "c4": "Jemmy Button in 1833, drawn by Robert FitzRoy ",
+        "lat": -54.9341,
+        "lng": -67.6109,
+        "labelLat": 24,
+        "labelLng": -100,
+        "trivia": "On a previous voyage, Captain FitzRoy had taken 4 Indigenous people from the southern tip of South America (Tierra del Fuego, Chile / Argentina) to England. One was a boy of about 14, the British called him 'Jemmy Button'.(p)Jemmy spent more than a year in England, learning English, wearing European clothes, and receiving an education ... he even met the King and Queen. When it was time for the Beagle to return, FitzRoy brought Jemmy, to return him home. On board, Jemmy was everyone's favorite. He was kind, helpful, and funny. (p)In January 1833, the Beagle dropped Jemmy off at home, in Wulaia Bay. For many, the idea was that perhaps Jemmy would introduce Christianity and British customs to his people. FitzRoy continued his expedition around South America, and a little over a year later, his ship returned here. (p)A thin man in a canoe approached ... he was washing paint off his face, and nobody recognized him until he was close. It was Jemmy ... he came on board, and brought gifts for FitzRoy and Charles. They sat, and had dinner together. They asked him if he wanted to come back to England. Jemmy said no. He was happy, married, had plenty to eat, and had no desire to leave his home.",
+        "sources": [
+          "https://darwin-online.org.uk/converted/published/1845_Beagle_F14/1845_Beagle_F14.html",
+          "https://en.wikipedia.org/wiki/Jemmy_Button"
+        ]
+      }
+    ],
+    "readOrder": [
+      "2026-12-27-beagle",
+      "2026-12-27-capeverde",
+      "2026-12-27-jemmy",
+      "2026-12-27-galapagos",
+      "2026-12-27-australia"
+    ],
+    "scoring": {
+      "_comment": "Round-scoring floors read at runtime by web (index.html/beta.html via js/scoring-config.js) AND iOS (ScoringConfig.swift). Edit roundScoring below to change scoring on BOTH platforms at once — no app release needed. Clients fall back to their built-in defaults (country 25 / continent 10 / cap 80) if this file is unreachable. iOS only picks up changes once a build containing ScoringConfig.swift is live and adopted.",
+      "version": 2,
+      "updated": "2026-06-19",
+      "roundScoring": {
+        "countryFloor": 25,
+        "continentFloor": 10,
+        "scoreCap": 80
+      }
+    }
+  }
+}
