@@ -1,0 +1,362 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "statlas",
+  "editionId": 31,
+  "sourceDate": "2026-12-28",
+  "sourceUrl": "https://geographido.com/statlas",
+  "payload": {
+    "quizRamp": [
+      [
+        0.9,
+        0.91,
+        0.98
+      ],
+      [
+        0.73,
+        0.77,
+        0.98
+      ],
+      [
+        0.52,
+        0.58,
+        0.94
+      ],
+      [
+        0.27,
+        0.28,
+        0.7
+      ]
+    ],
+    "rounds": [
+      {
+        "answer": {
+          "id": "local-near-country-fj",
+          "name": "Distance to Fiji",
+          "definition": "Straight-line distance to Fiji. Zero inside the country.",
+          "legend": [
+            "0 km",
+            "17,800 km or more"
+          ],
+          "source": "Natural Earth and Wikidata",
+          "licence": "public domain",
+          "group": "distance"
+        },
+        "choices": [
+          {
+            "id": "local-grows-salvadora-persica",
+            "name": "Where the toothbrush tree grows wild",
+            "definition": "Percentage of the land within 350 km in a botanical region where Salvadora persica is native. Places it was brought to do not count.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          },
+          {
+            "id": "local-near-country-fj",
+            "name": "Distance to Fiji",
+            "definition": "Straight-line distance to Fiji. Zero inside the country.",
+            "legend": [
+              "0 km",
+              "17,800 km or more"
+            ],
+            "source": "Natural Earth and Wikidata",
+            "licence": "public domain",
+            "group": "distance"
+          },
+          {
+            "id": "local-drift",
+            "name": "Change in the magnetic field",
+            "definition": "Change in field strength over 2026 in nanoteslas. Modelled at sea level for 2026.",
+            "legend": [
+              "-121 nT or less",
+              "69.82 nT or more"
+            ],
+            "source": "NOAA and BGS, World Magnetic Model 2025",
+            "licence": "",
+            "group": "earth"
+          },
+          {
+            "id": "local-near-speech-sign-language",
+            "name": "Distance to a sign language",
+            "definition": "Straight-line distance to the nearest sign language. Glottolog marks each language at one location and includes extinct ones.",
+            "legend": [
+              "0 km",
+              "2,200 km or more"
+            ],
+            "source": "Glottolog",
+            "licence": "CC BY 4.0",
+            "group": "distance"
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-near-easter-island",
+          "name": "Distance to Easter Island",
+          "definition": "Straight-line distance to Easter Island.",
+          "legend": [
+            "0 km",
+            "18,300 km or more"
+          ],
+          "source": "Wikidata",
+          "licence": "CC0",
+          "group": "distance"
+        },
+        "choices": [
+          {
+            "id": "local-near-eclipse-2001",
+            "name": "Distance to the 2001 total solar eclipse path",
+            "definition": "Straight-line distance to the path of totality on 21 June 2001, where the Moon covered the whole Sun.",
+            "legend": [
+              "0 km",
+              "11,800 km or more"
+            ],
+            "source": "Eclipse Predictions by Fred Espenak, NASA’s GSFC",
+            "licence": "free to use with credit",
+            "group": "distance"
+          },
+          {
+            "id": "driest-month",
+            "name": "Precipitation in the driest month",
+            "definition": "Average precipitation in the driest month of the year, 1981-2010.",
+            "legend": [
+              "0 mm",
+              "120 mm or more"
+            ],
+            "source": "CHELSA V2.1 (bio14)",
+            "licence": "CC BY 4.0"
+          },
+          {
+            "id": "buffaloes",
+            "name": "Buffaloes per km²",
+            "definition": "Buffaloes per square kilometre, 2015.",
+            "legend": [
+              "0 per km²",
+              "36 per km² or more"
+            ],
+            "source": "Gridded Livestock of the World 4, FAO",
+            "licence": "CC0"
+          },
+          {
+            "id": "local-near-easter-island",
+            "name": "Distance to Easter Island",
+            "definition": "Straight-line distance to Easter Island.",
+            "legend": [
+              "0 km",
+              "18,300 km or more"
+            ],
+            "source": "Wikidata",
+            "licence": "CC0",
+            "group": "distance"
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-range-leopardus-wiedii",
+          "name": "Margay range",
+          "definition": "Percentage of land within 350 km in the mapped range of Leopardus wiedii. This measures range, not abundance.",
+          "legend": [
+            "0%",
+            "100%"
+          ],
+          "source": "Faurby et al., PHYLACINE 1.2",
+          "licence": "CC0",
+          "group": "wildlife",
+          "focus": {
+            "lat": -5.8,
+            "lon": -62.9
+          }
+        },
+        "choices": [
+          {
+            "id": "local-plants-betula",
+            "name": "Birch species",
+            "definition": "How many species of the genus Betula are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "9 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          },
+          {
+            "id": "local-range-acinonyx-jubatus",
+            "name": "Cheetah range",
+            "definition": "Percentage of land within 350 km in the mapped range of Acinonyx jubatus. This measures range, not abundance. Places without data stay flat.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 10.1,
+              "lon": 21.1
+            }
+          },
+          {
+            "id": "temperature-october",
+            "name": "Average temperature in October",
+            "definition": "Average temperature in October, 1981-2010.",
+            "legend": [
+              "−54 °C",
+              "30 °C"
+            ],
+            "source": "CHELSA V2.1 (tas 10)",
+            "licence": "CC BY 4.0"
+          },
+          {
+            "id": "local-range-leopardus-wiedii",
+            "name": "Margay range",
+            "definition": "Percentage of land within 350 km in the mapped range of Leopardus wiedii. This measures range, not abundance.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": -5.8,
+              "lon": -62.9
+            }
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-plants-zingiber",
+          "name": "Wild ginger species",
+          "definition": "How many species of the genus Zingiber are native to each botanical region: a country, or a state or province of a large one.",
+          "legend": [
+            "0 species",
+            "43 species or more"
+          ],
+          "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+          "licence": "CC BY 3.0",
+          "group": "plants"
+        },
+        "choices": [
+          {
+            "id": "local-plants-zingiber",
+            "name": "Wild ginger species",
+            "definition": "How many species of the genus Zingiber are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "43 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          },
+          {
+            "id": "local-near-crewed-launch",
+            "name": "Distance to a crewed orbital launch site",
+            "definition": "Straight-line distance to the nearest crewed orbital launch site. Baikonur, Cape Canaveral and Jiuquan, the three places people have been launched into orbit from.",
+            "legend": [
+              "0 km",
+              "8,600 km or more"
+            ],
+            "source": "NASA and Wikidata",
+            "licence": "",
+            "group": "distance"
+          },
+          {
+            "id": "local-near-angel-falls",
+            "name": "Distance to Angel Falls",
+            "definition": "Straight-line distance to Angel Falls. The world’s highest waterfall, in Venezuela.",
+            "legend": [
+              "0 km",
+              "17,300 km or more"
+            ],
+            "source": "Wikidata",
+            "licence": "CC0",
+            "group": "distance"
+          },
+          {
+            "id": "local-plants-diospyros",
+            "name": "Ebony and persimmon species",
+            "definition": "How many species of the genus Diospyros are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "41 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-plants-liliaceae",
+          "name": "Lily family species",
+          "definition": "How many species of the family Liliaceae are native to each botanical region: a country, or a state or province of a large one.",
+          "legend": [
+            "0 species",
+            "69 species or more"
+          ],
+          "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+          "licence": "CC BY 3.0",
+          "group": "plants"
+        },
+        "choices": [
+          {
+            "id": "local-power-allsky-sfc-uv-index-jul",
+            "name": "UV index in July",
+            "definition": "Average UV index in July, over day and night. Based on 2001–2020 averages.",
+            "legend": [
+              "0",
+              "2.78 or more"
+            ],
+            "source": "NASA POWER CERES SYN1deg",
+            "licence": "NASA open data",
+            "group": "earth"
+          },
+          {
+            "id": "local-power-cloud-amt-night",
+            "name": "Cloud cover at night",
+            "definition": "Average share of the night sky covered by cloud. Based on 2001–2020 averages.",
+            "legend": [
+              "18.81% or less",
+              "84.72% or more"
+            ],
+            "source": "NASA POWER CERES SYN1deg",
+            "licence": "NASA open data",
+            "group": "earth"
+          },
+          {
+            "id": "local-plants-lauraceae",
+            "name": "Laurel family species",
+            "definition": "How many species of the family Lauraceae are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "225 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          },
+          {
+            "id": "local-plants-liliaceae",
+            "name": "Lily family species",
+            "definition": "How many species of the family Liliaceae are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "69 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          }
+        ]
+      }
+    ]
+  }
+}

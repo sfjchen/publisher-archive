@@ -1,0 +1,822 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "crowdict",
+  "editionId": 75,
+  "sourceDate": "2026-12-28",
+  "sourceUrl": "https://crowdict.com/archive/75",
+  "payload": {
+    "prompts": [
+      {
+        "id": "late-for-school-reason",
+        "text": "Name a reason someone might be late for school",
+        "category": "body",
+        "difficulty": 2,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Overslept",
+            "band": 4
+          },
+          {
+            "aid": 1,
+            "canonical": "Missed the bus",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Traffic jam",
+            "band": 3
+          },
+          {
+            "aid": 4,
+            "canonical": "Alarm did not go off",
+            "band": 2
+          },
+          {
+            "aid": 3,
+            "canonical": "Car broke down",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "Bad weather",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Slept through the alarm",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Bus was late",
+            "band": 1
+          },
+          {
+            "aid": 11,
+            "canonical": "Felt sick",
+            "band": 1
+          },
+          {
+            "aid": 37,
+            "canonical": "Car would not start",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.23
+          ],
+          [
+            1,
+            0.14
+          ],
+          [
+            2,
+            0.1
+          ],
+          [
+            4,
+            0.07
+          ],
+          [
+            3,
+            0.04
+          ]
+        ],
+        "others": 0.42
+      },
+      {
+        "id": "theme-park",
+        "text": "Name a theme park",
+        "category": "places",
+        "difficulty": 2,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Disneyland",
+            "band": 4
+          },
+          {
+            "aid": 1,
+            "canonical": "Magic Kingdom",
+            "band": 3
+          },
+          {
+            "aid": 5,
+            "canonical": "Universal Studios Florida",
+            "band": 3
+          },
+          {
+            "aid": 7,
+            "canonical": "Universal Studios Hollywood",
+            "band": 2
+          },
+          {
+            "aid": 12,
+            "canonical": "Cedar Point",
+            "band": 2
+          },
+          {
+            "aid": 2,
+            "canonical": "Epcot",
+            "band": 1
+          },
+          {
+            "aid": 4,
+            "canonical": "Disney's Animal Kingdom",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Universal Islands of Adventure",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "SeaWorld Orlando",
+            "band": 1
+          },
+          {
+            "aid": 14,
+            "canonical": "Dollywood",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.244
+          ],
+          [
+            1,
+            0.06
+          ],
+          [
+            5,
+            0.035
+          ],
+          [
+            7,
+            0.03
+          ],
+          [
+            12,
+            0.025
+          ]
+        ],
+        "others": 0.606
+      },
+      {
+        "id": "brass-woodwind-instrument",
+        "text": "Name a wind instrument (brass or woodwind)",
+        "category": "music",
+        "difficulty": 2,
+        "board": [
+          {
+            "aid": 1,
+            "canonical": "Flute",
+            "band": 4
+          },
+          {
+            "aid": 0,
+            "canonical": "Trumpet",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "Clarinet",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Saxophone",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "Tuba",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Trombone",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Oboe",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "French horn",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Recorder",
+            "band": 1
+          },
+          {
+            "aid": 11,
+            "canonical": "Harmonica",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            1,
+            0.579
+          ],
+          [
+            0,
+            0.221
+          ],
+          [
+            3,
+            0.062
+          ],
+          [
+            2,
+            0.047
+          ],
+          [
+            5,
+            0.018
+          ]
+        ],
+        "others": 0.073
+      },
+      {
+        "id": "wine-grape",
+        "text": "Name a wine grape variety, like Merlot or Chardonnay",
+        "category": "food",
+        "difficulty": 3,
+        "board": [
+          {
+            "aid": 1,
+            "canonical": "Cabernet Sauvignon",
+            "band": 4
+          },
+          {
+            "aid": 0,
+            "canonical": "Chardonnay",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Merlot",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "Pinot Noir",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Sauvignon Blanc",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "Riesling",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Malbec",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Zinfandel",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Muscat",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Pinot Gris",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            1,
+            0.175
+          ],
+          [
+            0,
+            0.175
+          ],
+          [
+            2,
+            0.12
+          ],
+          [
+            3,
+            0.1
+          ],
+          [
+            4,
+            0.055
+          ]
+        ],
+        "others": 0.375
+      },
+      {
+        "id": "dan-desert-animal",
+        "text": "Name an animal that lives in the desert",
+        "category": "body",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Camel",
+            "band": 4
+          },
+          {
+            "aid": 1,
+            "canonical": "Scorpion",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Snake",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "Lizard",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Rattlesnake",
+            "band": 2
+          },
+          {
+            "aid": 6,
+            "canonical": "Meerkat",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Coyote",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Desert Tortoise",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Roadrunner",
+            "band": 1
+          },
+          {
+            "aid": 34,
+            "canonical": "Spider",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.38
+          ],
+          [
+            1,
+            0.11
+          ],
+          [
+            2,
+            0.1
+          ],
+          [
+            3,
+            0.08
+          ],
+          [
+            4,
+            0.05
+          ]
+        ],
+        "others": 0.28
+      },
+      {
+        "id": "spanish-football-club",
+        "text": "Name a football club in Spain",
+        "category": "sport",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 1,
+            "canonical": "Barcelona",
+            "band": 4
+          },
+          {
+            "aid": 0,
+            "canonical": "Real Madrid",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Atlético Madrid",
+            "band": 3
+          },
+          {
+            "aid": 4,
+            "canonical": "Valencia",
+            "band": 2
+          },
+          {
+            "aid": 3,
+            "canonical": "Sevilla",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "Athletic Bilbao",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Villarreal",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Real Sociedad",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Real Betis",
+            "band": 1
+          },
+          {
+            "aid": 11,
+            "canonical": "Espanyol",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            1,
+            0.41
+          ],
+          [
+            0,
+            0.4
+          ],
+          [
+            2,
+            0.05
+          ],
+          [
+            4,
+            0.02
+          ],
+          [
+            3,
+            0.02
+          ]
+        ],
+        "others": 0.1
+      },
+      {
+        "id": "alice-character",
+        "text": "Name a character from Alice in Wonderland",
+        "category": "books",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Alice",
+            "band": 4
+          },
+          {
+            "aid": 2,
+            "canonical": "Mad Hatter",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "Cheshire Cat",
+            "band": 3
+          },
+          {
+            "aid": 1,
+            "canonical": "White Rabbit",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Queen of Hearts",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "March Hare",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Dormouse",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Caterpillar",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Tweedledum",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Tweedledee",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.279
+          ],
+          [
+            2,
+            0.194
+          ],
+          [
+            3,
+            0.154
+          ],
+          [
+            1,
+            0.119
+          ],
+          [
+            4,
+            0.115
+          ]
+        ],
+        "others": 0.139
+      },
+      {
+        "id": "kind-of-reptile",
+        "text": "Name a kind of reptile",
+        "category": "body",
+        "difficulty": 2,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Snake",
+            "band": 4
+          },
+          {
+            "aid": 2,
+            "canonical": "Turtle",
+            "band": 3
+          },
+          {
+            "aid": 1,
+            "canonical": "Lizard",
+            "band": 3
+          },
+          {
+            "aid": 5,
+            "canonical": "Alligator",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Crocodile",
+            "band": 2
+          },
+          {
+            "aid": 3,
+            "canonical": "Tortoise",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Chameleon",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Iguana",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Gecko",
+            "band": 1
+          },
+          {
+            "aid": 12,
+            "canonical": "Cobra",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.2
+          ],
+          [
+            2,
+            0.15
+          ],
+          [
+            1,
+            0.12
+          ],
+          [
+            5,
+            0.1
+          ],
+          [
+            4,
+            0.09
+          ]
+        ],
+        "others": 0.34
+      },
+      {
+        "id": "animated-series",
+        "text": "Name an animated TV series",
+        "category": "books",
+        "difficulty": 3,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "The Simpsons",
+            "band": 4
+          },
+          {
+            "aid": 1,
+            "canonical": "SpongeBob SquarePants",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Family Guy",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "South Park",
+            "band": 2
+          },
+          {
+            "aid": 15,
+            "canonical": "The Flintstones",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Rick and Morty",
+            "band": 1
+          },
+          {
+            "aid": 5,
+            "canonical": "Pokémon",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Tom and Jerry",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Looney Tunes",
+            "band": 1
+          },
+          {
+            "aid": 18,
+            "canonical": "Bluey",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.15
+          ],
+          [
+            1,
+            0.11
+          ],
+          [
+            2,
+            0.07
+          ],
+          [
+            3,
+            0.05
+          ],
+          [
+            15,
+            0.045
+          ]
+        ],
+        "others": 0.575
+      },
+      {
+        "id": "freshwater-fish",
+        "text": "Name a fish that lives in fresh water",
+        "category": "body",
+        "difficulty": 3,
+        "board": [
+          {
+            "aid": 3,
+            "canonical": "Catfish",
+            "band": 4
+          },
+          {
+            "aid": 5,
+            "canonical": "Bass",
+            "band": 3
+          },
+          {
+            "aid": 1,
+            "canonical": "Trout",
+            "band": 3
+          },
+          {
+            "aid": 0,
+            "canonical": "Goldfish",
+            "band": 2
+          },
+          {
+            "aid": 2,
+            "canonical": "Salmon",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Carp",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Pike",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Perch",
+            "band": 1
+          },
+          {
+            "aid": 12,
+            "canonical": "Bluegill",
+            "band": 1
+          },
+          {
+            "aid": 15,
+            "canonical": "Rainbow Trout",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            3,
+            0.12
+          ],
+          [
+            5,
+            0.12
+          ],
+          [
+            1,
+            0.09
+          ],
+          [
+            0,
+            0.08
+          ],
+          [
+            2,
+            0.05
+          ]
+        ],
+        "others": 0.54
+      }
+    ],
+    "boardVersion": "4cd527e9c8d2"
+  }
+}

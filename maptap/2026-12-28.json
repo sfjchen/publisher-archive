@@ -1,0 +1,159 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "maptap",
+  "editionId": 920,
+  "sourceDate": "2026-12-28",
+  "sourceUrl": "https://maptap.gg/data/this_day_in_history/December28.js",
+  "payload": {
+    "cities": [
+      {
+        "id": "2026-12-28-nichols",
+        "title": "The Communications Officer",
+        "name": "Houston, Texas, USA",
+        "orangeText": "The largest US city without zoning laws.",
+        "showTriviaPicture": "./assets/December28/nichelle1.jpeg",
+        "credit": "Wikipedia",
+        "p2": "./assets/December28/nichelle1.jpeg",
+        "c2": "Wikipedia",
+        "p3": "./assets/December28/nichelle2.jpeg",
+        "c3": "NASA",
+        "p4": "./assets/December28/nichelle3.jpeg",
+        "c4": "NASA",
+        "lat": 29.7604,
+        "lng": -95.3698,
+        "labelLat": 40,
+        "labelLng": -125,
+        "trivia": "Nichelle Nichols, born December 28, 1932, in Robbins, Illinois. She wanted to be a singer and dancer, and as a teenager, she performed with Duke Ellington's orchestra. In 1966, she was cast as Lieutenant Uhura on 'Star Trek', the greatest television show ever made. She was the communications officer on a spaceship exploring the galaxy.(p)After the first season, Nichelle decided to quit the show. She wanted to sing on Broadway. She made the decision on a Friday ... she was going to let the studio know on Monday. (p)That weekend, at a civil rights event, she was told that a big fan of hers wanted to meet her. She was brought to meet that fan ... and that's when she met Martin Luther King Jr. (p)When she told him she was leaving the show, he urged her to reconsider. Millions of Americans were watching a Black woman on television who wasn't a maid or a servant ... she was an officer, working alongside her white colleagues as an equal. \"For the first time, we are being seen the world over as we should be seen.\" (p)Nichelle went back to work. The show lasted three years, and since then, it has spawned endless spinoffs, conventions, and movies.(p)In 1977, NASA hired her to help recruit astronauts for its Space Shuttle program. Before Nichelle, NASA's search had drawn ~35 applications from minorities. After they hired her, they received more than a thousand.(p)One of the girls who had watched Nichelle on TV was Mae Jemison. She grew up to become a doctor, and in 1992, she became the first Black woman in space. During her nearly 8 days aboard the Space Shuttle Endeavour, orbiting the Earth, Mae began each shift with Lieutenant Uhura's line ... \"Hailing frequencies open.\"",
+        "sources": [
+          "https://airandspace.si.edu/stories/editorial/remembering-nichelle-nichols",
+          "https://en.wikipedia.org/wiki/Nichelle_Nichols",
+          "https://en.wikipedia.org/wiki/Mae_Jemison"
+        ]
+      },
+      {
+        "id": "2026-12-28-torres",
+        "title": "The Other Leonardo",
+        "name": "Bilbao, Spain",
+        "orangeText": "Its historical Basque name is Bilbo.",
+        "showTriviaPicture": "./assets/December28/leonardo1.jpeg",
+        "credit": "Auguste Léon / Public domain",
+        "p2": "./assets/December28/leonardo1.jpeg",
+        "c2": "Auguste Léon / Public domain",
+        "p3": "./assets/December28/leonardo2.jpeg",
+        "c3": "MdeVicente / CC0",
+        "p4": "./assets/December28/leonardo2.jpeg",
+        "c4": "MdeVicente / CC0",
+        "p5": "./assets/December28/leonardo3.jpeg",
+        "c5": "Cmglee / CC BY-SA 3.0",
+        "lat": 43.263,
+        "lng": -2.935,
+        "labelLat": 35,
+        "labelLng": -50,
+        "trivia": "Leonardo Torres Quevedo, born December 28, 1852, in Santa Cruz de Iguña, Spain. His father was a railway engineer, and Leonardo went to school for engineering. Relatives of his father died, and he received an inheritance ... it was enough money to spend his life doing what he loved, tinkering with machines.(p)In the early 1900s, he was designing airships. He wanted to test them without putting a pilot's life at risk, so he invented a machine that could receive wireless commands and carry them out. He called it the Telekino. In 1906, he used the Telekino to guide a boat. In front of the King of Spain and a crowd in Bilbao, Leonardo stood on shore and steered his boat around the harbor without touching it.(p)In 1912, he built a machine that played a limited form of chess. You controlled a king, and the machine controlled a king and a rook. It figured out where to move its pieces, detected when you made an illegal move, and worked its way toward checkmate. It always won.(p)In 1920, he demonstrated a machine that let you type a math problem on a typewriter ... the machine would calculate the answer and type it back to you.(p)He designed some of the first cable cars to carry people ... including one over the waters of the Niagara River in Canada. It's there, running today, more than a hundred years later.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Leonardo_Torres_Quevedo",
+          "https://en.wikipedia.org/wiki/El_Ajedrecista",
+          "https://history-computer.com/People/TorresBio.html"
+        ]
+      },
+      {
+        "id": "2026-12-28-inyumba",
+        "title": "The Borrowed Skirt",
+        "name": "Kigali, Rwanda",
+        "orangeText": "Plastic bags have been banned here since 2008.",
+        "showTriviaPicture": "./assets/December28/aloisea1.jpeg",
+        "credit": "UNCTAD / CC BY-SA 2.0",
+        "p2": "./assets/December28/aloisea1.jpeg",
+        "c2": "UNCTAD / CC BY-SA 2.0",
+        "p3": "./assets/December28/aloisea2.jpeg",
+        "c3": "Department of Defense",
+        "p4": "./assets/December28/aloisea2.jpeg",
+        "c4": "Department of Defense",
+        "p5": "./assets/December28/aloisea3.jpeg",
+        "c5": "DFID / CC BY 2.0",
+        "lat": -1.9441,
+        "lng": 30.0619,
+        "labelLat": 25,
+        "labelLng": 75,
+        "trivia": "Rwanda is a country with two major ethnic groups, the Hutu and the Tutsi. In the years around Rwanda's independence (1962), violence against the Tutsi drove thousands of families out of the country. Aloisea Inyumba, born December 28, 1964, in Uganda. Aloisea's father had been killed in Rwanda, and her mother, pregnant with Aloisea, fled to Uganda with her five children.(p)Aloisea grew up as a refugee. She studied social work, and joined the Rwandan Patriotic Front (RPF), a movement fighting to return refugees to Rwanda. In 1994, Rwanda collapsed into genocide. Hutu extremists set out to kill every Tutsi. In July, the RPF defeated the government forces, ending the genocide. Aloisea was appointed as a government minister, responsible for women and children. She was 29.(p)She didn't have anything appropriate to wear to her swearing-in ceremony, so she borrowed a skirt from her mother. It had a torn seam, which she hid under a long T-shirt.(p)Her first job was to organize the burial of the dead. Her second was to find homes for the hundreds of thousands of children who had lost their parents. Aloisea wanted these children to grow up in families, not orphanages. She launched a national adoption campaign, encouraging Hutu women to take in Tutsi children, and Tutsi women to take in Hutu children. She called the campaign, \"Each one, take one\".(p)Six years later, the number of children without a family had fallen by more than 99%. From ~500,000 to under 4,000.",
+        "sources": [
+          "https://news.harvard.edu/gazette/story/2000/11/spirit-of-rwanda/",
+          "https://www.inclusivesecurity.org/wp-content/uploads/2012/08/110_moving_beyond_silence.pdf",
+          "https://en.wikipedia.org/wiki/Aloisea_Inyumba"
+        ]
+      },
+      {
+        "id": "2026-12-28-eagle",
+        "title": "417 Pairs",
+        "name": "Unalaska, Aleutian Islands, Alaska, USA",
+        "orangeText": "One of the highest concentrations of bald eagles in Alaska.",
+        "showTriviaPicture": "./assets/December28/rachel1.jpeg",
+        "credit": "U.S. Fish and Wildlife Service",
+        "p2": "./assets/December28/rachel1.jpeg",
+        "c2": "U.S. Fish and Wildlife Service",
+        "p3": "./assets/December28/rachel2.jpeg",
+        "c3": "Frank John Aleksandrowicz / National Archives",
+        "p4": "./assets/December28/rachel3.jpeg",
+        "c4": "James Brooks / CC BY 2.0",
+        "p5": "./assets/December28/rachel3.jpeg",
+        "c5": "James Brooks / CC BY 2.0",
+        "s3": "./assets/December28/eagle.mp3",
+        "s4": "./assets/December28/eagle.mp3",
+        "s5": "./assets/December28/eagle.mp3",
+        "lat": 53.8826,
+        "lng": -166.5313,
+        "labelLat": 40,
+        "labelLng": 170,
+        "trivia": "In 1962, a marine biologist named Rachel Carson published 'Silent Spring', a book warning that a popular pesticide called DDT was killing birds. The chemical industry called her hysterical ... they said she was a woman who didn't understand science.(p)DDT didn't kill eagles directly. It thinned their eggshells. When bald eagles sat on their nests, they crushed their own eggs. By the early 1960s, the entire population of bald eagles in the lower 48 states was down to just 417 nesting pairs. The rest held on in Canada, Alaska ... and out here, on the Aleutian Islands.(p)At the dawn of the Industrial Revolution, we didn't really prioritize the environment. In 1969, the Cuyahoga River in Ohio caught on fire from all the pollution. It wasn't the first time. The river had burned at least a dozen times since 1868. Smog choked Los Angeles. Lake Erie was declared 'dead'. (p)The public demanded action. The Environmental Protection Agency was created in 1970. In 1972, the EPA banned DDT. And today, December 28, 1973, President Nixon signed the Endangered Species Act. \"Nothing is more priceless and more worthy of preservation than the rich array of animal life with which our country has been blessed.\"(p)The bald eagle became the law's greatest success story. Today, there are more than 300,000 bald eagles in the lower 48 states and over 70,000 nesting pairs.(n)(n)Nearly every time a bald eagle screams in a movie, you're actually hearing a red-tailed hawk. Hollywood dubs it in, because a real bald eagle sounds ... kind of adorable. Make sure your sound is on, tap this text, and you'll hear the real thing.",
+        "sources": [
+          "https://www.fws.gov/press-release/2021-03/americas-bald-eagle-population-continues-soar",
+          "https://www.epa.gov/archive/epa/aboutepa/ddt-ban-takes-effect.html",
+          "https://www.presidency.ucsb.edu/documents/statement-signing-the-endangered-species-act-1973"
+        ]
+      },
+      {
+        "id": "2026-12-28-galileo",
+        "title": "The Faint Star",
+        "name": "Florence, Italy",
+        "orangeText": "Capital of Italy from 1865 to 1871.",
+        "showTriviaPicture": "./assets/December28/galileo1.jpeg",
+        "credit": "Justus Sustermans / Public domain",
+        "p2": "./assets/December28/galileo1.jpeg",
+        "c2": "Justus Sustermans / Public domain",
+        "p3": "./assets/December28/galileo2.jpeg",
+        "c3": "Galileo Galilei / Public domain",
+        "p4": "./assets/December28/galileo3.jpeg",
+        "c4": "Galileo Galilei / Biblioteca Nazionale Centrale di Firenze",
+        "p5": "./assets/December28/galileo3.jpeg",
+        "c5": "Galileo Galilei / Biblioteca Nazionale Centrale di Firenze",
+        "lat": 43.7699,
+        "lng": 11.2556,
+        "labelLat": 25,
+        "labelLng": 11,
+        "trivia": "In 1609, Galileo Galilei made his first telescope. The first one was ~3x magnification, but within a few months, he had made another, more powerful one that magnified things by ~20x. Every night, he pointed it at the sky, and saw things no human had ever seen before.(p)He discovered mountains on the Moon. He found there were four moons orbiting Jupiter. He found strange 'appendages' on Saturn (it turns out they were rings). (p)Today, December 28, 1612, while tracking Jupiter's moons, he drew a faint 'fixed star' beside Jupiter in his notebook. A month later, he drew it again ... in a slightly different place. He wrote down in his notebook that they \"seemed farther apart\". (p)For the man who was holding humanity's first quality telescope, there were so many discoveries ... this one seems to have gotten lost somewhere along the way.(p)169 years later, Uranus was discovered. Its orbit was odd ... it had a slight wobble. In 1846, a French mathematician named Urbain Le Verrier calculated the orbit of an undiscovered planet that could explain that wobble. He sent his calculations to an astronomer in Berlin, who pointed his telescope at that patch of sky. He found Neptune that same night.(p)In 1979, an astronomer named Charles Kowal was trying to figure out what Galileo had seen that night ... and he wondered, where in the night sky was Neptune in December 1612? Answer: right next to Jupiter. Galileo had seen the 8th planet in our solar system, 234 years before anyone knew it was there.",
+        "sources": [
+          "http://www.dioi.org/vols/wf0.pdf",
+          "https://arxiv.org/pdf/2207.06097",
+          "https://en.wikipedia.org/wiki/Discovery_of_Neptune"
+        ]
+      }
+    ],
+    "readOrder": [
+      "2026-12-28-nichols",
+      "2026-12-28-torres",
+      "2026-12-28-inyumba",
+      "2026-12-28-eagle",
+      "2026-12-28-galileo"
+    ],
+    "scoring": {
+      "_comment": "Round-scoring floors read at runtime by web (index.html/beta.html via js/scoring-config.js) AND iOS (ScoringConfig.swift). Edit roundScoring below to change scoring on BOTH platforms at once — no app release needed. Clients fall back to their built-in defaults (country 25 / continent 10 / cap 80) if this file is unreachable. iOS only picks up changes once a build containing ScoringConfig.swift is live and adopted.",
+      "version": 2,
+      "updated": "2026-06-19",
+      "roundScoring": {
+        "countryFloor": 25,
+        "continentFloor": 10,
+        "scoreCap": 80
+      }
+    }
+  }
+}

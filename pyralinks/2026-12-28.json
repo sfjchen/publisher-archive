@@ -1,0 +1,71 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "pyralinks",
+  "editionId": "2026-12-28",
+  "sourceDate": "2026-12-28",
+  "sourceUrl": "https://www.pyralinks.com/",
+  "payload": {
+    "category": "pyraphemes",
+    "nodes": [
+      {
+        "text": "fra"
+      },
+      {
+        "text": "y",
+        "clue": "unravel at the edges; fight or brawl"
+      },
+      {
+        "text": "mes",
+        "clue": "borders or supporting structures; falsely incriminates"
+      },
+      {
+        "text": "ang",
+        "clue": "active, bright force paired with yin"
+      },
+      {
+        "text": "ep",
+        "clue": "casual way of saying yes"
+      },
+      {
+        "text": "sed",
+        "clue": "made untidy or dirty; tampered or meddled"
+      },
+      {
+        "text": "a",
+        "clue": "flat-topped hill with steep sides"
+      },
+      {
+        "text": "ler",
+        "clue": "person who fishes with a rod and line"
+      },
+      {
+        "text": "rily",
+        "clue": "in a way showing anger or strong displeasure"
+      },
+      {
+        "text": "silon",
+        "clue": "fifth Greek letter; tiny positive quantity in math"
+      },
+      {
+        "text": "ically",
+        "clue": "on a grand or heroic scale; extremely"
+      },
+      {
+        "text": "uctive",
+        "clue": "alluring and tempting, often sexually"
+      },
+      {
+        "text": "ated",
+        "clue": "calmed or made drowsy with medication"
+      },
+      {
+        "text": "bate",
+        "clue": "lessen in intensity, as a storm"
+      },
+      {
+        "text": "bandon",
+        "clue": "leave someone or something behind for good"
+      }
+    ]
+  }
+}

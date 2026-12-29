@@ -1,0 +1,304 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "worldle",
+  "editionId": "2026-12-28",
+  "sourceDate": "2026-12-28",
+  "sourceUrl": "https://cdn-assets.teuteuf.fr/data/worldle/games/2026/2026-12-28.json",
+  "payload": {
+    "countryCode": "UY",
+    "landmarkData": {
+      "landmarkCode": 1003,
+      "imageCode": 3
+    },
+    "factData": {
+      "generalFactCode": 2,
+      "historyFactCode": 1
+    },
+    "bonus": {
+      "neighbours": [
+        "AR",
+        "BR"
+      ],
+      "capital": {
+        "capitals": [
+          {
+            "index": 724,
+            "name": "Montevideo",
+            "acceptedNames": [
+              "Montevideo",
+              "モンテビデオ",
+              "Montevidéu"
+            ]
+          }
+        ],
+        "pinpoint": {
+          "rightIds": [
+            "right-724"
+          ],
+          "wrongIds": [
+            "wrong-0",
+            "wrong-1",
+            "wrong-2"
+          ]
+        }
+      },
+      "orientation": {
+        "fromCapitalName": "Montevideo",
+        "toCountryCode": "AR",
+        "toCountryName": "Argentina",
+        "toCapitalName": "Buenos Aires",
+        "targetBearingDeg": 279,
+        "targetDistanceKm": 204
+      },
+      "flag": {
+        "choices": [
+          "BR",
+          "UY",
+          "CL",
+          "FK",
+          "AR",
+          "PY",
+          "BO",
+          "GS"
+        ]
+      },
+      "trivia": {
+        "facts": {
+          "mode": "true",
+          "choices": [
+            "hasMetro",
+            "hasGoogleStreetView",
+            "drivesLeft",
+            "isMonarchy"
+          ],
+          "answer": "hasGoogleStreetView"
+        },
+        "general": {
+          "question": "In Uruguay, friends often pass around a shared gourd filled with _______ sipped through a metal straw called a bombilla.",
+          "choices": [
+            "Oolong Tea",
+            "Matcha",
+            "Yerba Mate",
+            "Masala Chai"
+          ],
+          "answer": "Yerba Mate"
+        },
+        "history": {
+          "question": "In the early 1900s, Uruguay’s progressive social reforms and relative prosperity earned it the nickname “the _______ of South America.”",
+          "choices": [
+            "Belgium",
+            "Denmark",
+            "Norway",
+            "Switzerland"
+          ],
+          "answer": "Switzerland"
+        }
+      },
+      "landmark": {
+        "landmarkCode": 1003,
+        "imageCode": 3,
+        "name": "Salvo Palace",
+        "imageChoices": [
+          {
+            "landmarkCode": 535,
+            "imageCode": 1,
+            "countryCode": "KI",
+            "name": "Kiritimati"
+          },
+          {
+            "landmarkCode": 1003,
+            "imageCode": 3,
+            "countryCode": "UY",
+            "name": "Salvo Palace"
+          },
+          {
+            "landmarkCode": 131,
+            "imageCode": 1,
+            "countryCode": "BT",
+            "name": "Dochula Pass"
+          },
+          {
+            "landmarkCode": 477,
+            "imageCode": 1,
+            "countryCode": "IQ",
+            "name": "Erbil Citadel"
+          }
+        ],
+        "nameChoices": [
+          {
+            "landmarkCode": 1058,
+            "imageCode": 1,
+            "countryCode": "AG",
+            "name": "Nelson's Dockyard"
+          },
+          {
+            "landmarkCode": 934,
+            "imageCode": 1,
+            "countryCode": "TL",
+            "name": "Motael Church"
+          },
+          {
+            "landmarkCode": 650,
+            "imageCode": 1,
+            "countryCode": "FM",
+            "name": "Chuuk Lagoon"
+          },
+          {
+            "landmarkCode": 438,
+            "imageCode": 1,
+            "countryCode": "HM",
+            "name": "Atlas Cove"
+          },
+          {
+            "landmarkCode": 35,
+            "imageCode": 1,
+            "countryCode": "AI",
+            "name": "Wallblake House"
+          },
+          {
+            "landmarkCode": 157,
+            "imageCode": 1,
+            "countryCode": "VG",
+            "name": "Cane Garden Bay"
+          },
+          {
+            "landmarkCode": 380,
+            "imageCode": 1,
+            "countryCode": "DE",
+            "name": "Cologne Cathedral"
+          },
+          {
+            "landmarkCode": 1003,
+            "imageCode": 3,
+            "countryCode": "UY",
+            "name": "Salvo Palace"
+          }
+        ]
+      },
+      "emblem": {
+        "choices": [
+          "AD",
+          "IE",
+          "AL",
+          "SB",
+          "UY",
+          "GD",
+          "FI",
+          "BM"
+        ]
+      },
+      "spokenLanguages": {
+        "languages": [
+          {
+            "code": "spa",
+            "name": "Spanish",
+            "percentage": 99,
+            "phrase": "Me llamo"
+          },
+          {
+            "code": "por",
+            "name": "Portuguese",
+            "percentage": 1,
+            "phrase": "Meu nome é"
+          }
+        ],
+        "choices": [
+          {
+            "code": "por",
+            "name": "Portuguese"
+          },
+          {
+            "code": "ese",
+            "name": "Ese Ejja"
+          },
+          {
+            "code": "bwq",
+            "name": "Bobo"
+          },
+          {
+            "code": "spa",
+            "name": "Spanish"
+          },
+          {
+            "code": "fij",
+            "name": "Fijian"
+          },
+          {
+            "code": "fan",
+            "name": "Fang"
+          },
+          {
+            "code": "asm",
+            "name": "Assamese"
+          },
+          {
+            "code": "sat",
+            "name": "Santali"
+          }
+        ]
+      },
+      "gdp": {
+        "perCapita": 27339,
+        "bracket": "$20K - $40K"
+      },
+      "populationCurrency": {
+        "population": {
+          "value": 3499451,
+          "bracket": "3 - 5 million",
+          "choices": [
+            "< 3 million",
+            "3 - 5 million",
+            "5 - 8 million",
+            "8+ million"
+          ]
+        },
+        "currency": {
+          "name": "Peso",
+          "choices": [
+            "Real",
+            "Guarani",
+            "Peso",
+            "Dollar"
+          ]
+        }
+      },
+      "populousCities": [
+        {
+          "index": 724,
+          "name": "Montevideo",
+          "population": 1287452
+        },
+        {
+          "index": 726,
+          "name": "Salto",
+          "population": 114084
+        },
+        {
+          "index": 725,
+          "name": "Ciudad de la Costa",
+          "population": 113252
+        },
+        {
+          "index": 1558,
+          "name": "Maldonado",
+          "population": 102000
+        }
+      ],
+      "area": {
+        "choices": [
+          {
+            "code": "UY",
+            "name": "Uruguay",
+            "size": 175016
+          },
+          {
+            "code": "SR",
+            "name": "Suriname",
+            "size": 163265
+          }
+        ],
+        "largestCode": "UY"
+      }
+    }
+  }
+}

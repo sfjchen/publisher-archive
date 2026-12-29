@@ -1,0 +1,39 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "plain",
+  "editionId": 72,
+  "sourceDate": "2026-12-28",
+  "sourceUrl": "https://playplain.app/archive/72",
+  "payload": {
+    "rounds": [
+      {
+        "prompt": "What is a normal human body temperature?",
+        "reveal": "Round 1 · Body & Mind\nWhat is a normal human body temperature?\nThe answer\n37 °C\nIt changes during the day and is lowest in the early morning."
+      },
+      {
+        "prompt": "How many hours a day does a cat usually sleep?",
+        "reveal": "Round 2 · Body & Mind\nHow many hours a day does a cat usually sleep?\nThe answer\n14 hours\nAnything from 12 to 16 hours is normal. Some cats sleep up to 20."
+      },
+      {
+        "prompt": "How many countries share a land border with Germany?",
+        "reveal": "Round 3 · Planet & Space\nHow many countries share a land border with Germany?\nThe answer\n9 countries\nTogether, these borders run for about 3,750 km."
+      },
+      {
+        "prompt": "In what year did euro notes and coins come into use?",
+        "reveal": "Round 4 · Famous Moments · Golden Round\nIn what year did euro notes and coins come into use?\nThe answer\n2002\nFor its first three years, the euro existed only on bank accounts and screens."
+      },
+      {
+        "prompt": "How long is a tennis court?",
+        "reveal": "Round 5 · Sport by Numbers\nHow long is a tennis court?\nThe answer\n24 m\nIt's 8.23 m wide for singles and 10.97 m for doubles."
+      },
+      {
+        "prompt": "How many people have been to space (100 km or higher)?",
+        "reveal": "Round 6 · Planet & Space\nHow many people have been to space (100 km or higher)?\nThe answer\n746 people\nAs of November 2026. About one in seven of them was a woman."
+      },
+      {
+        "prompt": "In what year was Instagram launched?",
+        "reveal": "Round 7 · Guess the Year · Finale\nIn what year was Instagram launched?\nThe answer\n2010\nAt first it was only for the iPhone."
+      }
+    ]
+  }
+}

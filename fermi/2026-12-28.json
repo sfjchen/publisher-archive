@@ -1,0 +1,32 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "fermi",
+  "editionId": 155,
+  "sourceDate": "2026-12-28",
+  "sourceUrl": "https://fermi.gg/",
+  "payload": {
+    "rounds": [
+      {
+        "id": "q816",
+        "prompt": "How many Dwayne \"The Rock\" Johnsons would it take to weigh as much as the biggest stone at Stonehenge?",
+        "unit": "Dwayne Johnsons",
+        "answer": 305,
+        "source": "English Heritage, WWE"
+      },
+      {
+        "id": "q806",
+        "prompt": "How many times would Rocky have to run up his famous Philadelphia steps to climb the height of Mount Everest?",
+        "unit": "times",
+        "answer": 810,
+        "source": "USGS elevation data"
+      },
+      {
+        "id": "q819",
+        "prompt": "Mike Tyson won 22 fights by first-round knockout. How many minutes did he spend boxing across his whole professional career?",
+        "unit": "minutes",
+        "answer": 610,
+        "source": "ESPN fight-by-fight record"
+      }
+    ]
+  }
+}
