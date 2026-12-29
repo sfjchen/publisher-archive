@@ -1,0 +1,80 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "headcount",
+  "editionId": 69,
+  "sourceDate": "2026-12-28",
+  "sourceUrl": "https://headcountgame.com/archive/69",
+  "payload": {
+    "date": "2026-12-28",
+    "party": {
+      "date": "2026-12-28",
+      "number": 69,
+      "questions": [
+        {
+          "type": "split",
+          "text": "Lunch with your 10-year-old self or your 80-year-old self?",
+          "options": [
+            "80-year-old me",
+            "10-year-old me"
+          ],
+          "crowd": [
+            65,
+            35
+          ]
+        },
+        {
+          "type": "ranking",
+          "text": "Which ran out at your home most recently?",
+          "options": [
+            "Toilet paper",
+            "Laundry detergent",
+            "Dish soap",
+            "Trash bags"
+          ],
+          "crowd": [
+            58,
+            16,
+            13,
+            13
+          ]
+        },
+        {
+          "type": "typical",
+          "text": "How many days a week do you skip deodorant? (0 if never)",
+          "unit": "days",
+          "median": 0
+        },
+        {
+          "type": "underdog",
+          "text": "What do you do with a spider in your home?",
+          "options": [
+            "Squash it",
+            "Get someone else to deal with it",
+            "Catch it and put it outside",
+            "Leave it alone"
+          ],
+          "crowd": [
+            42,
+            34,
+            15,
+            9
+          ]
+        },
+        {
+          "type": "pie",
+          "text": "Your luggage for a week away:",
+          "options": [
+            "Both",
+            "Carry-on only",
+            "Checked bag"
+          ],
+          "crowd": [
+            43,
+            40,
+            17
+          ]
+        }
+      ]
+    }
+  }
+}

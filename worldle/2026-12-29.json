@@ -1,0 +1,308 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "worldle",
+  "editionId": "2026-12-29",
+  "sourceDate": "2026-12-29",
+  "sourceUrl": "https://cdn-assets.teuteuf.fr/data/worldle/games/2026/2026-12-29.json",
+  "payload": {
+    "countryCode": "PA",
+    "landmarkData": {
+      "landmarkCode": 748,
+      "imageCode": 2
+    },
+    "factData": {
+      "generalFactCode": 2,
+      "historyFactCode": 1
+    },
+    "bonus": {
+      "neighbours": [
+        "CO",
+        "CR"
+      ],
+      "capital": {
+        "capitals": [
+          {
+            "index": 528,
+            "name": "Panama City",
+            "acceptedNames": [
+              "Panama City",
+              "Panama Hiria",
+              "Panama-Stadt",
+              "Ciudad de Panamá",
+              "Ville de Panama",
+              "パナマシティ",
+              "Panama-Stad",
+              "Panama",
+              "Cidade do Panamá"
+            ]
+          }
+        ],
+        "pinpoint": {
+          "rightIds": [
+            "right-528"
+          ],
+          "wrongIds": [
+            "wrong-0",
+            "wrong-1",
+            "wrong-2"
+          ]
+        }
+      },
+      "orientation": {
+        "fromCapitalName": "Panama City",
+        "toCountryCode": "CR",
+        "toCountryName": "Costa Rica",
+        "toCapitalName": "San José",
+        "targetBearingDeg": 282,
+        "targetDistanceKm": 510
+      },
+      "flag": {
+        "choices": [
+          "HN",
+          "NI",
+          "JM",
+          "SV",
+          "PA",
+          "CR",
+          "EC",
+          "CO"
+        ]
+      },
+      "trivia": {
+        "facts": {
+          "mode": "true",
+          "choices": [
+            "observesDST",
+            "inCommonwealth",
+            "arabLeague",
+            "hasGoogleStreetView"
+          ],
+          "answer": "hasGoogleStreetView"
+        },
+        "general": {
+          "question": "Despite its name, the classic straw “Panama hat” actually originated in _______.",
+          "choices": [
+            "Colombia",
+            "Mexico",
+            "Bolivia",
+            "Ecuador"
+          ],
+          "answer": "Ecuador"
+        },
+        "history": {
+          "question": "In 1903, Panama broke away from _______ with covert U.S. support, a move that cleared the way for construction of the Panama Canal.",
+          "choices": [
+            "Mexico",
+            "Spain",
+            "Venezuela",
+            "Colombia"
+          ],
+          "answer": "Colombia"
+        }
+      },
+      "landmark": {
+        "landmarkCode": 748,
+        "imageCode": 2,
+        "name": "Old Panama",
+        "imageChoices": [
+          {
+            "landmarkCode": 194,
+            "imageCode": 1,
+            "countryCode": "CV",
+            "name": "Sao Filipe Royale Fortress"
+          },
+          {
+            "landmarkCode": 978,
+            "imageCode": 1,
+            "countryCode": "UA",
+            "name": "Lychakiv Cemetery"
+          },
+          {
+            "landmarkCode": 379,
+            "imageCode": 1,
+            "countryCode": "DE",
+            "name": "Brandenburg Gate"
+          },
+          {
+            "landmarkCode": 748,
+            "imageCode": 2,
+            "countryCode": "PA",
+            "name": "Old Panama"
+          }
+        ],
+        "nameChoices": [
+          {
+            "landmarkCode": 437,
+            "imageCode": 1,
+            "countryCode": "HM",
+            "name": "Big Ben"
+          },
+          {
+            "landmarkCode": 743,
+            "imageCode": 1,
+            "countryCode": "PW",
+            "name": "Rock Islands"
+          },
+          {
+            "landmarkCode": 1018,
+            "imageCode": 1,
+            "countryCode": "VA",
+            "name": "Gardens of Vatican City"
+          },
+          {
+            "landmarkCode": 759,
+            "imageCode": 1,
+            "countryCode": "PE",
+            "name": "Saqsayhuaman"
+          },
+          {
+            "landmarkCode": 84,
+            "imageCode": 1,
+            "countryCode": "BS",
+            "name": "Paradise Island"
+          },
+          {
+            "landmarkCode": 636,
+            "imageCode": 2,
+            "countryCode": "MU",
+            "name": "Seven Colored Earths"
+          },
+          {
+            "landmarkCode": 748,
+            "imageCode": 2,
+            "countryCode": "PA",
+            "name": "Old Panama"
+          },
+          {
+            "landmarkCode": 1002,
+            "imageCode": 1,
+            "countryCode": "VI",
+            "name": "Point Udal"
+          }
+        ]
+      },
+      "emblem": {
+        "choices": [
+          "SN",
+          "GU",
+          "LY",
+          "BW",
+          "LI",
+          "SC",
+          "PT",
+          "PA"
+        ]
+      },
+      "spokenLanguages": {
+        "languages": [
+          {
+            "code": "spa",
+            "name": "Spanish",
+            "phrase": "Me llamo"
+          },
+          {
+            "code": "gym",
+            "name": "Guaymí",
+            "phrase": "Ngo yajebira"
+          }
+        ],
+        "choices": [
+          {
+            "code": "spa",
+            "name": "Spanish"
+          },
+          {
+            "code": "lua",
+            "name": "Tshiluba"
+          },
+          {
+            "code": "twi",
+            "name": "Asante Twi"
+          },
+          {
+            "code": "ful",
+            "name": "Fulani"
+          },
+          {
+            "code": "cbk",
+            "name": "Chavacano"
+          },
+          {
+            "code": "oci",
+            "name": "Occitan"
+          },
+          {
+            "code": "gym",
+            "name": "Guaymí"
+          },
+          {
+            "code": "pus",
+            "name": "Pashto"
+          }
+        ]
+      },
+      "gdp": {
+        "perCapita": 20877,
+        "bracket": "$20K - $40K"
+      },
+      "populationCurrency": {
+        "population": {
+          "value": 4571189,
+          "bracket": "3 - 5 million",
+          "choices": [
+            "< 3 million",
+            "3 - 5 million",
+            "5 - 8 million",
+            "8+ million"
+          ]
+        },
+        "currency": {
+          "name": "Balboa",
+          "choices": [
+            "Peso",
+            "Cordoba",
+            "Dollar",
+            "Balboa"
+          ]
+        }
+      },
+      "populousCities": [
+        {
+          "index": 528,
+          "name": "Panama City",
+          "population": 1086990
+        },
+        {
+          "index": 1054,
+          "name": "San Miguelito",
+          "population": 280777
+        },
+        {
+          "index": 531,
+          "name": "La Chorrera",
+          "population": 161470
+        },
+        {
+          "index": 1461,
+          "name": "Santiago de Veraguas",
+          "population": 88997
+        }
+      ],
+      "area": {
+        "choices": [
+          {
+            "code": "CR",
+            "name": "Costa Rica",
+            "size": 51100
+          },
+          {
+            "code": "PA",
+            "name": "Panama",
+            "size": 75517
+          }
+        ],
+        "largestCode": "PA"
+      }
+    }
+  }
+}

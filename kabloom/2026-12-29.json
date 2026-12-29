@@ -1,0 +1,1462 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "kabloom",
+  "editionId": 65,
+  "sourceDate": "2026-12-29",
+  "sourceUrl": "https://kabloom.io/play/daily",
+  "payload": {
+    "category": "Countries",
+    "readingMs": 2000,
+    "answerMs": 25000,
+    "rounds": [
+      {
+        "prompt": "Name a country with more than 50 million people. That's a lot of company.",
+        "accepted": [
+          "country:CHN",
+          "country:IND",
+          "country:USA",
+          "country:IDN",
+          "country:PAK",
+          "country:NGA",
+          "country:BRA",
+          "country:BGD",
+          "country:RUS",
+          "country:ETH",
+          "country:MEX",
+          "country:JPN",
+          "country:EGY",
+          "country:PHL",
+          "country:COD",
+          "country:VNM",
+          "country:IRN",
+          "=turkey",
+          "country:DEU",
+          "country:THA",
+          "country:TZA",
+          "country:GBR",
+          "country:FRA",
+          "country:ZAF",
+          "country:ITA",
+          "country:KEN",
+          "country:MMR",
+          "country:COL",
+          "country:KOR",
+          "country:SDN",
+          "country:UGA",
+          "country:ESP"
+        ],
+        "publisherQuestion": {
+          "text": "Name a country with more than 50 million people. That's a lot of company.",
+          "short": "Over 50 million people",
+          "seconds": 25,
+          "accept": [
+            "country:CHN",
+            "country:IND",
+            "country:USA",
+            "country:IDN",
+            "country:PAK",
+            "country:NGA",
+            "country:BRA",
+            "country:BGD",
+            "country:RUS",
+            "country:ETH",
+            "country:MEX",
+            "country:JPN",
+            "country:EGY",
+            "country:PHL",
+            "country:COD",
+            "country:VNM",
+            "country:IRN",
+            "country:TUR",
+            "country:DEU",
+            "country:THA",
+            "country:TZA",
+            "country:GBR",
+            "country:FRA",
+            "country:ZAF",
+            "country:ITA",
+            "country:KEN",
+            "country:MMR",
+            "country:COL",
+            "country:KOR",
+            "country:SDN",
+            "country:UGA",
+            "country:ESP"
+          ],
+          "obvious": [
+            "country:CHN"
+          ],
+          "top": [
+            "China",
+            "India",
+            "United States",
+            "Indonesia",
+            "Pakistan",
+            "Nigeria",
+            "Brazil",
+            "Bangladesh"
+          ],
+          "obviousName": "China",
+          "says": {
+            "country:ARG": "About 46 million.",
+            "country:CAN": "About 41 million.",
+            "country:DZA": "About 47 million."
+          },
+          "ready": "One of them built a very long wall.",
+          "closed": true
+        }
+      },
+      {
+        "prompt": "Name a country where someone who led the Soviet Union was born. The history books are out.",
+        "accepted": [
+          "country:RUS",
+          "country:UKR",
+          "country:GEO",
+          "country:BLR",
+          "country:ARM"
+        ],
+        "publisherQuestion": {
+          "text": "Name a country where someone who led the Soviet Union was born. The history books are out.",
+          "short": "Born a Soviet leader",
+          "seconds": 25,
+          "accept": [
+            "country:RUS",
+            "country:UKR",
+            "country:GEO",
+            "country:BLR",
+            "country:ARM"
+          ],
+          "obvious": [
+            "country:RUS"
+          ],
+          "top": [
+            "Russia",
+            "Ukraine",
+            "Georgia",
+            "Belarus",
+            "Armenia"
+          ],
+          "obviousName": "Russia",
+          "says": {
+            "country:KAZ": "Not one of them, no.",
+            "country:POL": "Not one of them, no."
+          },
+          "ready": "It's the biggest country on Earth.",
+          "closed": true
+        }
+      },
+      {
+        "prompt": "Name a country where people traditionally eat with chopsticks. Pass the noodles.",
+        "accepted": [
+          "country:CHN",
+          "country:JPN",
+          "country:KOR",
+          "country:PRK",
+          "country:VNM",
+          "country:TWN",
+          "country:SGP",
+          "country:THA",
+          "country:LAO",
+          "country:KHM",
+          "country:MMR",
+          "country:MNG",
+          "country:MYS",
+          "country:IDN",
+          "country:NPL",
+          "country:BRN"
+        ],
+        "publisherQuestion": {
+          "text": "Name a country where people traditionally eat with chopsticks. Pass the noodles.",
+          "short": "Chopsticks",
+          "seconds": 25,
+          "accept": [
+            "country:CHN",
+            "country:JPN",
+            "country:KOR",
+            "country:PRK",
+            "country:VNM",
+            "country:TWN",
+            "country:SGP",
+            "country:THA",
+            "country:LAO",
+            "country:KHM",
+            "country:MMR",
+            "country:MNG",
+            "country:MYS",
+            "country:IDN",
+            "country:NPL",
+            "country:BRN"
+          ],
+          "obvious": [
+            "country:CHN",
+            "country:JPN"
+          ],
+          "top": [
+            "China",
+            "Japan",
+            "South Korea",
+            "North Korea",
+            "Vietnam",
+            "Taiwan",
+            "Singapore",
+            "Thailand"
+          ],
+          "obviousName": "China",
+          "says": {
+            "country:IND": "Hands and spoons there."
+          },
+          "ready": "Sushi comes from one of them."
+        }
+      },
+      {
+        "prompt": "Tell me a country that has landed a spacecraft on the Moon. One small step.",
+        "accepted": [
+          "country:USA",
+          "country:RUS",
+          "country:CHN",
+          "country:IND",
+          "country:JPN"
+        ],
+        "publisherQuestion": {
+          "text": "Tell me a country that has landed a spacecraft on the Moon. One small step.",
+          "short": "Landed on the Moon",
+          "seconds": 25,
+          "accept": [
+            "country:USA",
+            "country:RUS",
+            "country:CHN",
+            "country:IND",
+            "country:JPN"
+          ],
+          "obvious": [
+            "country:USA"
+          ],
+          "top": [
+            "United States",
+            "Russia",
+            "China",
+            "India",
+            "Japan"
+          ],
+          "obviousName": "United States",
+          "says": {
+            "country:ISR": "It tried. It crashed.",
+            "country:FRA": "Not yet.",
+            "country:GBR": "Not yet."
+          },
+          "ready": "Neil Armstrong planted its flag there.",
+          "closed": true
+        }
+      },
+      {
+        "prompt": "Give me a country where Ford, Toyota or Volkswagen is headquartered. I prefer to stay parked.",
+        "accepted": [
+          "country:USA",
+          "country:JPN",
+          "country:DEU"
+        ],
+        "publisherQuestion": {
+          "text": "Give me a country where Ford, Toyota or Volkswagen is headquartered. I prefer to stay parked.",
+          "short": "Ford, Toyota or VW",
+          "seconds": 25,
+          "accept": [
+            "country:USA",
+            "country:JPN",
+            "country:DEU"
+          ],
+          "obvious": [
+            "country:DEU",
+            "country:USA"
+          ],
+          "top": [
+            "United States",
+            "Japan",
+            "Germany"
+          ],
+          "obviousName": "Germany",
+          "says": {
+            "country:MEX": "Factories, yes. Headquarters, no.",
+            "country:CHN": "Factories, yes. Headquarters, no."
+          },
+          "closed": true
+        }
+      },
+      {
+        "prompt": "Name a country where Disney has a theme park. I'd go for the rides.",
+        "accepted": [
+          "country:USA",
+          "country:CHN",
+          "country:JPN",
+          "country:FRA"
+        ],
+        "publisherQuestion": {
+          "text": "Name a country where Disney has a theme park. I'd go for the rides.",
+          "short": "A Disney park",
+          "seconds": 25,
+          "accept": [
+            "country:USA",
+            "country:CHN",
+            "country:JPN",
+            "country:FRA"
+          ],
+          "obvious": [
+            "country:USA",
+            "country:FRA"
+          ],
+          "top": [
+            "United States",
+            "China",
+            "Japan",
+            "France"
+          ],
+          "obviousName": "United States",
+          "says": {
+            "country:GBR": "No Disney park there.",
+            "country:DEU": "No Disney park there.",
+            "country:ESP": "No Disney park there.",
+            "country:ARE": "Announced. Not open yet."
+          },
+          "closed": true
+        }
+      },
+      {
+        "prompt": "Name a country with the British flag in the corner of its own flag. Get your own.",
+        "accepted": [
+          "country:AUS",
+          "country:NZL",
+          "country:FJI",
+          "country:TUV"
+        ],
+        "publisherQuestion": {
+          "text": "Name a country with the British flag in the corner of its own flag. Get your own.",
+          "short": "British flag in the corner",
+          "seconds": 25,
+          "accept": [
+            "country:AUS",
+            "country:NZL",
+            "country:FJI",
+            "country:TUV"
+          ],
+          "obvious": [
+            "country:AUS"
+          ],
+          "top": [
+            "Australia",
+            "New Zealand",
+            "Fiji",
+            "Tuvalu"
+          ],
+          "obviousName": "Australia",
+          "says": {
+            "country:GBR": "That's the whole flag. I want a corner.",
+            "country:USA": "Hawaii has one. The country doesn't.",
+            "country:CAN": "It did. Until 1965."
+          },
+          "closed": true
+        }
+      },
+      {
+        "prompt": "Name a country with nine or more time zones, counting its overseas territories. I never know when to sleep.",
+        "accepted": [
+          "country:RUS",
+          "country:FRA",
+          "country:USA",
+          "country:GBR",
+          "country:AUS"
+        ],
+        "publisherQuestion": {
+          "text": "Name a country with nine or more time zones, counting its overseas territories. I never know when to sleep.",
+          "short": "Nine or more time zones",
+          "seconds": 25,
+          "accept": [
+            "country:RUS",
+            "country:FRA",
+            "country:USA",
+            "country:GBR",
+            "country:AUS"
+          ],
+          "obvious": [
+            "country:RUS"
+          ],
+          "top": [
+            "Russia",
+            "France",
+            "United States",
+            "United Kingdom",
+            "Australia"
+          ],
+          "obviousName": "Russia",
+          "says": {
+            "country:CAN": "Six.",
+            "country:CHN": "Just one, officially.",
+            "country:BRA": "Four.",
+            "country:IND": "Just one."
+          },
+          "closed": true,
+          "face": "smirk"
+        }
+      }
+    ],
+    "answers": [
+      {
+        "id": "country:CHN",
+        "label": "China",
+        "aliases": [
+          "china",
+          "peoples republic of china",
+          "zhongguo",
+          "zhonghua",
+          "中华人民共和国",
+          "zhonghua renmin gongheguo",
+          "chine",
+          "中国",
+          "China PR",
+          "PRC",
+          "Chine populaire",
+          "Red China",
+          "republica popular china",
+          "republique populaire de chine",
+          "cina",
+          "volksrepublik china",
+          "chna",
+          "Mainland china",
+          "chnia"
+        ]
+      },
+      {
+        "id": "country:IND",
+        "label": "India",
+        "aliases": [
+          "india",
+          "republic of india",
+          "bharat",
+          "bharat ganrajya",
+          "இந த ய",
+          "भ रत",
+          "भ रत गणर ज य",
+          "இந த யக க ட யரச",
+          "Inde",
+          "Dominion of India",
+          "Indian Union",
+          "Union of India",
+          "Indien",
+          "indai",
+          "indya",
+          "inda"
+        ]
+      },
+      {
+        "id": "country:USA",
+        "label": "United States",
+        "aliases": [
+          "united states",
+          "united states of america",
+          "etats unis",
+          "etat unis",
+          "stati uniti",
+          "america",
+          "usa",
+          "us",
+          "u s",
+          "u s a",
+          "estados unidos",
+          "estados unidos de america",
+          "eeuu",
+          "ee uu",
+          "amerika",
+          "merica",
+          "murica",
+          "Les États-Unis d'Amérique",
+          "vereinigte staaten",
+          "verenigde staten",
+          "eua",
+          "amercia"
+        ]
+      },
+      {
+        "id": "country:IDN",
+        "label": "Indonesia",
+        "aliases": [
+          "indonesia",
+          "republic of indonesia",
+          "republik indonesia",
+          "Dutch East Indies",
+          "west papua"
+        ]
+      },
+      {
+        "id": "country:PAK",
+        "label": "Pakistan",
+        "aliases": [
+          "pakistan",
+          "islamic republic of pakistan",
+          "islami jumhuriyaeh pakistan",
+          "پاكستان",
+          "اسلامی جمہوریۂ پاكستان",
+          "Dominion of Pakistan",
+          "paquistão",
+          "pakisan"
+        ]
+      },
+      {
+        "id": "country:NGA",
+        "label": "Nigeria",
+        "aliases": [
+          "nigeria",
+          "federal republic of nigeria",
+          "nijeriya",
+          "naijiria",
+          "Naija"
+        ]
+      },
+      {
+        "id": "country:BRA",
+        "label": "Brazil",
+        "aliases": [
+          "brazil",
+          "federative republic of brazil",
+          "brasil",
+          "republica federativa do brasil",
+          "brasilien",
+          "brazilië",
+          "brazi",
+          "brasiel",
+          "brazilia"
+        ]
+      },
+      {
+        "id": "country:BGD",
+        "label": "Bangladesh",
+        "aliases": [
+          "bangladesh",
+          "peoples republic of bangladesh",
+          "gonoprojatontri bangladesh",
+          "ব ল দ শ",
+          "ব ল দ শ গণপ রজ তন ত র",
+          "Bangla"
+        ]
+      },
+      {
+        "id": "country:RUS",
+        "label": "Russia",
+        "aliases": [
+          "russia",
+          "russian federation",
+          "россииская федерация",
+          "россия",
+          "Rusia",
+          "Russland",
+          "Russie",
+          "Rossiya",
+          "Rosja",
+          "rusland",
+          "Russa",
+          "russsia"
+        ]
+      },
+      {
+        "id": "country:ETH",
+        "label": "Ethiopia",
+        "aliases": [
+          "ethiopia",
+          "federal democratic republic of ethiopia",
+          "ʾityoppya",
+          "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ",
+          "ኢትዮጵያ",
+          "Abyssinia",
+          "äthiopien"
+        ]
+      },
+      {
+        "id": "country:MEX",
+        "label": "Mexico",
+        "aliases": [
+          "mexico",
+          "united mexican states",
+          "mexicanos",
+          "Mexique",
+          "méjico",
+          "messico",
+          "mexcio"
+        ]
+      },
+      {
+        "id": "country:JPN",
+        "label": "Japan",
+        "aliases": [
+          "japan",
+          "nippon",
+          "nihon",
+          "japn",
+          "日本",
+          "Japon",
+          "japão",
+          "giappone",
+          "jpan",
+          "japna"
+        ]
+      },
+      {
+        "id": "country:EGY",
+        "label": "Egypt",
+        "aliases": [
+          "egypt",
+          "arab republic of egypt",
+          "egpt",
+          "مصر",
+          "جمهورية مصر العربية",
+          "Egipto",
+          "Misr",
+          "ägypten",
+          "aegypten"
+        ]
+      },
+      {
+        "id": "country:PHL",
+        "label": "Philippines",
+        "aliases": [
+          "philippines",
+          "republic of the philippines",
+          "republika ng pilipinas",
+          "Filipinas",
+          "las Filipinas",
+          "Philippine Islands",
+          "Iles Philippines",
+          "filippine",
+          "filipijnen"
+        ]
+      },
+      {
+        "id": "country:COD",
+        "label": "DR Congo",
+        "aliases": [
+          "dr congo",
+          "democratic republic of the congo",
+          "congo kinshasa",
+          "congo the democratic republic of the",
+          "democratic republic of congo",
+          "drc",
+          "RDC",
+          "Kongo",
+          "república democrática del congo",
+          "zaire",
+          "dem rep congo"
+        ]
+      },
+      {
+        "id": "country:VNM",
+        "label": "Vietnam",
+        "aliases": [
+          "vietnam",
+          "socialist republic of vietnam",
+          "cong hoa xa hoi chu nghia viet nam",
+          "viet nam",
+          "vietnã",
+          "vietman"
+        ]
+      },
+      {
+        "id": "country:IRN",
+        "label": "Iran",
+        "aliases": [
+          "iran",
+          "islamic republic of iran",
+          "iran islamic republic of",
+          "jomhuri ye eslami ye iran",
+          "ایران",
+          "جمهوری اسلامی ایران",
+          "Persia",
+          "Iranian Republic",
+          "irão",
+          "perse",
+          "persien"
+        ]
+      },
+      {
+        "id": "=turkey",
+        "label": "Turkey",
+        "aliases": [
+          "Turkey (animal)",
+          "turkeys",
+          "turkey bird",
+          "turkye",
+          "trukey",
+          "tukey",
+          "turkie",
+          "turky",
+          "roast turkey",
+          "thanksgiving turkey",
+          "kalkoen",
+          "tacchino",
+          "dinde",
+          "truthahn",
+          "pavo",
+          "a turkey",
+          "turkey bacon",
+          "turkiye",
+          "turkey",
+          "republic of turkiye",
+          "republic of turkey",
+          "turkiye cumhuriyeti",
+          "Turquie",
+          "Turquía",
+          "República de Turquía",
+          "turchia",
+          "türkei"
+        ]
+      },
+      {
+        "id": "country:DEU",
+        "label": "Germany",
+        "aliases": [
+          "germany",
+          "federal republic of germany",
+          "bundesrepublik deutschland",
+          "Allemagne",
+          "Niemcy",
+          "Federated Germany",
+          "West Germany",
+          "alemanha",
+          "duitsland",
+          "alemania",
+          "germania",
+          "deutchland"
+        ]
+      },
+      {
+        "id": "country:THA",
+        "label": "Thailand",
+        "aliases": [
+          "thailand",
+          "kingdom of thailand",
+          "prathet",
+          "thai",
+          "ราชอาณาจ กรไทย",
+          "ratcha anachak thai",
+          "ประเทศไทย",
+          "Siam",
+          "Tailandia",
+          "tailand",
+          "thailan"
+        ]
+      },
+      {
+        "id": "country:TZA",
+        "label": "Tanzania",
+        "aliases": [
+          "tanzania",
+          "united republic of tanzania",
+          "tanzania united republic of",
+          "jamhuri ya muungano wa tanzania"
+        ]
+      },
+      {
+        "id": "country:GBR",
+        "label": "United Kingdom",
+        "aliases": [
+          "united kingdom",
+          "united kingdom of great britain and northern ireland",
+          "great britain",
+          "reino unido",
+          "royaume uni",
+          "uk",
+          "britain",
+          "Großbritannien",
+          "vereinigtes königreich",
+          "verenigd koninkrijk",
+          "gb",
+          "england",
+          "inglend"
+        ]
+      },
+      {
+        "id": "country:FRA",
+        "label": "France",
+        "aliases": [
+          "france",
+          "french republic",
+          "republique francaise",
+          "Frankreich",
+          "Francia",
+          "França",
+          "frankrijk",
+          "la france",
+          "frace",
+          "frnace",
+          "frence"
+        ]
+      },
+      {
+        "id": "country:ZAF",
+        "label": "South Africa",
+        "aliases": [
+          "south africa",
+          "republic of south africa",
+          "suid afrika",
+          "sudafrica",
+          "Afrique du Sud",
+          "RSA",
+          "s africa",
+          "africa do sul"
+        ]
+      },
+      {
+        "id": "country:ITA",
+        "label": "Italy",
+        "aliases": [
+          "italy",
+          "italian republic",
+          "repubblica italiana",
+          "italia",
+          "italien",
+          "l'italia"
+        ]
+      },
+      {
+        "id": "country:KEN",
+        "label": "Kenya",
+        "aliases": [
+          "kenya",
+          "republic of kenya",
+          "jamhuri ya kenya",
+          "quênia"
+        ]
+      },
+      {
+        "id": "country:MMR",
+        "label": "Myanmar",
+        "aliases": [
+          "myanmar",
+          "republic of the union of myanmar",
+          "burma",
+          "pyidaunzu thanmada myama nainngandaw",
+          "မ န မ",
+          "ပ ည ထ င စ သမ မတ မ န မ န င င တ",
+          "Birmania",
+          "Miến Điện",
+          "Birma"
+        ]
+      },
+      {
+        "id": "country:COL",
+        "label": "Colombia",
+        "aliases": [
+          "colombia",
+          "republic of colombia",
+          "republica de colombia",
+          "Columbia",
+          "kolumbien"
+        ]
+      },
+      {
+        "id": "country:KOR",
+        "label": "South Korea",
+        "aliases": [
+          "south korea",
+          "republic of korea",
+          "korea republic of",
+          "korea south",
+          "한국",
+          "대한민국",
+          "rok",
+          "s korea",
+          "kor",
+          "corea del sur",
+          "corea del sud",
+          "coreia do sul",
+          "corée du sud",
+          "südkorea",
+          "zuid-korea",
+          "daehan minguk",
+          "hanguk",
+          "corea"
+        ]
+      },
+      {
+        "id": "country:SDN",
+        "label": "Sudan",
+        "aliases": [
+          "sudan",
+          "republic of the sudan",
+          "jumhuriyat as sudan",
+          "السودان",
+          "جمهورية السودان",
+          "Soudan",
+          "Anglo-Egyptian Sudan",
+          "sudão"
+        ]
+      },
+      {
+        "id": "country:UGA",
+        "label": "Uganda",
+        "aliases": [
+          "uganda",
+          "republic of uganda",
+          "jamhuri ya uganda"
+        ]
+      },
+      {
+        "id": "country:ESP",
+        "label": "Spain",
+        "aliases": [
+          "spain",
+          "kingdom of spain",
+          "reino de espana",
+          "espana",
+          "Espagne",
+          "spagna",
+          "spanien",
+          "spanje",
+          "spian"
+        ]
+      },
+      {
+        "id": "country:UKR",
+        "label": "Ukraine",
+        "aliases": [
+          "ukraine",
+          "ukrayina",
+          "украіна",
+          "Ucrania",
+          "Ukraina Republic",
+          "oekraïne",
+          "UKR"
+        ]
+      },
+      {
+        "id": "country:GEO",
+        "label": "Georgia",
+        "aliases": [
+          "georgia",
+          "sakartvelo",
+          "საქართველო",
+          "Géorgie"
+        ]
+      },
+      {
+        "id": "country:BLR",
+        "label": "Belarus",
+        "aliases": [
+          "belarus",
+          "republic of belarus",
+          "bielarus",
+          "белоруссия",
+          "республика белоруссия",
+          "беларусь",
+          "рэспубліка беларусь",
+          "республика беларусь",
+          "Białoruś",
+          "Biélorussie",
+          "Weissrussland",
+          "Bielorrusia",
+          "Belorussia",
+          "Bielorussia",
+          "Byelorussian SSR",
+          "Byelorussia",
+          "wit-rusland",
+          "white russia",
+          "weißrussland"
+        ]
+      },
+      {
+        "id": "country:ARM",
+        "label": "Armenia",
+        "aliases": [
+          "armenia",
+          "republic of armenia",
+          "hayastan",
+          "հայաստանի հանրապետություն",
+          "հայաստան",
+          "armenien"
+        ]
+      },
+      {
+        "id": "country:PRK",
+        "label": "North Korea",
+        "aliases": [
+          "north korea",
+          "democratic peoples republic of korea",
+          "dprk",
+          "조선민주주의인민공화국",
+          "choson minjujuui inmin konghwaguk",
+          "korea democratic peoples republic of",
+          "조선",
+          "Korea DPR",
+          "Corée du Nord",
+          "Corea del Norte",
+          "Choson",
+          "n korea",
+          "coreia do norte",
+          "nordkorea"
+        ]
+      },
+      {
+        "id": "country:TWN",
+        "label": "Taiwan",
+        "aliases": [
+          "taiwan",
+          "republic of china taiwan",
+          "republic of china",
+          "中華民國",
+          "zhonghua minguo",
+          "chinese taipei",
+          "formosa",
+          "台灣"
+        ]
+      },
+      {
+        "id": "country:SGP",
+        "label": "Singapore",
+        "aliases": [
+          "singapore",
+          "republic of singapore",
+          "singapura",
+          "republik singapura",
+          "新加坡共和国",
+          "ச ங கப ப ர",
+          "ச ங கப ப ர க ட யரச",
+          "新加坡",
+          "singapor",
+          "singapure"
+        ]
+      },
+      {
+        "id": "country:LAO",
+        "label": "Laos",
+        "aliases": [
+          "laos",
+          "lao peoples democratic republic",
+          "sathalanalat paxathipatai paxaxon lao",
+          "loas",
+          "ສປປລາວ",
+          "ສາທາລະນະ ຊາທ ປະໄຕ ຄ ນລາວ ຂອງ",
+          "Lao PDR",
+          "Laos PDR",
+          "Laotian People's Democratic Republic",
+          "Lao",
+          "République démocratique populaire lao",
+          "People's Republic of Laos",
+          "Lao People's Democratic Republic",
+          "república democrática popular lao"
+        ]
+      },
+      {
+        "id": "country:KHM",
+        "label": "Cambodia",
+        "aliases": [
+          "cambodia",
+          "kingdom of cambodia",
+          "ព រ រ ជ ណ ចក រកម ព ជ",
+          "Kampuchea",
+          "Cambodge",
+          "Camboya",
+          "Kambodscha",
+          "Kampuchea Democratic"
+        ]
+      },
+      {
+        "id": "country:MNG",
+        "label": "Mongolia",
+        "aliases": [
+          "mongolia",
+          "монгол улс",
+          "Mongol Uls",
+          "Mongolei",
+          "Mongolsko",
+          "Mongolian People's Republic",
+          "Outer Mongolia",
+          "mongola"
+        ]
+      },
+      {
+        "id": "country:MYS",
+        "label": "Malaysia",
+        "aliases": [
+          "malaysia",
+          "مليسيا",
+          "Malaisie",
+          "malesia",
+          "malasya",
+          "malasia"
+        ]
+      },
+      {
+        "id": "country:NPL",
+        "label": "Nepal",
+        "aliases": [
+          "nepal",
+          "federal democratic republic of nepal",
+          "loktantrik ganatantra nepal",
+          "न प ल",
+          "न प ल स घ य ल कत न त र क गणतन त र",
+          "napal"
+        ]
+      },
+      {
+        "id": "country:BRN",
+        "label": "Brunei",
+        "aliases": [
+          "brunei",
+          "nation of brunei abode of peace",
+          "brunei darussalam",
+          "nation of brunei",
+          "abode of peace",
+          "bruney",
+          "negara brunei darussalam"
+        ]
+      },
+      {
+        "id": "country:AUS",
+        "label": "Australia",
+        "aliases": [
+          "australia",
+          "commonwealth of australia",
+          "aus",
+          "oz",
+          "straya",
+          "austrlia"
+        ]
+      },
+      {
+        "id": "country:NZL",
+        "label": "New Zealand",
+        "aliases": [
+          "new zealand",
+          "aotearoa",
+          "nueva zelanda",
+          "nouvelle zelande",
+          "nova zelandia",
+          "Nieuw-Zeeland",
+          "neuseeland",
+          "nz"
+        ]
+      },
+      {
+        "id": "country:FJI",
+        "label": "Fiji",
+        "aliases": [
+          "fiji",
+          "republic of fiji",
+          "viti",
+          "matanitu ko viti",
+          "fiji ganarajya",
+          "figi",
+          "fidschi",
+          "फ ज",
+          "र पब ल क ऑफ फ ज",
+          "fiyi",
+          "fiji islands"
+        ]
+      },
+      {
+        "id": "country:TUV",
+        "label": "Tuvalu",
+        "aliases": [
+          "tuvalu",
+          "îles tuvalu",
+          "islas tuvalu"
+        ]
+      }
+    ],
+    "publisherDay": {
+      "n": 65,
+      "v": 1,
+      "start": "t_country",
+      "questions": [
+        {
+          "text": "Name a country with more than 50 million people. That's a lot of company.",
+          "short": "Over 50 million people",
+          "seconds": 25,
+          "accept": [
+            "country:CHN",
+            "country:IND",
+            "country:USA",
+            "country:IDN",
+            "country:PAK",
+            "country:NGA",
+            "country:BRA",
+            "country:BGD",
+            "country:RUS",
+            "country:ETH",
+            "country:MEX",
+            "country:JPN",
+            "country:EGY",
+            "country:PHL",
+            "country:COD",
+            "country:VNM",
+            "country:IRN",
+            "country:TUR",
+            "country:DEU",
+            "country:THA",
+            "country:TZA",
+            "country:GBR",
+            "country:FRA",
+            "country:ZAF",
+            "country:ITA",
+            "country:KEN",
+            "country:MMR",
+            "country:COL",
+            "country:KOR",
+            "country:SDN",
+            "country:UGA",
+            "country:ESP"
+          ],
+          "obvious": [
+            "country:CHN"
+          ],
+          "top": [
+            "China",
+            "India",
+            "United States",
+            "Indonesia",
+            "Pakistan",
+            "Nigeria",
+            "Brazil",
+            "Bangladesh"
+          ],
+          "obviousName": "China",
+          "says": {
+            "country:ARG": "About 46 million.",
+            "country:CAN": "About 41 million.",
+            "country:DZA": "About 47 million."
+          },
+          "ready": "One of them built a very long wall.",
+          "closed": true
+        },
+        {
+          "text": "Name a country where someone who led the Soviet Union was born. The history books are out.",
+          "short": "Born a Soviet leader",
+          "seconds": 25,
+          "accept": [
+            "country:RUS",
+            "country:UKR",
+            "country:GEO",
+            "country:BLR",
+            "country:ARM"
+          ],
+          "obvious": [
+            "country:RUS"
+          ],
+          "top": [
+            "Russia",
+            "Ukraine",
+            "Georgia",
+            "Belarus",
+            "Armenia"
+          ],
+          "obviousName": "Russia",
+          "says": {
+            "country:KAZ": "Not one of them, no.",
+            "country:POL": "Not one of them, no."
+          },
+          "ready": "It's the biggest country on Earth.",
+          "closed": true
+        },
+        {
+          "text": "Name a country where people traditionally eat with chopsticks. Pass the noodles.",
+          "short": "Chopsticks",
+          "seconds": 25,
+          "accept": [
+            "country:CHN",
+            "country:JPN",
+            "country:KOR",
+            "country:PRK",
+            "country:VNM",
+            "country:TWN",
+            "country:SGP",
+            "country:THA",
+            "country:LAO",
+            "country:KHM",
+            "country:MMR",
+            "country:MNG",
+            "country:MYS",
+            "country:IDN",
+            "country:NPL",
+            "country:BRN"
+          ],
+          "obvious": [
+            "country:CHN",
+            "country:JPN"
+          ],
+          "top": [
+            "China",
+            "Japan",
+            "South Korea",
+            "North Korea",
+            "Vietnam",
+            "Taiwan",
+            "Singapore",
+            "Thailand"
+          ],
+          "obviousName": "China",
+          "says": {
+            "country:IND": "Hands and spoons there."
+          },
+          "ready": "Sushi comes from one of them."
+        },
+        {
+          "text": "Tell me a country that has landed a spacecraft on the Moon. One small step.",
+          "short": "Landed on the Moon",
+          "seconds": 25,
+          "accept": [
+            "country:USA",
+            "country:RUS",
+            "country:CHN",
+            "country:IND",
+            "country:JPN"
+          ],
+          "obvious": [
+            "country:USA"
+          ],
+          "top": [
+            "United States",
+            "Russia",
+            "China",
+            "India",
+            "Japan"
+          ],
+          "obviousName": "United States",
+          "says": {
+            "country:ISR": "It tried. It crashed.",
+            "country:FRA": "Not yet.",
+            "country:GBR": "Not yet."
+          },
+          "ready": "Neil Armstrong planted its flag there.",
+          "closed": true
+        },
+        {
+          "text": "Give me a country where Ford, Toyota or Volkswagen is headquartered. I prefer to stay parked.",
+          "short": "Ford, Toyota or VW",
+          "seconds": 25,
+          "accept": [
+            "country:USA",
+            "country:JPN",
+            "country:DEU"
+          ],
+          "obvious": [
+            "country:DEU",
+            "country:USA"
+          ],
+          "top": [
+            "United States",
+            "Japan",
+            "Germany"
+          ],
+          "obviousName": "Germany",
+          "says": {
+            "country:MEX": "Factories, yes. Headquarters, no.",
+            "country:CHN": "Factories, yes. Headquarters, no."
+          },
+          "closed": true
+        },
+        {
+          "text": "Name a country where Disney has a theme park. I'd go for the rides.",
+          "short": "A Disney park",
+          "seconds": 25,
+          "accept": [
+            "country:USA",
+            "country:CHN",
+            "country:JPN",
+            "country:FRA"
+          ],
+          "obvious": [
+            "country:USA",
+            "country:FRA"
+          ],
+          "top": [
+            "United States",
+            "China",
+            "Japan",
+            "France"
+          ],
+          "obviousName": "United States",
+          "says": {
+            "country:GBR": "No Disney park there.",
+            "country:DEU": "No Disney park there.",
+            "country:ESP": "No Disney park there.",
+            "country:ARE": "Announced. Not open yet."
+          },
+          "closed": true
+        },
+        {
+          "text": "Name a country with the British flag in the corner of its own flag. Get your own.",
+          "short": "British flag in the corner",
+          "seconds": 25,
+          "accept": [
+            "country:AUS",
+            "country:NZL",
+            "country:FJI",
+            "country:TUV"
+          ],
+          "obvious": [
+            "country:AUS"
+          ],
+          "top": [
+            "Australia",
+            "New Zealand",
+            "Fiji",
+            "Tuvalu"
+          ],
+          "obviousName": "Australia",
+          "says": {
+            "country:GBR": "That's the whole flag. I want a corner.",
+            "country:USA": "Hawaii has one. The country doesn't.",
+            "country:CAN": "It did. Until 1965."
+          },
+          "closed": true
+        },
+        {
+          "text": "Name a country with nine or more time zones, counting its overseas territories. I never know when to sleep.",
+          "short": "Nine or more time zones",
+          "seconds": 25,
+          "accept": [
+            "country:RUS",
+            "country:FRA",
+            "country:USA",
+            "country:GBR",
+            "country:AUS"
+          ],
+          "obvious": [
+            "country:RUS"
+          ],
+          "top": [
+            "Russia",
+            "France",
+            "United States",
+            "United Kingdom",
+            "Australia"
+          ],
+          "obviousName": "Russia",
+          "says": {
+            "country:CAN": "Six.",
+            "country:CHN": "Just one, officially.",
+            "country:BRA": "Four.",
+            "country:IND": "Just one."
+          },
+          "closed": true,
+          "face": "smirk"
+        }
+      ],
+      "route": [
+        "country:NGA",
+        "country:GEO",
+        "country:VNM",
+        "country:IND",
+        "country:DEU",
+        "country:JPN",
+        "country:NZL",
+        "country:FRA"
+      ],
+      "routeNames": [
+        "Nigeria",
+        "Georgia",
+        "Vietnam",
+        "India",
+        "Germany",
+        "Japan",
+        "New Zealand",
+        "France"
+      ]
+    }
+  }
+}

@@ -1,0 +1,362 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "statlas",
+  "editionId": 32,
+  "sourceDate": "2026-12-29",
+  "sourceUrl": "https://geographido.com/statlas",
+  "payload": {
+    "quizRamp": [
+      [
+        0.9,
+        0.91,
+        0.98
+      ],
+      [
+        0.73,
+        0.77,
+        0.98
+      ],
+      [
+        0.52,
+        0.58,
+        0.94
+      ],
+      [
+        0.27,
+        0.28,
+        0.7
+      ]
+    ],
+    "rounds": [
+      {
+        "answer": {
+          "id": "local-soiltype-gleysols",
+          "name": "Chance of waterlogged soil",
+          "definition": "How likely the soil is to be a Gleysol, soil soaked by groundwater, estimated from soil samples and maps of climate, rock and terrain.",
+          "legend": [
+            "0%",
+            "20% or more"
+          ],
+          "source": "ISRIC SoilGrids 2017",
+          "licence": "ODbL",
+          "group": "earth"
+        },
+        "choices": [
+          {
+            "id": "local-soiltype-gleysols",
+            "name": "Chance of waterlogged soil",
+            "definition": "How likely the soil is to be a Gleysol, soil soaked by groundwater, estimated from soil samples and maps of climate, rock and terrain.",
+            "legend": [
+              "0%",
+              "20% or more"
+            ],
+            "source": "ISRIC SoilGrids 2017",
+            "licence": "ODbL",
+            "group": "earth"
+          },
+          {
+            "id": "local-soiltype-calcisols",
+            "name": "Chance of lime-rich soil",
+            "definition": "How likely the soil is to be a Calcisol, dry-land soil with a layer of lime, estimated from soil samples and maps of climate, rock and terrain.",
+            "legend": [
+              "0%",
+              "23% or more"
+            ],
+            "source": "ISRIC SoilGrids 2017",
+            "licence": "ODbL",
+            "group": "earth"
+          },
+          {
+            "id": "local-near-eclipse-2017",
+            "name": "Distance to the 2017 total solar eclipse path",
+            "definition": "Straight-line distance to the path of totality on 21 August 2017, where the Moon covered the whole Sun.",
+            "legend": [
+              "0 km",
+              "9,700 km or more"
+            ],
+            "source": "Eclipse Predictions by Fred Espenak, NASA’s GSFC",
+            "licence": "free to use with credit",
+            "group": "distance"
+          },
+          {
+            "id": "local-range-myotis-daubentonii",
+            "name": "Daubenton’s bat range",
+            "definition": "Percentage of land within 350 km in the mapped range of Myotis daubentonii. This measures range, not abundance.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 59.2,
+              "lon": 62.3
+            }
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-near-eclipse-2027",
+          "name": "Distance to the 2027 total solar eclipse path",
+          "definition": "Straight-line distance to the path of totality on 2 August 2027, where the Moon will cover the whole Sun.",
+          "legend": [
+            "0 km",
+            "7,700 km or more"
+          ],
+          "source": "Eclipse Predictions by Fred Espenak, NASA’s GSFC",
+          "licence": "free to use with credit",
+          "group": "distance"
+        },
+        "choices": [
+          {
+            "id": "local-suitable-sorghum",
+            "name": "Suitability for growing sorghum",
+            "definition": "How well local conditions suit this crop according to the 2024 model. A high score does not mean the crop is grown here. Places without data stay flat.",
+            "legend": [
+              "0",
+              "1"
+            ],
+            "source": "Wang and Dong, Global crop suitability",
+            "licence": "CC BY 4.0",
+            "group": "earth"
+          },
+          {
+            "id": "local-near-eclipse-2027",
+            "name": "Distance to the 2027 total solar eclipse path",
+            "definition": "Straight-line distance to the path of totality on 2 August 2027, where the Moon will cover the whole Sun.",
+            "legend": [
+              "0 km",
+              "7,700 km or more"
+            ],
+            "source": "Eclipse Predictions by Fred Espenak, NASA’s GSFC",
+            "licence": "free to use with credit",
+            "group": "distance"
+          },
+          {
+            "id": "local-near-world-cup-final",
+            "name": "Distance to a World Cup final host",
+            "definition": "Straight-line distance to the nearest World Cup final host. The places where a men's football World Cup was decided, up to East Rutherford, New Jersey, in 2026.",
+            "legend": [
+              "0 km",
+              "6,800 km or more"
+            ],
+            "source": "FIFA",
+            "licence": "",
+            "group": "distance"
+          },
+          {
+            "id": "local-near-growth",
+            "name": "Population growth within 500 km",
+            "definition": "Percentage growth between 1975 and 2025 within 500 km, on a one-degree grid. Areas starting below 10,000 people stay flat. Places without data stay flat.",
+            "legend": [
+              "-18.29% or less",
+              "620% or more"
+            ],
+            "source": "European Commission JRC, GHS-POP",
+            "licence": "CC BY 4.0",
+            "group": "earth"
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-countries-2000",
+          "name": "Countries within 2,000 km",
+          "definition": "How many countries and territories have land within 2,000 km, counting the one you are in. A few tiny ones are smaller than the globe’s grid.",
+          "legend": [
+            "0 countries",
+            "46 countries or more"
+          ],
+          "source": "Natural Earth and Wikidata",
+          "licence": "public domain",
+          "group": "earth"
+        },
+        "choices": [
+          {
+            "id": "local-near-eclipse-1991",
+            "name": "Distance to the 1991 total solar eclipse path",
+            "definition": "Straight-line distance to the path of totality on 11 July 1991, where the Moon covered the whole Sun. One of the longest of the century, at almost 7 minutes.",
+            "legend": [
+              "0 km",
+              "11,400 km or more"
+            ],
+            "source": "Eclipse Predictions by Fred Espenak, NASA’s GSFC",
+            "licence": "free to use with credit",
+            "group": "distance"
+          },
+          {
+            "id": "local-countries-2000",
+            "name": "Countries within 2,000 km",
+            "definition": "How many countries and territories have land within 2,000 km, counting the one you are in. A few tiny ones are smaller than the globe’s grid.",
+            "legend": [
+              "0 countries",
+              "46 countries or more"
+            ],
+            "source": "Natural Earth and Wikidata",
+            "licence": "public domain",
+            "group": "earth"
+          },
+          {
+            "id": "local-range-martes-foina",
+            "name": "Beech marten range",
+            "definition": "Percentage of land within 350 km in the mapped range of Martes foina. This measures range, not abundance.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 42,
+              "lon": 68.9
+            }
+          },
+          {
+            "id": "local-power-ws10m-max",
+            "name": "Strongest wind from 2001 to 2020",
+            "definition": "The highest hourly wind speed at 10 m in the 20 years, 2001–2020.",
+            "legend": [
+              "2.3 m/s or less",
+              "29.34 m/s or more"
+            ],
+            "source": "NASA POWER MERRA-2",
+            "licence": "NASA open data",
+            "group": "earth"
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-plants-ulmus",
+          "name": "Elm species",
+          "definition": "How many species of the genus Ulmus are native to each botanical region: a country, or a state or province of a large one.",
+          "legend": [
+            "0 species",
+            "6 species or more"
+          ],
+          "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+          "licence": "CC BY 3.0",
+          "group": "plants"
+        },
+        "choices": [
+          {
+            "id": "voc-chemicals",
+            "name": "Fumes from chemical plants",
+            "definition": "Tonnes a year of volatile organic compounds (other than methane) from chemical plants (EDGAR sector CHE), for each square kilometre, 2022.",
+            "legend": [
+              "0 tonnes per km²",
+              "0.89 tonnes per km² or more"
+            ],
+            "source": "EDGAR v8.1 air pollutants, European Commission JRC",
+            "licence": "CC BY 4.0"
+          },
+          {
+            "id": "local-plants-ulmus",
+            "name": "Elm species",
+            "definition": "How many species of the genus Ulmus are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "6 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          },
+          {
+            "id": "local-range-canis-latrans",
+            "name": "Coyote range",
+            "definition": "Percentage of land within 350 km in the mapped range of Canis latrans. This measures range, not abundance. Places without data stay flat.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 46.3,
+              "lon": -104.4
+            }
+          },
+          {
+            "id": "local-grows-hevea-brasiliensis",
+            "name": "Where the rubber tree grows wild",
+            "definition": "Percentage of the land within 350 km in a botanical region where Hevea brasiliensis is native. Places it was brought to do not count.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-near-magnitude-7",
+          "name": "Distance to a magnitude 7 earthquake",
+          "definition": "Straight-line distance to the nearest earthquake of magnitude 7 or more since 1950. The 1,000 earthquakes of magnitude 7 or more, measured from where each one started.",
+          "legend": [
+            "0 km",
+            "2,300 km or more"
+          ],
+          "source": "US Geological Survey",
+          "licence": "public domain",
+          "group": "distance"
+        },
+        "choices": [
+          {
+            "id": "pepper",
+            "name": "Pepper vines",
+            "definition": "Share of the land harvested for black pepper, 2020.",
+            "legend": [
+              "0% of the land",
+              "0.23% of the land or more"
+            ],
+            "source": "CROPGRIDS v1.07 (Tang et al. 2024)",
+            "licence": "CC BY 4.0"
+          },
+          {
+            "id": "local-near-wild-panthera-pardus",
+            "name": "Distance to a wild leopard",
+            "definition": "Straight-line distance to the nearest place where Panthera pardus lives wild. Measured to the edge of its present range, not to zoos.",
+            "legend": [
+              "0 km",
+              "8,100 km or more"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "distance"
+          },
+          {
+            "id": "nox-offroad",
+            "name": "Nitrogen oxides from trains and off-road engines",
+            "definition": "Tonnes a year of nitrogen oxides from railways, pipelines and off-road engines such as tractors and diggers (EDGAR sector TNR_Other), for each square kilometre, 2022.",
+            "legend": [
+              "0 tonnes per km²",
+              "0.33 tonnes per km² or more"
+            ],
+            "source": "EDGAR v8.1 air pollutants, European Commission JRC",
+            "licence": "CC BY 4.0"
+          },
+          {
+            "id": "local-near-magnitude-7",
+            "name": "Distance to a magnitude 7 earthquake",
+            "definition": "Straight-line distance to the nearest earthquake of magnitude 7 or more since 1950. The 1,000 earthquakes of magnitude 7 or more, measured from where each one started.",
+            "legend": [
+              "0 km",
+              "2,300 km or more"
+            ],
+            "source": "US Geological Survey",
+            "licence": "public domain",
+            "group": "distance"
+          }
+        ]
+      }
+    ]
+  }
+}

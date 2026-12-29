@@ -1,0 +1,34 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "fermi",
+  "editionId": 156,
+  "sourceDate": "2026-12-29",
+  "sourceUrl": "https://fermi.gg/",
+  "payload": {
+    "rounds": [
+      {
+        "id": "q822",
+        "prompt": "How many trees are in the Amazon rainforest for every person who works for Amazon?",
+        "unit": "trees",
+        "answer": 240000,
+        "source": "Field Museum; Amazon Q3 2026 results"
+      },
+      {
+        "id": "q818",
+        "prompt": "How many individual strings are on all the instruments at a typical full Vienna Philharmonic concert?",
+        "unit": "strings",
+        "answer": 287,
+        "source": "Standard full string seating (16-14-12-10-8)",
+        "qualifier": "Not counting a piano."
+      },
+      {
+        "id": "q810",
+        "prompt": "A male duck is called a drake. How many mallard drakes would it take to weigh as much as Drake?",
+        "unit": "drakes",
+        "answer": 73,
+        "source": "Ducks Unlimited, StarsUnfolded",
+        "qualifier": "Mallards are the common wild ducks. The males have green heads."
+      }
+    ]
+  }
+}

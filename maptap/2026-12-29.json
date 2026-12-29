@@ -1,0 +1,157 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "maptap",
+  "editionId": 921,
+  "sourceDate": "2026-12-29",
+  "sourceUrl": "https://maptap.gg/data/this_day_in_history/December29.js",
+  "payload": {
+    "cities": [
+      {
+        "id": "2026-12-29-loans",
+        "title": "The War Loan",
+        "name": "Ottawa, Ontario, Canada",
+        "orangeText": "Queen Victoria picked it as the capital in 1857.",
+        "showTriviaPicture": "./assets/December29/loan1.jpeg",
+        "credit": "Library of Congress",
+        "p2": "./assets/December29/loan1.jpeg",
+        "c2": "Library of Congress",
+        "p3": "./assets/December29/loan2.jpeg",
+        "c3": "The National Archives UK",
+        "p4": "./assets/December29/loan3.jpeg",
+        "c4": "London food queue, 1945 / Imperial War Museum",
+        "lat": 45.4112,
+        "lng": -75.6981,
+        "labelLat": 35,
+        "labelLng": -35,
+        "trivia": "When World War II (WWII) broke out in 1939, Britain began buying weapons, food, and raw materials from the United States. By 1941, the country was running out of money. US President Franklin Roosevelt created a program called \"Lend-Lease\". It allowed Britain to receive weapons and supplies without paying for them upfront. Roosevelt said it was like lending your neighbor a garden hose when their house was on fire ... you don't really talk about the price in that moment.(p)In 1945, WWII ended, and the US terminated the Lend-Lease program. Britain had won the war, but the country was financially devastated. It needed to import food and fuel but had little money left to pay for them. Britain negotiated loans of ~$5.5 billion from the US and Canada (~$95 billion in today's dollars), to be repaid over the next 50 years at a 2% interest rate.(p)Economic recovery was slow. Food rationing continued in Britain until 1954, 9 years after the war ended. Britain deferred its annual loan payments because of financial difficulties ... 6 times.(p)When did it finally pay off the debt of World War II? Today, December 29, 2006. The final payments of ~£54 million were transferred from the British Treasury to Canada and the US.",
+        "sources": [
+          "https://www.historynewsnetwork.org/article/33460",
+          "https://history.blog.gov.uk/2020/12/07/whats-the-context-signing-the-anglo-american-financial-agreement-6-december-1945",
+          "https://en.wikipedia.org/wiki/Anglo-American_loan"
+        ]
+      },
+      {
+        "id": "2026-12-29-stewart",
+        "title": "The Captain from Yorkshire",
+        "name": "Leeds, England",
+        "orangeText": "Soda water was invented here in 1767, at a brewery.",
+        "showTriviaPicture": "./assets/December29/patrick1.jpeg",
+        "credit": "Reddit r/OldSchoolCool",
+        "p2": "./assets/December29/patrick2.jpeg",
+        "c2": "Reddit r/PeriodDramas",
+        "p3": "./assets/December29/patrick3.jpeg",
+        "c3": "Manolomen.com",
+        "p4": "./assets/December29/patrick4.jpeg",
+        "c4": "Wikipedia",
+        "lat": 53.8008,
+        "lng": -1.5491,
+        "labelLat": 40,
+        "labelLng": 35,
+        "focusOnMe": 1,
+        "trivia": "We lost some amazing humans this year. One of them was Patrick Stewart, born July 13, 1940, in Mirfield, England. His mother worked in a textile mill, and his father was a soldier who was in World War II. Patrick grew up listening to his father beat his mother. He and his brother would sometimes put themselves between their parents to protect her.(p)When Patrick was a boy, his English teacher introduced him to Shakespeare, and Patrick fell in love with acting. He left school at 15 and became a newspaper reporter. He spent so much time acting at the local theater that his editor made him choose between the two ... he chose acting.(p)By 19, Patrick had lost most of his hair. He was convinced that no woman would ever love him. But his career flourished, and he joined the Royal Shakespeare Company in 1966.(p)In 1987, Patrick was offered the role of Captain Jean-Luc Picard in 'Star Trek: The Next Generation'. Patrick figured the show wouldn't last very long ... it ran for 7 seasons and led to 4 movies. (p)He became an outspoken advocate for victims of domestic violence. In 2012, he discovered that his father had been suffering from \"shell shock\", what we now call Post Traumatic Stress Disorder (aka PTSD). He began advocating for traumatized military veterans as well.(p)Patrick died October 28th, 2026, following a brief illness with both Alzheimer's and Lewy body dementia.(n)(n)\"I do what I do in my mother's name because I couldn't help her then. Now I can.\"",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Patrick_Stewart",
+          "https://www.whodoyouthinkyouaremagazine.com/tv-series/episodes/patrick-stewart",
+          "https://www.tpr.org/2013-05-31/video-patrick-stewarts-strong-words-about-domestic-violence"
+        ]
+      },
+      {
+        "id": "2026-12-29-funk",
+        "title": "The Youngest of 13",
+        "name": "Albuquerque, New Mexico, USA",
+        "orangeText": "Founded in 1706, 70 years before the US.",
+        "showTriviaPicture": "./assets/December29/wally1.jpeg",
+        "credit": "Georgia Public Broadcasting",
+        "p2": "./assets/December29/wally2.jpeg",
+        "c2": "Rolling Stone",
+        "p3": "./assets/December29/wally3.jpeg",
+        "c3": "All That's Interesting",
+        "p4": "./assets/December29/wally3.jpeg",
+        "c4": "All That's Interesting",
+        "p5": "./assets/December29/wally4.jpeg",
+        "c5": "Space.com",
+        "highlight": "none",
+        "specialWrap": 49,
+        "lat": 35.0844,
+        "lng": -106.6504,
+        "labelLat": 50,
+        "labelLng": -160,
+        "trivia": "We also lost Mary Wallace (Wally) Funk this year, born February 1, 1939, in Las Vegas, New Mexico. She had her first flying lesson at 9. In high school, she wanted to take mechanical drawing and auto shop ... but girls had to take home economics. She graduated at 16, and went to a women's college with a flight program, where she was top of her class. By 20, she was the first woman flight instructor at a US military base.(p)In 1961, she volunteered for a privately run program in Albuquerque testing whether women could become astronauts. 13 women made it through, and Wally was the youngest. One of the tests was floating in a sensory deprivation tank ... she set the record (for men and women) at 10 hours, 35 minutes. Later, these women would be called the Mercury 13.(p)The program was canceled. NASA wanted test pilots, and the military didn't let women fly those planes. When NASA finally began accepting women in the late 1970s, Wally applied 3 times. They turned her down ... she didn't have an engineering degree.(p)She kept flying, and teaching. She was the first female air safety investigator at the National Transportation Safety Board. She taught ~3,000 people to fly.(p)On July 20, 2021, Wally strapped into a Blue Origin rocket near Van Horn, Texas, and launched into space. She was 82. She set the record for the oldest person to reach space. She was the only one of the Mercury 13 to make it. Wally died this year, July 8, 2026, at 87.(n)(n)\"I want to go again, fast.\"",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Wally_Funk",
+          "https://www.space.com/space-exploration/human-spaceflight/wally-funk-trailblazing-pilot-and-astronaut-passes-away-at-87",
+          "https://www.collectspace.com/news/news-070926a-wally-funk-mercury-13-civilian-astronaut-obtiuary.html"
+        ]
+      },
+      {
+        "id": "2026-12-29-shady",
+        "title": "The Pyramids of Peru",
+        "name": "Lima, Peru",
+        "orangeText": "Founded in 1535, in a desert where it almost never rains.",
+        "showTriviaPicture": "./assets/December29/ruth1.jpeg",
+        "credit": "Eddy Ramos / Andina / CC BY-SA 4.0",
+        "p2": "./assets/December29/ruth2.jpeg",
+        "c2": "Jon Gudorf Photography / CC BY-SA 2.0",
+        "p3": "./assets/December29/ruth2.jpeg",
+        "c3": "Jon Gudorf Photography / CC BY-SA 2.0",
+        "p4": "./assets/December29/ruth3.jpeg",
+        "c4": "Ruth Madelen Luna Cruz / CC BY-SA 4.0",
+        "p5": "./assets/December29/ruth3.jpeg",
+        "c5": "Ruth Madelen Luna Cruz / CC BY-SA 4.0",
+        "lat": -12.0464,
+        "lng": -77.0428,
+        "labelLat": 18,
+        "labelLng": -95,
+        "trivia": "Ruth Shady Solis, born December 29, 1946, in Callao, Peru. Her father was a Czech immigrant who loved studying Peru's ancient history. He took Ruth to archaeological sites and gave her history books for her birthdays. She grew up to be an archaeologist.(p)In 1994, Ruth began investigating the Supe Valley, north of Lima. There were ruins there that archaeologists had known about for decades, but no one had really investigated. Ruth and her team began excavating ... and they uncovered an entire ancient city called Caral. 6 monumental pyramids, circular plazas, residential neighborhoods, and 32 flutes made from bird bones.(p)In 2001, the artifacts were radiocarbon dated ... Caral was ~5,000 years old. In other words, people were building pyramids in Peru before the Great Pyramid of Giza was built in Egypt. Ruth had helped uncover the oldest known civilization in North or South America.(p)Also interesting is what Ruth didn't find. There was no evidence of warfare or defensive fortifications. There was a lot of evidence suggesting a trading network between fishermen and farmers ... but no significant weaponry was found. Ruth believes this civilization developed through cooperation rather than conquest.(p)Ruth turns 80 today. In July, Peru gave her its highest cultural honor. She has run the dig since 1994. This month, the government told her she has to step down on December 31 ... she's over the new age limit. ",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Caral",
+          "https://trowelblazers.com/ruth-shady/",
+          "https://www.infobae.com/peru/2026/07/07/ruth-shady-y-walter-alva-descubridores-de-caral-y-sipan-reciben-distincion-de-grandes-maestros-de-la-cultura/"
+        ]
+      },
+      {
+        "id": "2026-12-29-bogd",
+        "title": "The Holy Emperor",
+        "name": "Ulaanbaatar, Mongolia",
+        "orangeText": "The coldest capital city in the world.",
+        "showTriviaPicture": "./assets/December29/tulkus1.jpeg",
+        "credit": "Wikipedia / The Dalai Lama",
+        "p2": "./assets/December29/tulkus1.jpeg",
+        "c2": "Wikipedia / The Dalai Lama",
+        "p3": "./assets/December29/tulkus2.jpeg",
+        "c3": "His Holiness the 10th Jebtsundamba Khutuktu / Mongolia Weekly",
+        "p4": "./assets/December29/tulkus2.jpeg",
+        "c4": "His Holiness the 10th Jebtsundamba Khutuktu / Mongolia Weekly",
+        "p5": "./assets/December29/tulkus2.jpeg",
+        "c5": "His Holiness the 10th Jebtsundamba Khutuktu / Mongolia Weekly",
+        "lat": 47.8864,
+        "lng": 106.9057,
+        "labelLat": 42,
+        "labelLng": 100,
+        "trivia": "In Tibet, there is a Buddhist tradition that dates back ~800 years, recognizing the reincarnation of spiritual leaders. The most famous example is the Dalai Lama, who is in his 14th incarnation. But the tradition, known as \"tulkus\", is much broader than just the Dalai Lama.(p)There are hundreds of these lineages, including the Panchen Lama (the Dalai Lama is the highest spiritual leader, the Panchen Lama is the second highest), and Mongolia's highest spiritual leader, the Jebtsundamba Khutuktu.(p)In 1869, a boy was born near Lhasa, Tibet. When he was 2, he was recognized as the 8th incarnation of Mongolia's spiritual leader, and at 5, he was brought to Mongolia.(p)Mongolia had been under the rule of China's Qing dynasty since 1691. In October 1911, a revolution broke out in China, and as the Qing dynasty began to collapse, Mongolia declared independence. Today, December 29, 1911, Mongolia's spiritual leader was crowned the Bogd Khan (\"Holy Emperor\"), becoming both the religious and political leader of Mongolia.(p)He died in 1924. Mongolia became a communist republic, and the government banned the search for his reincarnation. A 9th incarnation was secretly recognized in Tibet anyway.(p)In 1990, Mongolia became a democracy. In 2023, the Dalai Lama publicly acknowledged the 10th incarnation ... a young Mongolian boy born in the United States.(p)He has an identical twin. The two go to school together, both are being trained for the role, and only a few people know which one is the reincarnation. His parents say that when he turns 18, in 2033, it will be his decision whether or not to take up the role.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Bogd_Khan",
+          "https://en.wikipedia.org/wiki/10th_Jebtsundamba_Khutuktu",
+          "https://www.patheos.com/blogs/thereligioushistorynerd/?p=4982"
+        ]
+      }
+    ],
+    "readOrder": [
+      "2026-12-29-loans",
+      "2026-12-29-stewart",
+      "2026-12-29-funk",
+      "2026-12-29-shady",
+      "2026-12-29-bogd"
+    ],
+    "scoring": {
+      "_comment": "Round-scoring floors read at runtime by web (index.html/beta.html via js/scoring-config.js) AND iOS (ScoringConfig.swift). Edit roundScoring below to change scoring on BOTH platforms at once — no app release needed. Clients fall back to their built-in defaults (country 25 / continent 10 / cap 80) if this file is unreachable. iOS only picks up changes once a build containing ScoringConfig.swift is live and adopted.",
+      "version": 2,
+      "updated": "2026-06-19",
+      "roundScoring": {
+        "countryFloor": 25,
+        "continentFloor": 10,
+        "scoreCap": 80
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "pyralinks",
+  "editionId": "2026-12-29",
+  "sourceDate": "2026-12-29",
+  "sourceUrl": "https://www.pyralinks.com/",
+  "payload": {
+    "category": "pyraphemes",
+    "nodes": [
+      {
+        "text": "wom"
+      },
+      {
+        "text": "bat",
+        "clue": "stocky burrowing Australian marsupial"
+      },
+      {
+        "text": "b",
+        "clue": "organ in females where a baby develops"
+      },
+      {
+        "text": "ty",
+        "clue": "crazy or eccentric in a harmless, silly way"
+      },
+      {
+        "text": "hed",
+        "clue": "washed the whole body; was immersed in light"
+      },
+      {
+        "text": "lack",
+        "clue": "darkest color, the opposite of white"
+      },
+      {
+        "text": "ra",
+        "clue": "undergarment worn to support the breasts"
+      },
+      {
+        "text": "rannize",
+        "clue": "rule or treat in a cruel and oppressive way"
+      },
+      {
+        "text": "phoid",
+        "clue": "serious infectious fever from contaminated food or water"
+      },
+      {
+        "text": "ge",
+        "clue": "row of dense shrubs; dodge committing to an answer"
+      },
+      {
+        "text": "onism",
+        "clue": "pursuit of pleasure as life's main goal"
+      },
+      {
+        "text": "ing",
+        "clue": "missing or without something needed"
+      },
+      {
+        "text": "ey",
+        "clue": "servile follower who does another's bidding"
+      },
+      {
+        "text": "ck",
+        "clue": "framework for holding or storing items"
+      },
+      {
+        "text": "violi",
+        "clue": "small stuffed pasta squares"
+      }
+    ]
+  }
+}

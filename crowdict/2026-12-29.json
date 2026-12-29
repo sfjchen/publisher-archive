@@ -1,0 +1,822 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "crowdict",
+  "editionId": 76,
+  "sourceDate": "2026-12-29",
+  "sourceUrl": "https://crowdict.com/archive/76",
+  "payload": {
+    "prompts": [
+      {
+        "id": "jeans-brand",
+        "text": "Name a brand that sells jeans",
+        "category": "body",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Levi's",
+            "band": 4
+          },
+          {
+            "aid": 1,
+            "canonical": "Wrangler",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "American Eagle",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Lee",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Gap",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "Calvin Klein",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Old Navy",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Guess",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Abercrombie & Fitch",
+            "band": 1
+          },
+          {
+            "aid": 13,
+            "canonical": "Carhartt",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.42
+          ],
+          [
+            1,
+            0.1
+          ],
+          [
+            3,
+            0.06
+          ],
+          [
+            2,
+            0.05
+          ],
+          [
+            4,
+            0.04
+          ]
+        ],
+        "others": 0.33
+      },
+      {
+        "id": "dangerous-animal-venom",
+        "text": "Name an animal with venom or poison",
+        "category": "body",
+        "difficulty": 2,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Snake",
+            "band": 4
+          },
+          {
+            "aid": 1,
+            "canonical": "Spider",
+            "band": 3
+          },
+          {
+            "aid": 7,
+            "canonical": "Scorpion",
+            "band": 3
+          },
+          {
+            "aid": 5,
+            "canonical": "Rattlesnake",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Cobra",
+            "band": 2
+          },
+          {
+            "aid": 6,
+            "canonical": "Black widow",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Jellyfish",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Poison dart frog",
+            "band": 1
+          },
+          {
+            "aid": 20,
+            "canonical": "Bee",
+            "band": 1
+          },
+          {
+            "aid": 21,
+            "canonical": "Wasp",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.21
+          ],
+          [
+            1,
+            0.1
+          ],
+          [
+            7,
+            0.08
+          ],
+          [
+            5,
+            0.07
+          ],
+          [
+            4,
+            0.05
+          ]
+        ],
+        "others": 0.49
+      },
+      {
+        "id": "famous-female-athlete",
+        "text": "Name a famous female athlete",
+        "category": "sport",
+        "difficulty": 2,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Serena Williams",
+            "band": 4
+          },
+          {
+            "aid": 1,
+            "canonical": "Simone Biles",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "Caitlin Clark",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Venus Williams",
+            "band": 2
+          },
+          {
+            "aid": 7,
+            "canonical": "Megan Rapinoe",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Mia Hamm",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Billie Jean King",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Danica Patrick",
+            "band": 1
+          },
+          {
+            "aid": 17,
+            "canonical": "Alex Morgan",
+            "band": 1
+          },
+          {
+            "aid": 19,
+            "canonical": "Naomi Osaka",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.22
+          ],
+          [
+            1,
+            0.17
+          ],
+          [
+            3,
+            0.13
+          ],
+          [
+            2,
+            0.06
+          ],
+          [
+            7,
+            0.05
+          ]
+        ],
+        "others": 0.37
+      },
+      {
+        "id": "billboard-act",
+        "text": "Name a singer or band with a No. 1 album on the Billboard 200 between 2021 and 2025",
+        "category": "music",
+        "difficulty": 2,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Taylor Swift",
+            "band": 4
+          },
+          {
+            "aid": 3,
+            "canonical": "Beyoncé",
+            "band": 3
+          },
+          {
+            "aid": 1,
+            "canonical": "Drake",
+            "band": 3
+          },
+          {
+            "aid": 4,
+            "canonical": "Adele",
+            "band": 2
+          },
+          {
+            "aid": 7,
+            "canonical": "Harry Styles",
+            "band": 2
+          },
+          {
+            "aid": 2,
+            "canonical": "Morgan Wallen",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Sabrina Carpenter",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Kendrick Lamar",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Billie Eilish",
+            "band": 1
+          },
+          {
+            "aid": 15,
+            "canonical": "Ariana Grande",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.23
+          ],
+          [
+            3,
+            0.07
+          ],
+          [
+            1,
+            0.055
+          ],
+          [
+            4,
+            0.055
+          ],
+          [
+            7,
+            0.04
+          ]
+        ],
+        "others": 0.55
+      },
+      {
+        "id": "physics-force",
+        "text": "Name a type of force in physics",
+        "category": "body",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Gravitational force",
+            "band": 4
+          },
+          {
+            "aid": 1,
+            "canonical": "Friction",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Magnetic force",
+            "band": 3
+          },
+          {
+            "aid": 6,
+            "canonical": "Weight",
+            "band": 2
+          },
+          {
+            "aid": 11,
+            "canonical": "Centrifugal force",
+            "band": 2
+          },
+          {
+            "aid": 3,
+            "canonical": "Electric force",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Strong nuclear force",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Centripetal force",
+            "band": 1
+          },
+          {
+            "aid": 13,
+            "canonical": "Thrust",
+            "band": 1
+          },
+          {
+            "aid": 16,
+            "canonical": "Electromagnetic force",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.288
+          ],
+          [
+            1,
+            0.134
+          ],
+          [
+            2,
+            0.07
+          ],
+          [
+            6,
+            0.035
+          ],
+          [
+            11,
+            0.035
+          ]
+        ],
+        "others": 0.438
+      },
+      {
+        "id": "sports-event-2026",
+        "text": "Name a major sporting event held in 2026",
+        "category": "sport",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "FIFA World Cup",
+            "band": 4
+          },
+          {
+            "aid": 1,
+            "canonical": "Winter Olympics",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Super Bowl LX",
+            "band": 3
+          },
+          {
+            "aid": 10,
+            "canonical": "NBA Finals",
+            "band": 2
+          },
+          {
+            "aid": 27,
+            "canonical": "March Madness",
+            "band": 2
+          },
+          {
+            "aid": 3,
+            "canonical": "Wimbledon",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "US Open",
+            "band": 1
+          },
+          {
+            "aid": 11,
+            "canonical": "World Series",
+            "band": 1
+          },
+          {
+            "aid": 13,
+            "canonical": "Masters Tournament",
+            "band": 1
+          },
+          {
+            "aid": 25,
+            "canonical": "Kentucky Derby",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.32
+          ],
+          [
+            1,
+            0.23
+          ],
+          [
+            2,
+            0.23
+          ],
+          [
+            10,
+            0.04
+          ],
+          [
+            27,
+            0.04
+          ]
+        ],
+        "others": 0.14
+      },
+      {
+        "id": "one-word-band-name",
+        "text": "Name a famous band with a one-word name, not counting \"The\"",
+        "category": "music",
+        "difficulty": 3,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Queen",
+            "band": 4
+          },
+          {
+            "aid": 178,
+            "canonical": "Beatles",
+            "band": 3
+          },
+          {
+            "aid": 1,
+            "canonical": "Nirvana",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "Metallica",
+            "band": 2
+          },
+          {
+            "aid": 27,
+            "canonical": "Eagles",
+            "band": 2
+          },
+          {
+            "aid": 2,
+            "canonical": "Coldplay",
+            "band": 1
+          },
+          {
+            "aid": 4,
+            "canonical": "ABBA",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Journey",
+            "band": 1
+          },
+          {
+            "aid": 25,
+            "canonical": "Kiss",
+            "band": 1
+          },
+          {
+            "aid": 130,
+            "canonical": "U2",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.125
+          ],
+          [
+            178,
+            0.095
+          ],
+          [
+            1,
+            0.08
+          ],
+          [
+            3,
+            0.065
+          ],
+          [
+            27,
+            0.05
+          ]
+        ],
+        "others": 0.585
+      },
+      {
+        "id": "golf-term",
+        "text": "Name a term used in golf",
+        "category": "sport",
+        "difficulty": 3,
+        "board": [
+          {
+            "aid": 1,
+            "canonical": "Par",
+            "band": 4
+          },
+          {
+            "aid": 0,
+            "canonical": "Birdie",
+            "band": 3
+          },
+          {
+            "aid": 6,
+            "canonical": "Fore",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "Hole in one",
+            "band": 2
+          },
+          {
+            "aid": 2,
+            "canonical": "Bogey",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "Tee",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Putt",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Green",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Fairway",
+            "band": 1
+          },
+          {
+            "aid": 215,
+            "canonical": "Club",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            1,
+            0.135
+          ],
+          [
+            0,
+            0.085
+          ],
+          [
+            6,
+            0.075
+          ],
+          [
+            3,
+            0.065
+          ],
+          [
+            2,
+            0.065
+          ]
+        ],
+        "others": 0.575
+      },
+      {
+        "id": "dfd-berry",
+        "text": "Name a berry you can eat",
+        "category": "food",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Strawberry",
+            "band": 4
+          },
+          {
+            "aid": 1,
+            "canonical": "Blueberry",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Raspberry",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "Blackberry",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Cranberry",
+            "band": 2
+          },
+          {
+            "aid": 6,
+            "canonical": "Gooseberry",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Mulberry",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Elderberry",
+            "band": 1
+          },
+          {
+            "aid": 13,
+            "canonical": "Grape",
+            "band": 1
+          },
+          {
+            "aid": 20,
+            "canonical": "Currant",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.35
+          ],
+          [
+            1,
+            0.22
+          ],
+          [
+            2,
+            0.13
+          ],
+          [
+            3,
+            0.1
+          ],
+          [
+            4,
+            0.07
+          ]
+        ],
+        "others": 0.13
+      },
+      {
+        "id": "bible-book",
+        "text": "Name a book of the Bible",
+        "category": "books",
+        "difficulty": 3,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Genesis",
+            "band": 4
+          },
+          {
+            "aid": 6,
+            "canonical": "John",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "Matthew",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Psalms",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "Luke",
+            "band": 2
+          },
+          {
+            "aid": 1,
+            "canonical": "Exodus",
+            "band": 1
+          },
+          {
+            "aid": 4,
+            "canonical": "Mark",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Revelation",
+            "band": 1
+          },
+          {
+            "aid": 12,
+            "canonical": "Job",
+            "band": 1
+          },
+          {
+            "aid": 33,
+            "canonical": "James",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.42
+          ],
+          [
+            6,
+            0.167
+          ],
+          [
+            3,
+            0.078
+          ],
+          [
+            2,
+            0.049
+          ],
+          [
+            5,
+            0.03
+          ]
+        ],
+        "others": 0.256
+      }
+    ],
+    "boardVersion": "a4f9d9f1c563"
+  }
+}
