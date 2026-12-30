@@ -1,0 +1,250 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "worldle",
+  "editionId": "2026-12-30",
+  "sourceDate": "2026-12-30",
+  "sourceUrl": "https://cdn-assets.teuteuf.fr/data/worldle/games/2026/2026-12-30.json",
+  "payload": {
+    "countryCode": "YT",
+    "landmarkData": {
+      "landmarkCode": 642,
+      "imageCode": 1
+    },
+    "factData": {
+      "generalFactCode": 5,
+      "historyFactCode": 4
+    },
+    "bonus": {
+      "neighbours": [
+        "KM",
+        "MG",
+        "MZ"
+      ],
+      "capital": {
+        "capitals": [
+          {
+            "index": 851,
+            "name": "Mamoudzou",
+            "acceptedNames": [
+              "Mamoudzou",
+              "マムズ"
+            ]
+          }
+        ],
+        "pinpoint": {
+          "rightIds": [
+            "right-851"
+          ],
+          "wrongIds": [
+            "wrong-0",
+            "wrong-1",
+            "wrong-2"
+          ]
+        }
+      },
+      "orientation": {
+        "fromCapitalName": "Mamoudzou",
+        "toCountryCode": "MZ",
+        "toCountryName": "Mozambique",
+        "toCapitalName": "Maputo",
+        "targetBearingDeg": 220,
+        "targetDistanceKm": 1978
+      },
+      "flag": {
+        "choices": [
+          "TZ",
+          "MW",
+          "KM",
+          "MZ",
+          "SC",
+          "YT",
+          "MG",
+          "RE"
+        ]
+      },
+      "trivia": {
+        "facts": {
+          "mode": "true",
+          "choices": [
+            "ottomanEmpire",
+            "top20WorldHeritageSites",
+            "isTerritory",
+            "mongolEmpire"
+          ],
+          "answer": "isTerritory"
+        },
+        "general": {
+          "question": "Mayotte's huge lagoon is enclosed by a _______ reef, a formation that is rare on the planet.",
+          "choices": [
+            "Double Barrier",
+            "Fringing",
+            "Atoll",
+            "Patch"
+          ],
+          "answer": "Double Barrier"
+        },
+        "history": {
+          "question": "After a referendum with over 95% voting in favour, Mayotte officially became an overseas department of France in _______.",
+          "choices": [
+            "1976",
+            "1999",
+            "2004",
+            "2011"
+          ],
+          "answer": "2011"
+        }
+      },
+      "landmark": {
+        "landmarkCode": 642,
+        "imageCode": 1,
+        "name": "Tsingoni Mosque",
+        "imageChoices": [
+          {
+            "landmarkCode": 157,
+            "imageCode": 1,
+            "countryCode": "VG",
+            "name": "Cane Garden Bay"
+          },
+          {
+            "landmarkCode": 867,
+            "imageCode": 1,
+            "countryCode": "SI",
+            "name": "Škocjan Caves"
+          },
+          {
+            "landmarkCode": 642,
+            "imageCode": 1,
+            "countryCode": "YT",
+            "name": "Tsingoni Mosque"
+          },
+          {
+            "landmarkCode": 213,
+            "imageCode": 1,
+            "countryCode": "CL",
+            "name": "Atacama Desert"
+          }
+        ],
+        "nameChoices": [
+          {
+            "landmarkCode": 489,
+            "imageCode": 1,
+            "countryCode": "IM",
+            "name": "Laxey Wheel"
+          },
+          {
+            "landmarkCode": 621,
+            "imageCode": 1,
+            "countryCode": "MT",
+            "name": "Mosta Rotunda"
+          },
+          {
+            "landmarkCode": 795,
+            "imageCode": 1,
+            "countryCode": "RO",
+            "name": "Merry Cemetery"
+          },
+          {
+            "landmarkCode": 482,
+            "imageCode": 1,
+            "countryCode": "IQ",
+            "name": "Great Mosque of Kufa"
+          },
+          {
+            "landmarkCode": 642,
+            "imageCode": 1,
+            "countryCode": "YT",
+            "name": "Tsingoni Mosque"
+          },
+          {
+            "landmarkCode": 367,
+            "imageCode": 1,
+            "countryCode": "GA",
+            "name": "Loango National Park"
+          },
+          {
+            "landmarkCode": 223,
+            "imageCode": 1,
+            "countryCode": "CX",
+            "name": "Lily Beach"
+          },
+          {
+            "landmarkCode": 480,
+            "imageCode": 1,
+            "countryCode": "IQ",
+            "name": "Martyr's Memorial"
+          }
+        ]
+      },
+      "emblem": {
+        "choices": [
+          "PL",
+          "GE",
+          "FR",
+          "ML",
+          "YT",
+          "AZ",
+          "VN",
+          "PR"
+        ]
+      },
+      "populationCurrency": {
+        "population": {
+          "value": 320901,
+          "bracket": "50 - 500 thousand",
+          "choices": [
+            "< 50 thousand",
+            "50 - 500 thousand",
+            "500k - 1 million",
+            "1+ million"
+          ]
+        },
+        "currency": {
+          "name": "Euro",
+          "choices": [
+            "Tenge",
+            "Dinar",
+            "Euro",
+            "Franc"
+          ]
+        }
+      },
+      "populousCities": [
+        {
+          "index": 851,
+          "name": "Mamoudzou",
+          "population": 71437
+        },
+        {
+          "index": 852,
+          "name": "Koungou",
+          "population": 32156
+        },
+        {
+          "index": 854,
+          "name": "Bandraboua",
+          "population": 13989
+        },
+        {
+          "index": 853,
+          "name": "Sada",
+          "population": 11156
+        }
+      ],
+      "area": {
+        "choices": [
+          {
+            "code": "SC",
+            "name": "Seychelles",
+            "size": 455
+          },
+          {
+            "code": "YT",
+            "name": "Mayotte",
+            "size": 373
+          }
+        ],
+        "largestCode": "SC"
+      }
+    }
+  }
+}

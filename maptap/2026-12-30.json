@@ -1,0 +1,157 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "maptap",
+  "editionId": 922,
+  "sourceDate": "2026-12-30",
+  "sourceUrl": "https://maptap.gg/data/this_day_in_history/December30.js",
+  "payload": {
+    "cities": [
+      {
+        "id": "2026-12-30-parton",
+        "title": "The Book Lady",
+        "name": "Nashville, Tennessee, USA",
+        "orangeText": "Has its own replica of the Parthenon.",
+        "showTriviaPicture": "./assets/December30/dolly1.jpeg",
+        "credit": "Dolly Parton's Life of Many Colors Museum",
+        "p2": "./assets/December30/dolly2.jpeg",
+        "c2": "Dolly Parton's Life of Many Colors Museum",
+        "p3": "./assets/December30/dolly3.jpeg",
+        "c3": "Dolly Parton's Life of Many Colors Museum",
+        "p4": "./assets/December30/dolly4.jpeg",
+        "c4": "Dolly Parton's Life of Many Colors Museum",
+        "lat": 36.1622,
+        "lng": -86.7744,
+        "focusOnMe": 1,
+        "labelLat": 45,
+        "labelLng": -130,
+        "trivia": "Dolly Parton, born January 19, 1946, in Pittman Center, Tennessee. She was the 4th of 12 children. They grew up in a little cabin in the Smoky Mountains. Her father couldn't read or write, and her family was exceptionally poor ... they paid the doctor who delivered her with a sack of cornmeal. (p)Her mother taught her old Appalachian songs, and Dolly was creating songs of her own before she could write. She was performing on local radio and television by the time she was 10. The day after graduating from high school in 1964, she moved to Nashville.(p)On her first day in Nashville, she met a man named Carl Dean outside a laundromat. She fell in love with him, and they married in 1966. They were married for 58 years, until Carl died in 2025.(p)In 1967, she joined Porter Wagoner on his television show. She became a star, but eventually left to go out on her own. She wrote him a farewell song, \"I Will Always Love You.\"(p)In 1992, Whitney Houston recorded that song, and it became one of the best-selling singles of all time.(p)In 1986, Dolly opened a theme park, Dollywood, near her childhood home, bringing jobs to the community where she grew up. In 1995, she established the Imagination Library. Every month, she'd mail a free book to every registered child in her home county, from birth until their 5th birthday. So far, the Imagination Library has given away more than 300 million books.(p)She asked her father to help her run it. He still couldn't read. \"Don't be ashamed of that. Let's do something special.\" Later, Dolly said he was prouder of this than anything else she'd ever done.(p)(p)Today's stories are all about people we lost this year, including Dolly. She was 80.",
+        "sources": [
+          "https://www.npr.org/2026/08/25/nx-s1-3650175/dolly-parton-obituary",
+          "https://www.npr.org/2026/08/26/nx-s1-5944531/dolly-partons-imagination-library-gave-the-gift-of-books-to-millions-of-children",
+          "https://en.wikipedia.org/wiki/Dolly_Parton",
+          "https://www.cheatsheet.com/news/dolly-parton-father-ashamed-illiterate.html/"
+        ]
+      },
+      {
+        "id": "2026-12-30-thompson",
+        "title": "1,500 Years of Ice",
+        "name": "Cusco, Peru",
+        "orangeText": "Capital of the Inca Empire, 3,400 meters up.",
+        "showTriviaPicture": "./assets/December30/lonnie1.jpeg",
+        "credit": "UQx Denial101x / CC BY 3.0",
+        "p2": "./assets/December30/lonnie2.jpeg",
+        "c2": "Lonnie Thompson / NOAA",
+        "p3": "./assets/December30/lonnie2.jpeg",
+        "c3": "Lonnie Thompson / NOAA",
+        "p4": "./assets/December30/lonnie3.jpeg",
+        "c4": "Edubucher / CC BY-SA 3.0",
+        "p5": "./assets/December30/lonnie3.jpeg",
+        "c5": "Edubucher / CC BY-SA 3.0",
+        "lat": -13.532,
+        "lng": -71.9675,
+        "labelLat": 30,
+        "labelLng": -40,
+        "trivia": "Lonnie Thompson, born July 1, 1948, in Gassaway, West Virginia. His family was poor. As a teenager, he built a weather station in the barn and sold forecasts to his classmates ... they only paid him if he was right. He went to Ohio State planning to become a coal geologist. (p)He took a research job studying dust trapped in ice cores from Greenland and Antarctica, and it changed his life. When snow falls on a glacier, it can trap whatever is in the air that year ... Drill down, and you can read the climate, year by year.(p)In 1974, he was part of the first recorded expedition onto the Quelccaya Ice Cap in Peru, 18,600 feet (5,670 meters) up. The money came from a program that had a little budget left over. \"What could you do on that glacier for $7,000?\" Lonnie and his team built a solar-powered drill. In 1983, with the help of ~40 horses, they carried it up the mountain and extracted an ice core. The sample had 1,500 years of climate history contained within it.(p)He went back to Quelccaya 27 times. The ice kept shrinking, and he kept measuring. He needed a heart transplant in 2012, but that didn't stop him ... his last trip was in August 2025, at 77. He died last month, at 78. (n)(n)\"My philosophy is if you want to find something new, go where no one has ever been.\"",
+        "sources": [
+          "https://dnyuz.com/2026/11/06/lonnie-thompson-has-died-he-dodged-avalanches-to-preserve-climate-history/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC1544187/",
+          "https://byrd.osu.edu/news/research-action-making-case-perus-quelccaya-national-park"
+        ]
+      },
+      {
+        "id": "2026-12-30-okazaki",
+        "title": "The Okazaki Fragments",
+        "name": "Hiroshima, Japan",
+        "orangeText": "Founded in 1589, on a river delta.",
+        "showTriviaPicture": "./assets/December30/tsuneko1.jpeg",
+        "credit": "Nagoya University",
+        "p2": "./assets/December30/tsuneko1.jpeg",
+        "c2": "Nagoya University",
+        "p3": "./assets/December30/tsuneko2.jpeg",
+        "c3": "explorebiology / CC BY 4.0",
+        "p4": "./assets/December30/tsuneko2.jpeg",
+        "c4": "explorebiology / CC BY 4.0",
+        "p5": "./assets/December30/tsuneko3.jpeg",
+        "c5": "Nagoya University",
+        "lat": 34.3853,
+        "lng": 132.4553,
+        "labelLat": 40,
+        "labelLng": 162,
+        "trivia": "Tsuneko Okazaki, born June 7, 1933, in Nagoya, Japan. Her father was a doctor, and hoped she would become one too. Tsuneko loved looking at things under a microscope, and she went to Nagoya University to study biology ... not medicine. She was one of the first women allowed into the school. \"My father planned to make all his children medical doctors. So by not choosing to enter the medical department I was an unworthy daughter.\"(p)She met a young scientist named Reiji Okazaki, and they married in 1956. Japan was still recovering from World War II, and money for scientific research was hard to find. \"We often bought reagents with money from our own pockets.\" (p)Their research focused on DNA, and how it replicates. When a cell divides, it makes a copy of its own DNA. DNA has two strands, and they run in opposite directions ... but the enzyme that builds DNA can only work in one direction. How does a cell copy both strands? In 1968, Tsuneko and Reiji published the answer ... one was built continuously, while the other was assembled from thousands of tiny fragments. Today, we call those Okazaki fragments.(p)Years earlier, when he was a teenager, Reiji had been exposed to radiation from the atomic bombing of Hiroshima. In 1975, he died of leukemia. He was 44. Tsuneko was left with 2 young children. She continued their research, discovering more about how those little pieces of DNA were made. She died September 22. She was 93.(n)(n)\"He [said] he was lucky to have lived 30 more years since the bombing. We were forced to compete with the calendar.\"",
+        "sources": [
+          "https://en.nagoya-u.ac.jp/news/articles/aip_features_050/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC5489436/",
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC10847632/"
+        ]
+      },
+      {
+        "id": "2026-12-30-buffett",
+        "title": "The First $100",
+        "name": "Omaha, Nebraska, USA",
+        "orangeText": "Founded in 1854, on the Missouri River.",
+        "showTriviaPicture": "./assets/December30/warren1.jpeg",
+        "credit": "Woodrow Wilson High School, 1947",
+        "p2": "./assets/December30/warren1.jpeg",
+        "c2": "Woodrow Wilson High School, 1947",
+        "p3": "./assets/December30/warren2.jpeg",
+        "c3": "US International Trade Administration",
+        "p4": "./assets/December30/warren3.jpeg",
+        "c4": "MapTap / data: Berkshire Hathaway",
+        "lat": 41.2565,
+        "lng": -95.9345,
+        "labelLat": 45,
+        "labelLng": 20,
+        "trivia": "Warren Buffett, born August 30, 1930, in Omaha, Nebraska. Warren was fascinated by making money. At 6, he bought Coca-Colas from his family's grocery store, 6 for 25 cents, and sold them around the neighborhood for 5 cents each.(p)Harvard Business School rejected him. He went to Columbia University, where Benjamin Graham taught him how to find businesses that were worth more than their stock price suggested. Warren was terrified of public speaking. He signed up for a class ... then he got too nervous about it, and didn't go. A year later, he tried again. \"I got so confident about my new ability, I proposed to my wife during the middle of the course.\"(p)In 1956, he started an investment partnership. Seven friends and family members put in $105,000. Warren put in $100.(p)In 1965, he took control of a struggling textile manufacturer called Berkshire Hathaway. His friend Charlie Munger told him to never buy another company like it. Buy wonderful businesses at fair prices, not fair businesses at wonderful prices. If you'd put $100 into Berkshire back then, by the end of last year you'd have had ~$6 million. The same $100 in the S&P 500 would be ~$46,000.(p)Warren became one of the richest humans on Earth, and he gave much of it away. He died on December 1, at 96, still living in the Omaha house he bought in 1958 for $31,500. In his last Thanksgiving message, 2 weeks earlier, he wrote: kindness \"compounds, and at a better rate than anything Charlie and I ever bought.\"",
+        "sources": [
+          "https://www.berkshirehathaway.com/news/nov1626.pdf",
+          "https://www.berkshirehathaway.com/news/dec0126.pdf",
+          "https://www.berkshirehathaway.com/letters/2025ltr.pdf"
+        ]
+      },
+      {
+        "id": "2026-12-30-roy",
+        "title": "The Barefoot College",
+        "name": "Ajmer, Rajasthan, India",
+        "orangeText": "Emperor Akbar came here on pilgrimage, 14 times.",
+        "showTriviaPicture": "./assets/December30/bunker1.jpeg",
+        "credit": "David Shankbone / CC BY 2.0",
+        "p2": "./assets/December30/bunker2.jpeg",
+        "c2": "Mennonite Church USA Archives",
+        "p3": "./assets/December30/bunker3.jpeg",
+        "c3": "Public.Resource.Org / CC0",
+        "p4": "./assets/December30/bunker4.jpeg",
+        "c4": "Public.Resource.Org / CC0",
+        "p5": "./assets/December30/bunker5.jpeg",
+        "c5": "Laura Cleary, UN Women / CC BY-SA 2.0",
+        "lat": 26.4499,
+        "lng": 74.6399,
+        "labelLat": 35,
+        "labelLng": 100,
+        "trivia": "Sanjit \"Bunker\" Roy, born June 30, 1945, in Burnpur, India. He grew up in a wealthy family, attended some of India's finest schools, and became a national squash champion. His parents expected him to become a doctor, a teacher, or a diplomat. But in the summer of 1965, he volunteered in famine-stricken villages in Bihar, and it changed his life.(p)He told his mother that he wanted to go live in a poor village and dig wells. She didn't speak to him for 2 years.(p)In 1972, Bunker established what would become the Barefoot College, in a little village called Tilonia, Rajasthan. \"Just because someone is illiterate does not mean he/she is uneducated.\"(p)He began training villagers to become midwives, teachers, mechanics, and solar engineers. He trained many men to become solar engineers ... but once they had learned these skills, many left their villages to find better-paying jobs in the cities.(p)So he began recruiting grandmothers. Women from remote villages across Africa and Asia traveled to get an education. Many had never been to school, couldn't read or write, and didn't speak the same language as their teachers. Over 6 months, using color-coded components and hands-on demonstrations, they learned to assemble, install, and repair solar power systems.(p)The grandmothers returned home, bringing the skills needed to install solar power for their villages, and bringing electricity to places that never had it. (n)(n)Bunker died at home in Tilonia on November 10, 2026. He was 81. \"It is the only college in India where, if you should have a Ph.D. or a Master's, you are disqualified.\"",
+        "sources": [
+          "https://www.ted.com/talks/bunker_roy_learning_from_a_barefoot_movement/transcript",
+          "https://www.governancenow.com/views/interview/just-showing-alternative-possible",
+          "https://www.outlookindia.com/national/social-activist-sanjit-bunker-roy-founder-of-barefoot-college-dies-in-rajasthan",
+          "https://reasonstobecheerful.world/the-barefoot-college-reinventing-rural-education/"
+        ]
+      }
+    ],
+    "readOrder": [
+      "2026-12-30-parton",
+      "2026-12-30-thompson",
+      "2026-12-30-okazaki",
+      "2026-12-30-buffett",
+      "2026-12-30-roy"
+    ],
+    "scoring": {
+      "_comment": "Round-scoring floors read at runtime by web (index.html/beta.html via js/scoring-config.js) AND iOS (ScoringConfig.swift). Edit roundScoring below to change scoring on BOTH platforms at once — no app release needed. Clients fall back to their built-in defaults (country 25 / continent 10 / cap 80) if this file is unreachable. iOS only picks up changes once a build containing ScoringConfig.swift is live and adopted.",
+      "version": 2,
+      "updated": "2026-06-19",
+      "roundScoring": {
+        "countryFloor": 25,
+        "continentFloor": 10,
+        "scoreCap": 80
+      }
+    }
+  }
+}

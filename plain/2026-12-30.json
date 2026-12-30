@@ -1,0 +1,153 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "plain",
+  "editionId": 74,
+  "sourceDate": "2026-12-30",
+  "sourceUrl": "https://playplain.app/archive/74",
+  "payload": {
+    "rounds": [
+      {
+        "prompt": "How many glasses of wine does a standard bottle fill?",
+        "reveal": "Round 1 · Everyday Numbers\nHow many glasses of wine does a standard bottle fill?\nThe answer\n5 glasses\nA standard bottle holds 750 ml, so each glass gets 150 ml."
+      },
+      {
+        "prompt": "In what year was Apple founded?",
+        "reveal": "Round 2 · Guess the Year\nIn what year was Apple founded?\nThe answer\n1976\nIt had three founders: Steve Jobs, Steve Wozniak and Ronald Wayne."
+      },
+      {
+        "prompt": "Which colour is on the most national flags?",
+        "reveal": "Round 3 · Colours on Flags\nWhich colour is on the most national flags?\nTarget 148\nBest answer\nRed\nDialed\n148",
+        "answerTable": {
+          "puzzleId": "2026-12-30",
+          "roundIndex": 2,
+          "categoryId": "flag-colour-use",
+          "answers": [
+            {
+              "id": "red",
+              "name": "Red",
+              "value": 148,
+              "tier": "dialed",
+              "points": 100,
+              "aka": [
+                "dark red",
+                "crimson",
+                "scarlet",
+                "maroon"
+              ]
+            },
+            {
+              "id": "white",
+              "name": "White",
+              "value": 140,
+              "tier": "close",
+              "points": 92
+            },
+            {
+              "id": "blue",
+              "name": "Blue",
+              "value": 102,
+              "tier": "cold",
+              "points": 61,
+              "aka": [
+                "light blue",
+                "dark blue",
+                "navy blue",
+                "sky blue"
+              ]
+            },
+            {
+              "id": "yellow",
+              "name": "Yellow",
+              "value": 89,
+              "tier": "cold",
+              "points": 48,
+              "aka": [
+                "golden",
+                "yellow and gold"
+              ]
+            },
+            {
+              "id": "green",
+              "name": "Green",
+              "value": 87,
+              "tier": "cold",
+              "points": 45,
+              "aka": [
+                "dark green",
+                "light green"
+              ]
+            },
+            {
+              "id": "black",
+              "name": "Black",
+              "value": 59,
+              "tier": "miss",
+              "points": 25
+            },
+            {
+              "id": "brown",
+              "name": "Brown",
+              "value": 9,
+              "tier": "miss",
+              "points": 9
+            },
+            {
+              "id": "orange",
+              "name": "Orange",
+              "value": 9,
+              "tier": "miss",
+              "points": 9,
+              "aka": [
+                "saffron"
+              ]
+            },
+            {
+              "id": "grey",
+              "name": "Grey",
+              "value": 6,
+              "tier": "miss",
+              "points": 2,
+              "aka": [
+                "gray",
+                "silver"
+              ]
+            },
+            {
+              "id": "purple",
+              "name": "Purple",
+              "value": 2,
+              "tier": "miss",
+              "points": 0,
+              "aka": [
+                "violet"
+              ]
+            }
+          ],
+          "counts": {
+            "dialed": 1,
+            "close": 1,
+            "warm": 0,
+            "cold": 3,
+            "miss": 5
+          }
+        }
+      },
+      {
+        "prompt": "How many countries are there in Oceania?",
+        "reveal": "Round 4 · Planet & Space · Golden Round\nHow many countries are there in Oceania?\nThe answer\n14 countries\nAustralia is by far the largest. Nauru, the smallest, has an area of just 21 km²."
+      },
+      {
+        "prompt": "How much was the most expensive house ever sold?",
+        "reveal": "Round 5 · What It Sold For\nHow much was the most expensive house ever sold?\nThe answer\n£275M\nProvidence House in London changed hands in 2026. The exact price is reported between £265 and £275 million."
+      },
+      {
+        "prompt": "How many unprovoked shark attacks were there worldwide in 2025?",
+        "reveal": "Round 6 · Everyday Numbers\nHow many unprovoked shark attacks were there worldwide in 2025?\nThe answer\n65 attacks\nNine of them were fatal. The average over the five years before was 61."
+      },
+      {
+        "prompt": "How long is a newborn baby on average?",
+        "reveal": "Round 7 · Body & Mind · Finale\nHow long is a newborn baby on average?\nThe answer\n50 cm\nMost babies grow by about half that again in their first year."
+      }
+    ]
+  }
+}

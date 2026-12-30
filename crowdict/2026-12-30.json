@@ -1,0 +1,822 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "crowdict",
+  "editionId": 77,
+  "sourceDate": "2026-12-30",
+  "sourceUrl": "https://crowdict.com/archive/77",
+  "payload": {
+    "prompts": [
+      {
+        "id": "farm-animal",
+        "text": "Name an animal raised on a farm",
+        "category": "body",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Cow",
+            "band": 4
+          },
+          {
+            "aid": 2,
+            "canonical": "Chicken",
+            "band": 3
+          },
+          {
+            "aid": 1,
+            "canonical": "Pig",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "Sheep",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "Horse",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Goat",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Duck",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Turkey",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Donkey",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Rabbit",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.37
+          ],
+          [
+            2,
+            0.23
+          ],
+          [
+            1,
+            0.16
+          ],
+          [
+            3,
+            0.07
+          ],
+          [
+            5,
+            0.05
+          ]
+        ],
+        "others": 0.12
+      },
+      {
+        "id": "whisky-brand",
+        "text": "Name a brand of whisky or whiskey",
+        "category": "food",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Jack Daniel's",
+            "band": 4
+          },
+          {
+            "aid": 3,
+            "canonical": "Jim Beam",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Jameson",
+            "band": 3
+          },
+          {
+            "aid": 4,
+            "canonical": "Crown Royal",
+            "band": 2
+          },
+          {
+            "aid": 1,
+            "canonical": "Johnnie Walker",
+            "band": 2
+          },
+          {
+            "aid": 8,
+            "canonical": "Chivas Regal",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Maker's Mark",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Wild Turkey",
+            "band": 1
+          },
+          {
+            "aid": 11,
+            "canonical": "Fireball",
+            "band": 1
+          },
+          {
+            "aid": 23,
+            "canonical": "Seagram's",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.283
+          ],
+          [
+            3,
+            0.085
+          ],
+          [
+            2,
+            0.085
+          ],
+          [
+            4,
+            0.075
+          ],
+          [
+            1,
+            0.055
+          ]
+        ],
+        "others": 0.417
+      },
+      {
+        "id": "flower-kind",
+        "text": "Name a kind of flower",
+        "category": "body",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Rose",
+            "band": 4
+          },
+          {
+            "aid": 3,
+            "canonical": "Daisy",
+            "band": 3
+          },
+          {
+            "aid": 1,
+            "canonical": "Tulip",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Sunflower",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Lily",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "Orchid",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Daffodil",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Carnation",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Poppy",
+            "band": 1
+          },
+          {
+            "aid": 58,
+            "canonical": "Dandelion",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.3
+          ],
+          [
+            3,
+            0.12
+          ],
+          [
+            1,
+            0.085
+          ],
+          [
+            2,
+            0.085
+          ],
+          [
+            4,
+            0.075
+          ]
+        ],
+        "others": 0.335
+      },
+      {
+        "id": "lizard-kind",
+        "text": "Name a kind of lizard",
+        "category": "body",
+        "difficulty": 2,
+        "board": [
+          {
+            "aid": 2,
+            "canonical": "Iguana",
+            "band": 4
+          },
+          {
+            "aid": 0,
+            "canonical": "Gecko",
+            "band": 3
+          },
+          {
+            "aid": 1,
+            "canonical": "Chameleon",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "Komodo Dragon",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Bearded Dragon",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "Monitor Lizard",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Skink",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Anole",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Gila Monster",
+            "band": 1
+          },
+          {
+            "aid": 13,
+            "canonical": "Frilled Lizard",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            2,
+            0.22
+          ],
+          [
+            0,
+            0.195
+          ],
+          [
+            1,
+            0.18
+          ],
+          [
+            3,
+            0.105
+          ],
+          [
+            4,
+            0.07
+          ]
+        ],
+        "others": 0.23
+      },
+      {
+        "id": "bakery-chain",
+        "text": "Name a bakery, bagel or donut chain",
+        "category": "food",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Dunkin'",
+            "band": 4
+          },
+          {
+            "aid": 1,
+            "canonical": "Krispy Kreme",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Panera Bread",
+            "band": 3
+          },
+          {
+            "aid": 4,
+            "canonical": "Cinnabon",
+            "band": 2
+          },
+          {
+            "aid": 10,
+            "canonical": "Einstein Bros. Bagels",
+            "band": 2
+          },
+          {
+            "aid": 3,
+            "canonical": "Tim Hortons",
+            "band": 1
+          },
+          {
+            "aid": 5,
+            "canonical": "Auntie Anne's",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Crumbl",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Nothing Bundt Cakes",
+            "band": 1
+          },
+          {
+            "aid": 22,
+            "canonical": "Bruegger's Bagels",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.33
+          ],
+          [
+            1,
+            0.18
+          ],
+          [
+            2,
+            0.095
+          ],
+          [
+            4,
+            0.05
+          ],
+          [
+            10,
+            0.04
+          ]
+        ],
+        "others": 0.305
+      },
+      {
+        "id": "mosquito-disease",
+        "text": "Name a disease spread by mosquitoes",
+        "category": "body",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Malaria",
+            "band": 4
+          },
+          {
+            "aid": 4,
+            "canonical": "West Nile fever",
+            "band": 3
+          },
+          {
+            "aid": 1,
+            "canonical": "Zika",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Dengue fever",
+            "band": 2
+          },
+          {
+            "aid": 3,
+            "canonical": "Yellow fever",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "Chikungunya",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Japanese encephalitis",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Eastern equine encephalitis",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Heartworm",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Rift Valley fever",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.51
+          ],
+          [
+            4,
+            0.15
+          ],
+          [
+            1,
+            0.14
+          ],
+          [
+            2,
+            0.075
+          ],
+          [
+            3,
+            0.05
+          ]
+        ],
+        "others": 0.075
+      },
+      {
+        "id": "dmu-adele-song",
+        "text": "Name a song by Adele",
+        "category": "music",
+        "difficulty": 2,
+        "board": [
+          {
+            "aid": 1,
+            "canonical": "Hello",
+            "band": 4
+          },
+          {
+            "aid": 2,
+            "canonical": "Rolling in the Deep",
+            "band": 3
+          },
+          {
+            "aid": 0,
+            "canonical": "Someone Like You",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "Set Fire to the Rain",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Easy on Me",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "Skyfall",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "When We Were Young",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Make You Feel My Love",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Chasing Pavements",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Send My Love (To Your New Lover)",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            1,
+            0.25
+          ],
+          [
+            2,
+            0.22
+          ],
+          [
+            0,
+            0.15
+          ],
+          [
+            3,
+            0.08
+          ],
+          [
+            4,
+            0.08
+          ]
+        ],
+        "others": 0.22
+      },
+      {
+        "id": "ear-part",
+        "text": "Name a part of the human ear",
+        "category": "body",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 1,
+            "canonical": "Earlobe",
+            "band": 4
+          },
+          {
+            "aid": 0,
+            "canonical": "Eardrum",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Ear canal",
+            "band": 3
+          },
+          {
+            "aid": 10,
+            "canonical": "Cochlea",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Outer ear",
+            "band": 2
+          },
+          {
+            "aid": 3,
+            "canonical": "Hammer",
+            "band": 1
+          },
+          {
+            "aid": 5,
+            "canonical": "Anvil",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Inner ear",
+            "band": 1
+          },
+          {
+            "aid": 13,
+            "canonical": "Pinna",
+            "band": 1
+          },
+          {
+            "aid": 33,
+            "canonical": "Ear cartilage",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            1,
+            0.397
+          ],
+          [
+            0,
+            0.345
+          ],
+          [
+            2,
+            0.053
+          ],
+          [
+            10,
+            0.046
+          ],
+          [
+            4,
+            0.019
+          ]
+        ],
+        "others": 0.14
+      },
+      {
+        "id": "dfd-root-veg",
+        "text": "Name a vegetable that grows underground",
+        "category": "food",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 1,
+            "canonical": "Carrot",
+            "band": 4
+          },
+          {
+            "aid": 0,
+            "canonical": "Potato",
+            "band": 3
+          },
+          {
+            "aid": 5,
+            "canonical": "Radish",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Onion",
+            "band": 2
+          },
+          {
+            "aid": 6,
+            "canonical": "Sweet potato",
+            "band": 2
+          },
+          {
+            "aid": 3,
+            "canonical": "Garlic",
+            "band": 1
+          },
+          {
+            "aid": 4,
+            "canonical": "Beetroot",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Turnip",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Ginger",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Yam",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            1,
+            0.38
+          ],
+          [
+            0,
+            0.28
+          ],
+          [
+            5,
+            0.06
+          ],
+          [
+            2,
+            0.05
+          ],
+          [
+            6,
+            0.04
+          ]
+        ],
+        "others": 0.19
+      },
+      {
+        "id": "insect",
+        "text": "Name any kind of insect",
+        "category": "body",
+        "difficulty": 3,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Ant",
+            "band": 4
+          },
+          {
+            "aid": 1,
+            "canonical": "Bee",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Butterfly",
+            "band": 3
+          },
+          {
+            "aid": 4,
+            "canonical": "Mosquito",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "Beetle",
+            "band": 2
+          },
+          {
+            "aid": 3,
+            "canonical": "Fly",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Grasshopper",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Ladybug",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Cockroach",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Cricket",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.16
+          ],
+          [
+            1,
+            0.12
+          ],
+          [
+            2,
+            0.1
+          ],
+          [
+            4,
+            0.07
+          ],
+          [
+            5,
+            0.07
+          ]
+        ],
+        "others": 0.48
+      }
+    ],
+    "boardVersion": "f3a24014086e"
+  }
+}

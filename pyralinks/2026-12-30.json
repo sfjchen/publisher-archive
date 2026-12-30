@@ -1,0 +1,71 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "pyralinks",
+  "editionId": "2026-12-30",
+  "sourceDate": "2026-12-30",
+  "sourceUrl": "https://www.pyralinks.com/",
+  "payload": {
+    "category": "pyraphemes",
+    "nodes": [
+      {
+        "text": "gli"
+      },
+      {
+        "text": "de",
+        "clue": "move smoothly and effortlessly"
+      },
+      {
+        "text": "b",
+        "clue": "smooth-talking but shallow or insincere"
+      },
+      {
+        "text": "bit",
+        "clue": "charge taken from a bank account"
+      },
+      {
+        "text": "an",
+        "clue": "senior official at a university or college"
+      },
+      {
+        "text": "risk",
+        "clue": "quick and energetic; cool and refreshing"
+      },
+      {
+        "text": "lob",
+        "clue": "shapeless mass or drop of thick liquid"
+      },
+      {
+        "text": "map",
+        "clue": "digital image made of a grid of pixels"
+      },
+      {
+        "text": "sy",
+        "clue": "tiny, mostly heard in itsy-bitsy"
+      },
+      {
+        "text": "imate",
+        "clue": "bring to life; make move, as in cartoons"
+      },
+      {
+        "text": "archy",
+        "clue": "state of lawlessness and disorder"
+      },
+      {
+        "text": "iness",
+        "clue": "degree of danger or chance of loss involved"
+      },
+      {
+        "text": "less",
+        "clue": "completely safe, with nothing at stake"
+      },
+      {
+        "text": "ster",
+        "clue": "clawed sea crustacean prized as seafood"
+      },
+      {
+        "text": "by",
+        "clue": "entrance hall; try to influence lawmakers"
+      }
+    ]
+  }
+}

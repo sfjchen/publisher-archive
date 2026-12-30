@@ -1,0 +1,5229 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "kabloom",
+  "editionId": 66,
+  "sourceDate": "2026-12-30",
+  "sourceUrl": "https://kabloom.io/play/daily",
+  "payload": {
+    "category": "Sports",
+    "readingMs": 2000,
+    "answerMs": 25000,
+    "rounds": [
+      {
+        "prompt": "Name a sport with a World Cup. I only watch the final.",
+        "accepted": [
+          "sport:football",
+          "sport:rugby-union",
+          "sport:cricket",
+          "sport:basketball",
+          "sport:skiing",
+          "sport:futsal",
+          "sport:volleyball",
+          "sport:beach-volleyball",
+          "sport:handball",
+          "sport:water-polo",
+          "sport:field-hockey",
+          "sport:ice-hockey",
+          "sport:rugby-league",
+          "sport:australian-rules-football",
+          "sport:baseball",
+          "sport:softball",
+          "sport:lacrosse",
+          "sport:netball",
+          "sport:polo",
+          "sport:kabaddi",
+          "sport:ultimate-frisbee",
+          "sport:curling",
+          "sport:tennis",
+          "sport:badminton",
+          "sport:table-tennis",
+          "sport:squash",
+          "sport:padel",
+          "sport:pickleball",
+          "sport:boxing",
+          "sport:wrestling",
+          "sport:judo",
+          "sport:taekwondo",
+          "sport:karate",
+          "sport:fencing",
+          "sport:mixed-martial-arts",
+          "sport:kickboxing",
+          "sport:muay-thai",
+          "sport:brazilian-jiu-jitsu",
+          "sport:athletics",
+          "sport:triathlon",
+          "sport:modern-pentathlon",
+          "sport:gymnastics",
+          "sport:weightlifting",
+          "sport:archery",
+          "sport:shooting",
+          "sport:cycling",
+          "sport:equestrian",
+          "sport:horse-racing",
+          "sport:golf",
+          "sport:sport-climbing",
+          "sport:skateboarding",
+          "sport:breaking",
+          "sport:swimming",
+          "sport:diving",
+          "sport:artistic-swimming",
+          "sport:rowing",
+          "sport:canoeing",
+          "sport:sailing",
+          "sport:windsurfing",
+          "sport:surfing",
+          "sport:water-skiing",
+          "sport:cross-country-skiing",
+          "sport:ski-jumping",
+          "sport:snowboarding",
+          "sport:biathlon",
+          "sport:figure-skating",
+          "sport:speed-skating",
+          "sport:short-track-speed-skating",
+          "sport:bobsleigh",
+          "sport:luge",
+          "sport:skeleton",
+          "sport:motorcycle-racing",
+          "sport:rallying",
+          "sport:darts",
+          "sport:snooker",
+          "sport:pool",
+          "sport:bowling",
+          "sport:chess",
+          "sport:korfball",
+          "sport:floorball",
+          "sport:bandy",
+          "sport:hurling",
+          "sport:camogie",
+          "sport:shinty",
+          "sport:croquet",
+          "sport:roller-hockey",
+          "sport:inline-hockey",
+          "sport:para-ice-hockey",
+          "sport:underwater-hockey",
+          "sport:street-hockey",
+          "sport:gaelic-football",
+          "sport:beach-soccer",
+          "sport:sepak-takraw",
+          "sport:racquetball",
+          "sport:basque-pelota",
+          "sport:bocce",
+          "sport:petanque",
+          "sport:lawn-bowls",
+          "sport:dodgeball",
+          "sport:kickball",
+          "sport:flag-football",
+          "sport:rugby-sevens",
+          "sport:wakeboarding",
+          "sport:kitesurfing",
+          "sport:paddleboarding",
+          "sport:bodyboarding",
+          "sport:rafting",
+          "sport:motocross",
+          "sport:karting",
+          "sport:rodeo",
+          "sport:disc-golf",
+          "sport:mini-golf",
+          "sport:powerlifting",
+          "sport:bodybuilding",
+          "sport:crossfit",
+          "sport:parkour",
+          "sport:freestyle-skiing",
+          "sport:ski-mountaineering",
+          "sport:nordic-combined",
+          "sport:sled-dog-racing",
+          "sport:fishing",
+          "sport:arm-wrestling",
+          "sport:tug-of-war",
+          "sport:canoe-polo",
+          "sport:cheerleading",
+          "sport:orienteering",
+          "sport:capoeira",
+          "sport:footvolley",
+          "sport:scuba-diving",
+          "sport:freediving",
+          "sport:cliff-diving",
+          "sport:snorkeling",
+          "sport:jet-skiing",
+          "sport:open-water-swimming",
+          "sport:powerboat-racing",
+          "sport:dragon-boat-racing",
+          "sport:underwater-rugby",
+          "sport:spearfishing",
+          "sport:wakesurfing",
+          "sport:aquathlon",
+          "sport:ringette",
+          "sport:broomball",
+          "sport:ice-climbing",
+          "sport:ice-fishing",
+          "sport:ice-speedway",
+          "sport:ice-stock-sport",
+          "sport:ice-cross-downhill",
+          "sport:ice-yachting",
+          "sport:goalball",
+          "sport:quidditch",
+          "sport:polocrosse",
+          "sport:wheelchair-basketball",
+          "sport:wheelchair-tennis",
+          "sport:sitting-volleyball",
+          "sport:3x3-basketball",
+          "sport:four-square",
+          "sport:kho-kho",
+          "sport:tchoukball",
+          "sport:throwball",
+          "sport:shuffleboard",
+          "sport:wallyball",
+          "sport:fives",
+          "sport:real-tennis",
+          "sport:platform-tennis",
+          "sport:beach-tennis",
+          "sport:soft-tennis",
+          "sport:frescobol",
+          "sport:speedminton",
+          "sport:racketlon",
+          "sport:frontenis",
+          "sport:rounders",
+          "sport:stickball",
+          "sport:kendo",
+          "sport:pesapallo",
+          "sport:carom-billiards",
+          "sport:gilli-danda",
+          "sport:stoolball",
+          "sport:bike-polo",
+          "product:xh25-inline-skating-sport",
+          "sport:shot-put",
+          "sport:discus-throw",
+          "sport:javelin-throw",
+          "sport:hammer-throw",
+          "sport:long-jump",
+          "sport:high-jump",
+          "sport:triple-jump",
+          "sport:pole-vault",
+          "sport:hurdles",
+          "sport:race-walking",
+          "product:xh25-wheelchair-racing-sport",
+          "new:esports",
+          "new:elephant-polo",
+          "game:footgolf",
+          "game:roller derby",
+          "new:powerchair-football",
+          "new:cyclo-cross",
+          "new:women-s-lacrosse",
+          "game:sambo",
+          "new:paragliding",
+          "sport:stock-car-racing",
+          "new:cycle-ball",
+          "new:powerchair-hockey",
+          "new:teqball",
+          "new:racewalking",
+          "new:wheelchair-fencing",
+          "new:touch",
+          "new:artistic-roller-skating",
+          "product:Q900489",
+          "new:touch-rugby",
+          "new:indoor-netball",
+          "game:sanda",
+          "game:twenty20",
+          "new:ski-flying",
+          "new:kendama",
+          "new:ballroom-dance",
+          "new:roundnet",
+          "new:blind-cricket",
+          "game:indoor cricket",
+          "new:oztag",
+          "game:nordic skiing",
+          "new:table-football",
+          "new:women-s-association-football",
+          "new:pole-dance",
+          "new:amputee-football",
+          "sport:drag-racing",
+          "new:wheelchair-rugby-league",
+          "new:equestrian-vaulting",
+          "new:indoor-hockey",
+          "new:giant-slalom",
+          "new:baton-twirling",
+          "new:acrobatic-gymnastics",
+          "new:kyokushin",
+          "new:parachuting",
+          "new:carriage-driving",
+          "product:Q718",
+          "new:mounted-games",
+          "game:wushu",
+          "new:para-snowboarding",
+          "new:aesthetic-group-gymnastics",
+          "new:motorcycle-speedway",
+          "new:clay-pigeon-shooting",
+          "new:blind-football",
+          "new:minifootball",
+          "new:nine-pin-bowling",
+          "new:para-cycling",
+          "new:lead-climbing",
+          "new:paraclimbing",
+          "new:telemark-skiing",
+          "game:jujutsu",
+          "new:skydiving",
+          "new:skeet-shooting",
+          "new:segway-polo",
+          "new:bmx-freestyle",
+          "new:alpine-snowboarding",
+          "new:paracanoe",
+          "new:snow-polo",
+          "new:indiaca",
+          "new:downhill-mountain-biking",
+          "new:cross-country-mountain-biking",
+          "new:horseball",
+          "new:nordic-walking",
+          "new:freestyle-snowboarding",
+          "new:women-s-cricket",
+          "new:wheelchair-rugby",
+          "new:walking-football",
+          "new:dwarf-football",
+          "new:finswimming",
+          "new:hobby-horsing",
+          "new:other-game-q1710069",
+          "new:women-s-basketball",
+          "new:swamp-football",
+          "new:drone-racing",
+          "new:dinghy-sailing",
+          "new:aerobic-gymnastics",
+          "new:paintball",
+          "new:socca",
+          "new:formula-three",
+          "new:chess-boxing"
+        ],
+        "publisherQuestion": {
+          "text": "Name a sport with a World Cup. I only watch the final.",
+          "short": "Has a World Cup",
+          "seconds": 25,
+          "accept": [
+            "sport:football",
+            "sport:rugby-union",
+            "sport:cricket",
+            "sport:basketball",
+            "sport:skiing",
+            "sport:futsal",
+            "sport:volleyball",
+            "sport:beach-volleyball",
+            "sport:handball",
+            "sport:water-polo",
+            "sport:field-hockey",
+            "sport:ice-hockey",
+            "sport:rugby-league",
+            "sport:australian-rules-football",
+            "sport:baseball",
+            "sport:softball",
+            "sport:lacrosse",
+            "sport:netball",
+            "sport:polo",
+            "sport:kabaddi",
+            "sport:ultimate-frisbee",
+            "sport:curling",
+            "sport:tennis",
+            "sport:badminton",
+            "sport:table-tennis",
+            "sport:squash",
+            "sport:padel",
+            "sport:pickleball",
+            "sport:boxing",
+            "sport:wrestling",
+            "sport:judo",
+            "sport:taekwondo",
+            "sport:karate",
+            "sport:fencing",
+            "sport:mixed-martial-arts",
+            "sport:kickboxing",
+            "sport:muay-thai",
+            "sport:brazilian-jiu-jitsu",
+            "sport:athletics",
+            "sport:triathlon",
+            "sport:modern-pentathlon",
+            "sport:gymnastics",
+            "sport:weightlifting",
+            "sport:archery",
+            "sport:shooting",
+            "sport:cycling",
+            "sport:equestrian",
+            "sport:horse-racing",
+            "sport:golf",
+            "sport:sport-climbing",
+            "sport:skateboarding",
+            "sport:breaking",
+            "sport:swimming",
+            "sport:diving",
+            "sport:artistic-swimming",
+            "sport:rowing",
+            "sport:canoeing",
+            "sport:sailing",
+            "sport:windsurfing",
+            "sport:surfing",
+            "sport:water-skiing",
+            "sport:cross-country-skiing",
+            "sport:ski-jumping",
+            "sport:snowboarding",
+            "sport:biathlon",
+            "sport:figure-skating",
+            "sport:speed-skating",
+            "sport:short-track-speed-skating",
+            "sport:bobsleigh",
+            "sport:luge",
+            "sport:skeleton",
+            "sport:motorcycle-racing",
+            "sport:rallying",
+            "sport:darts",
+            "sport:snooker",
+            "sport:pool",
+            "sport:bowling",
+            "sport:chess",
+            "sport:korfball",
+            "sport:floorball",
+            "sport:bandy",
+            "sport:hurling",
+            "sport:camogie",
+            "sport:shinty",
+            "sport:croquet",
+            "sport:roller-hockey",
+            "sport:inline-hockey",
+            "sport:para-ice-hockey",
+            "sport:underwater-hockey",
+            "sport:street-hockey",
+            "sport:gaelic-football",
+            "sport:beach-soccer",
+            "sport:sepak-takraw",
+            "sport:racquetball",
+            "sport:basque-pelota",
+            "sport:bocce",
+            "sport:petanque",
+            "sport:lawn-bowls",
+            "sport:dodgeball",
+            "sport:kickball",
+            "sport:flag-football",
+            "sport:rugby-sevens",
+            "sport:wakeboarding",
+            "sport:kitesurfing",
+            "sport:paddleboarding",
+            "sport:bodyboarding",
+            "sport:rafting",
+            "sport:motocross",
+            "sport:karting",
+            "sport:rodeo",
+            "sport:disc-golf",
+            "sport:mini-golf",
+            "sport:powerlifting",
+            "sport:bodybuilding",
+            "sport:crossfit",
+            "sport:parkour",
+            "sport:freestyle-skiing",
+            "sport:ski-mountaineering",
+            "sport:nordic-combined",
+            "sport:sled-dog-racing",
+            "sport:fishing",
+            "sport:arm-wrestling",
+            "sport:tug-of-war",
+            "sport:canoe-polo",
+            "sport:cheerleading",
+            "sport:orienteering",
+            "sport:capoeira",
+            "sport:footvolley",
+            "sport:scuba-diving",
+            "sport:freediving",
+            "sport:cliff-diving",
+            "sport:snorkeling",
+            "sport:jet-skiing",
+            "sport:open-water-swimming",
+            "sport:powerboat-racing",
+            "sport:dragon-boat-racing",
+            "sport:underwater-rugby",
+            "sport:spearfishing",
+            "sport:wakesurfing",
+            "sport:aquathlon",
+            "sport:ringette",
+            "sport:broomball",
+            "sport:ice-climbing",
+            "sport:ice-fishing",
+            "sport:ice-speedway",
+            "sport:ice-stock-sport",
+            "sport:ice-cross-downhill",
+            "sport:ice-yachting",
+            "sport:goalball",
+            "sport:quidditch",
+            "sport:polocrosse",
+            "sport:wheelchair-basketball",
+            "sport:wheelchair-tennis",
+            "sport:sitting-volleyball",
+            "sport:3x3-basketball",
+            "sport:four-square",
+            "sport:kho-kho",
+            "sport:tchoukball",
+            "sport:throwball",
+            "sport:shuffleboard",
+            "sport:wallyball",
+            "sport:fives",
+            "sport:real-tennis",
+            "sport:platform-tennis",
+            "sport:beach-tennis",
+            "sport:soft-tennis",
+            "sport:frescobol",
+            "sport:speedminton",
+            "sport:racketlon",
+            "sport:frontenis",
+            "sport:rounders",
+            "sport:stickball",
+            "sport:kendo",
+            "sport:pesapallo",
+            "sport:carom-billiards",
+            "sport:gilli-danda",
+            "sport:stoolball",
+            "sport:bike-polo",
+            "product:xh25-inline-skating-sport",
+            "sport:shot-put",
+            "sport:discus-throw",
+            "sport:javelin-throw",
+            "sport:hammer-throw",
+            "sport:long-jump",
+            "sport:high-jump",
+            "sport:triple-jump",
+            "sport:pole-vault",
+            "sport:hurdles",
+            "sport:race-walking",
+            "product:xh25-wheelchair-racing-sport"
+          ],
+          "obvious": [
+            "sport:football"
+          ],
+          "top": [
+            "Football",
+            "Rugby union",
+            "Cricket",
+            "Basketball",
+            "Skiing",
+            "Volleyball",
+            "Baseball",
+            "Tennis"
+          ],
+          "obviousName": "Football",
+          "says": {
+            "sport:american-football": "The Super Bowl. Not a World Cup.",
+            "sport:formula-one": "That's a world championship."
+          },
+          "via": {
+            "sport:marathon": "sport:athletics"
+          },
+          "ready": "Messi lifted one in 2022."
+        }
+      },
+      {
+        "prompt": "Name a sport where you wear gloves. Never found my size.",
+        "accepted": [
+          "sport:boxing",
+          "sport:baseball",
+          "sport:golf",
+          "sport:ice-hockey",
+          "sport:skiing",
+          "sport:football",
+          "sport:cricket",
+          "sport:american-football",
+          "sport:softball",
+          "sport:mixed-martial-arts",
+          "sport:kickboxing",
+          "sport:muay-thai",
+          "sport:motorcycle-racing",
+          "sport:motocross",
+          "sport:formula-one",
+          "sport:cycling",
+          "sport:field-hockey",
+          "sport:stock-car-racing",
+          "sport:rallying",
+          "sport:indycar",
+          "sport:drag-racing",
+          "sport:karting",
+          "sport:athletics",
+          "sport:weightlifting",
+          "sport:powerlifting",
+          "sport:bodybuilding",
+          "sport:crossfit",
+          "sport:snowboarding",
+          "sport:cross-country-skiing",
+          "sport:biathlon",
+          "sport:ski-jumping",
+          "sport:freestyle-skiing",
+          "sport:ski-mountaineering",
+          "sport:nordic-combined",
+          "sport:fencing",
+          "sport:lacrosse",
+          "sport:handball",
+          "sport:archery",
+          "sport:shooting",
+          "sport:equestrian",
+          "sport:horse-racing",
+          "sport:polo",
+          "sport:polocrosse",
+          "sport:rodeo",
+          "sport:futsal",
+          "sport:beach-soccer",
+          "sport:gaelic-football",
+          "sport:hurling",
+          "sport:camogie",
+          "sport:shinty",
+          "sport:roller-hockey",
+          "sport:inline-hockey",
+          "sport:para-ice-hockey",
+          "sport:street-hockey",
+          "sport:bandy",
+          "sport:ringette",
+          "sport:broomball",
+          "sport:underwater-hockey",
+          "sport:bobsleigh",
+          "sport:luge",
+          "sport:skeleton",
+          "sport:speed-skating",
+          "sport:short-track-speed-skating",
+          "sport:figure-skating",
+          "sport:sled-dog-racing",
+          "sport:ice-fishing",
+          "sport:ice-climbing",
+          "sport:ice-speedway",
+          "sport:ice-yachting",
+          "sport:ice-cross-downhill",
+          "sport:ice-stock-sport",
+          "sport:curling",
+          "sport:scuba-diving",
+          "sport:freediving",
+          "sport:spearfishing",
+          "sport:sailing",
+          "sport:rowing",
+          "sport:canoeing",
+          "sport:canoe-polo",
+          "sport:dragon-boat-racing",
+          "sport:windsurfing",
+          "sport:kitesurfing",
+          "sport:water-skiing",
+          "sport:wakeboarding",
+          "sport:jet-skiing",
+          "sport:powerboat-racing",
+          "sport:rafting",
+          "sport:surfing",
+          "sport:skateboarding",
+          "sport:rugby-union",
+          "sport:rugby-league",
+          "sport:rugby-sevens",
+          "sport:australian-rules-football",
+          "sport:flag-football",
+          "sport:racquetball",
+          "sport:fives",
+          "sport:karate",
+          "sport:taekwondo",
+          "sport:kendo",
+          "sport:bowling",
+          "sport:snooker",
+          "sport:pool",
+          "sport:carom-billiards",
+          "sport:sport-climbing",
+          "sport:fishing",
+          "sport:ultimate-frisbee",
+          "sport:quidditch",
+          "sport:triathlon",
+          "sport:modern-pentathlon",
+          "sport:breaking",
+          "sport:parkour",
+          "sport:stoolball",
+          "sport:bike-polo",
+          "sport:pesapallo",
+          "sport:wheelchair-basketball",
+          "sport:paddleboarding",
+          "product:xh25-inline-skating-sport",
+          "sport:hammer-throw",
+          "product:xh25-wheelchair-racing-sport",
+          "new:chess-boxing",
+          "new:arnis",
+          "new:jousting",
+          "new:blind-cricket",
+          "new:wheelchair-fencing",
+          "new:box-lacrosse",
+          "new:formula-two",
+          "game:tee ball",
+          "new:formula-three",
+          "new:paragliding",
+          "game:tobogganing",
+          "new:endurance-racing",
+          "new:mountaineering",
+          "game:wushu",
+          "new:tang-soo-do",
+          "new:downhill-mountain-biking",
+          "sport:basque-pelota",
+          "new:wheelchair-rugby",
+          "new:american-handball",
+          "new:cowboy-polo",
+          "new:parachuting",
+          "new:banana-ball",
+          "game:test cricket",
+          "new:motorcycling",
+          "new:snowmobiling",
+          "new:alpine-climbing",
+          "new:sledding",
+          "new:bmx-racing",
+          "new:canadian-football",
+          "new:traditional-climbing",
+          "new:big-air",
+          "new:extreme-skiing",
+          "new:vigoro",
+          "new:ski-archery",
+          "new:speed-golf",
+          "new:skeet-shooting",
+          "new:freeride-skiing",
+          "sport:floorball",
+          "sport:lawn-bowls",
+          "new:slalom-skiing",
+          "new:airsoft",
+          "new:frisian-handball",
+          "game:indoor cricket",
+          "new:lawn-mower-racing",
+          "new:alpine-snowboarding",
+          "new:ice-canoeing",
+          "new:para-golf",
+          "new:ski-orienteering",
+          "new:historical-european-martial-arts",
+          "new:mounted-archery",
+          "new:clay-pigeon-shooting",
+          "new:blind-football",
+          "new:buzkashi",
+          "new:kudo",
+          "new:hang-gliding",
+          "new:handcycling",
+          "new:formula-3000",
+          "new:wheelchair-lacrosse",
+          "new:falconry",
+          "new:long-drive",
+          "new:team-roping",
+          "game:savate",
+          "sport:goalball",
+          "game:sanda",
+          "new:lightsaber-combat",
+          "new:drifting",
+          "new:cyclo-cross",
+          "new:wheelchair-curling",
+          "new:vovinam",
+          "new:snowshoeing",
+          "new:caving",
+          "new:field-lacrosse",
+          "new:wing-foiling",
+          "new:paintball",
+          "new:downhill-skateboarding",
+          "new:gaelic-handball",
+          "game:super g",
+          "game:one day international",
+          "new:supermoto",
+          "new:formula-5000",
+          "game:nordic skiing",
+          "new:dinghy-sailing",
+          "new:raspall",
+          "new:mountainboarding",
+          "new:mounted-games",
+          "new:paraskiing",
+          "new:telemark-skiing",
+          "new:indoor-hockey",
+          "new:snow-volleyball",
+          "new:shotokan",
+          "game:twenty20",
+          "new:wheelchair-handball",
+          "new:horseball",
+          "new:monoskiing",
+          "new:rinkball",
+          "new:ladies-gaelic-football",
+          "new:kyudo",
+          "new:touring-car-racing",
+          "new:sea-kayaking",
+          "new:ski-touring",
+          "new:wheelchair-boxing",
+          "new:rallycross",
+          "new:hunting",
+          "new:jugger",
+          "new:ski-flying",
+          "new:cross-country-cycling",
+          "new:western-riding",
+          "new:slopestyle",
+          "new:freestyle-snowboarding",
+          "new:skydiving",
+          "new:valencian-pilota",
+          "new:bmx-freestyle",
+          "new:military-patrol",
+          "new:snowkiting",
+          "new:freestyle-motocross",
+          "new:college-football",
+          "new:deer-hunting",
+          "new:other-product-q10860242",
+          "new:longboarding",
+          "new:trap-shooting",
+          "new:eton-wall-game",
+          "sport:platform-tennis",
+          "new:shooting-sport",
+          "new:snowmobile-racing",
+          "new:underwater-target-shooting",
+          "new:motorcycle-drag-racing",
+          "new:sixes-lacrosse",
+          "new:para-cycling",
+          "new:ice-golf",
+          "new:amputee-football",
+          "new:criterium",
+          "new:harness-racing",
+          "new:wheelchair-golf",
+          "new:ski-ballet",
+          "new:reindeer-racing",
+          "new:snow-polo",
+          "new:wok-racing",
+          "new:sidecar-racing",
+          "new:sprint-car-racing",
+          "new:mountain-bike-orienteering",
+          "new:endurocross",
+          "new:backcountry-skiing",
+          "new:para-snowboarding",
+          "new:tree-climbing",
+          "new:elephant-polo",
+          "new:cave-diving",
+          "new:deep-sea-fishing",
+          "new:kun-khmer",
+          "new:wildwater-canoeing",
+          "new:group-gt3",
+          "new:skijoring",
+          "new:tent-pegging",
+          "new:dry-tooling"
+        ],
+        "publisherQuestion": {
+          "text": "Name a sport where you wear gloves. Never found my size.",
+          "short": "You wear gloves",
+          "seconds": 25,
+          "accept": [
+            "sport:boxing",
+            "sport:baseball",
+            "sport:golf",
+            "sport:ice-hockey",
+            "sport:skiing",
+            "sport:football",
+            "sport:cricket",
+            "sport:american-football",
+            "sport:softball",
+            "sport:mixed-martial-arts",
+            "sport:kickboxing",
+            "sport:muay-thai",
+            "sport:motorcycle-racing",
+            "sport:motocross",
+            "sport:formula-one",
+            "sport:cycling",
+            "sport:field-hockey",
+            "sport:stock-car-racing",
+            "sport:rallying",
+            "sport:indycar",
+            "sport:drag-racing",
+            "sport:karting",
+            "sport:athletics",
+            "sport:weightlifting",
+            "sport:powerlifting",
+            "sport:bodybuilding",
+            "sport:crossfit",
+            "sport:snowboarding",
+            "sport:cross-country-skiing",
+            "sport:biathlon",
+            "sport:ski-jumping",
+            "sport:freestyle-skiing",
+            "sport:ski-mountaineering",
+            "sport:nordic-combined",
+            "sport:fencing",
+            "sport:lacrosse",
+            "sport:handball",
+            "sport:archery",
+            "sport:shooting",
+            "sport:equestrian",
+            "sport:horse-racing",
+            "sport:polo",
+            "sport:polocrosse",
+            "sport:rodeo",
+            "sport:futsal",
+            "sport:beach-soccer",
+            "sport:gaelic-football",
+            "sport:hurling",
+            "sport:camogie",
+            "sport:shinty",
+            "sport:roller-hockey",
+            "sport:inline-hockey",
+            "sport:para-ice-hockey",
+            "sport:street-hockey",
+            "sport:bandy",
+            "sport:ringette",
+            "sport:broomball",
+            "sport:underwater-hockey",
+            "sport:bobsleigh",
+            "sport:luge",
+            "sport:skeleton",
+            "sport:speed-skating",
+            "sport:short-track-speed-skating",
+            "sport:figure-skating",
+            "sport:sled-dog-racing",
+            "sport:ice-fishing",
+            "sport:ice-climbing",
+            "sport:ice-speedway",
+            "sport:ice-yachting",
+            "sport:ice-cross-downhill",
+            "sport:ice-stock-sport",
+            "sport:curling",
+            "sport:scuba-diving",
+            "sport:freediving",
+            "sport:spearfishing",
+            "sport:sailing",
+            "sport:rowing",
+            "sport:canoeing",
+            "sport:canoe-polo",
+            "sport:dragon-boat-racing",
+            "sport:windsurfing",
+            "sport:kitesurfing",
+            "sport:water-skiing",
+            "sport:wakeboarding",
+            "sport:jet-skiing",
+            "sport:powerboat-racing",
+            "sport:rafting",
+            "sport:surfing",
+            "sport:skateboarding",
+            "sport:rugby-union",
+            "sport:rugby-league",
+            "sport:rugby-sevens",
+            "sport:australian-rules-football",
+            "sport:flag-football",
+            "sport:racquetball",
+            "sport:fives",
+            "sport:karate",
+            "sport:taekwondo",
+            "sport:kendo",
+            "sport:bowling",
+            "sport:snooker",
+            "sport:pool",
+            "sport:carom-billiards",
+            "sport:sport-climbing",
+            "sport:fishing",
+            "sport:ultimate-frisbee",
+            "sport:quidditch",
+            "sport:triathlon",
+            "sport:modern-pentathlon",
+            "sport:breaking",
+            "sport:parkour",
+            "sport:stoolball",
+            "sport:bike-polo",
+            "sport:pesapallo",
+            "sport:wheelchair-basketball",
+            "sport:paddleboarding",
+            "product:xh25-inline-skating-sport",
+            "sport:hammer-throw",
+            "product:xh25-wheelchair-racing-sport"
+          ],
+          "obvious": [
+            "sport:boxing"
+          ],
+          "top": [
+            "Boxing",
+            "Baseball",
+            "Golf",
+            "Ice hockey",
+            "Skiing",
+            "Football",
+            "Cricket",
+            "Athletics"
+          ],
+          "obviousName": "Boxing",
+          "says": {
+            "sport:basketball": "Bare hands only."
+          },
+          "via": {
+            "sport:marathon": "sport:athletics"
+          },
+          "ready": "Muhammad Ali wore them."
+        }
+      },
+      {
+        "prompt": "Name a sport you can play in Wii Sports. Mind the TV.",
+        "accepted": [
+          "sport:tennis",
+          "sport:bowling",
+          "sport:baseball",
+          "sport:golf",
+          "sport:boxing"
+        ],
+        "publisherQuestion": {
+          "text": "Name a sport you can play in Wii Sports. Mind the TV.",
+          "short": "In Wii Sports",
+          "seconds": 25,
+          "accept": [
+            "sport:tennis",
+            "sport:bowling",
+            "sport:baseball",
+            "sport:golf",
+            "sport:boxing"
+          ],
+          "obvious": [
+            "sport:tennis",
+            "sport:bowling"
+          ],
+          "top": [
+            "Tennis",
+            "Bowling",
+            "Baseball",
+            "Golf",
+            "Boxing"
+          ],
+          "obviousName": "Tennis",
+          "says": {
+            "sport:basketball": "That's Wii Sports Resort.",
+            "sport:table-tennis": "That's Wii Sports Resort.",
+            "sport:archery": "That's Wii Sports Resort.",
+            "sport:wakeboarding": "That's Wii Sports Resort.",
+            "sport:canoeing": "That's Wii Sports Resort.",
+            "sport:cycling": "That's Wii Sports Resort."
+          },
+          "ready": "Ten pins. One ball.",
+          "closed": true
+        }
+      },
+      {
+        "prompt": "Name a sport that has a Grand Slam. Slam is my word.",
+        "accepted": [
+          "sport:tennis",
+          "sport:golf",
+          "sport:baseball",
+          "sport:rugby-union",
+          "sport:curling",
+          "sport:darts",
+          "sport:judo",
+          "sport:wrestling",
+          "sport:softball",
+          "sport:table-tennis",
+          "sport:taekwondo",
+          "sport:brazilian-jiu-jitsu",
+          "sport:horse-racing",
+          "sport:equestrian",
+          "sport:stock-car-racing",
+          "sport:chess",
+          "sport:figure-skating",
+          "sport:bowling",
+          "sport:beach-volleyball",
+          "sport:wheelchair-tennis",
+          "sport:fishing",
+          "sport:badminton",
+          "sport:basketball",
+          "sport:pickleball",
+          "sport:formula-one",
+          "sport:polo",
+          "game:wiffle ball",
+          "sport:volleyball",
+          "product:Q188966",
+          "sport:real-tennis",
+          "sport:kickball",
+          "sport:cricket",
+          "sport:football",
+          "sport:boxing",
+          "sport:padel",
+          "sport:racquetball",
+          "sport:karate",
+          "sport:snooker",
+          "sport:sailing",
+          "sport:handball",
+          "sport:swimming",
+          "sport:cycling",
+          "sport:ice-hockey",
+          "sport:platform-tennis",
+          "sport:skiing",
+          "sport:sumo",
+          "sport:kickboxing",
+          "sport:athletics",
+          "sport:pool",
+          "sport:surfing",
+          "sport:water-polo",
+          "sport:croquet",
+          "sport:dodgeball",
+          "sport:fencing",
+          "sport:skateboarding",
+          "sport:ski-jumping",
+          "sport:archery",
+          "sport:muay-thai",
+          "sport:rugby-league",
+          "sport:disc-golf",
+          "sport:marathon",
+          "sport:motorcycle-racing",
+          "sport:indycar",
+          "sport:rowing",
+          "sport:biathlon",
+          "sport:canoeing",
+          "sport:karting",
+          "sport:motocross",
+          "new:esports",
+          "sport:beach-tennis",
+          "sport:triathlon",
+          "sport:lawn-bowls",
+          "sport:basque-pelota",
+          "sport:fives",
+          "sport:windsurfing",
+          "sport:3x3-basketball",
+          "sport:breaking",
+          "sport:carom-billiards",
+          "sport:rodeo",
+          "sport:shinty",
+          "sport:cross-country-skiing"
+        ],
+        "publisherQuestion": {
+          "text": "Name a sport that has a Grand Slam. Slam is my word.",
+          "short": "Has a Grand Slam",
+          "seconds": 25,
+          "accept": [
+            "sport:tennis",
+            "sport:golf",
+            "sport:baseball",
+            "sport:rugby-union",
+            "sport:curling",
+            "sport:darts",
+            "sport:judo",
+            "sport:wrestling",
+            "sport:softball",
+            "sport:table-tennis",
+            "sport:taekwondo",
+            "sport:brazilian-jiu-jitsu",
+            "sport:horse-racing",
+            "sport:equestrian",
+            "sport:stock-car-racing",
+            "sport:chess",
+            "sport:figure-skating",
+            "sport:bowling",
+            "sport:beach-volleyball",
+            "sport:wheelchair-tennis",
+            "sport:fishing",
+            "sport:badminton",
+            "sport:basketball"
+          ],
+          "obvious": [
+            "sport:tennis"
+          ],
+          "top": [
+            "Tennis",
+            "Golf",
+            "Baseball",
+            "Rugby union",
+            "Curling",
+            "Darts",
+            "Judo",
+            "Basketball"
+          ],
+          "obviousName": "Tennis",
+          "via": {
+            "company:Q35339": "sport:wrestling",
+            "game:Q124313307": "sport:wrestling"
+          },
+          "ready": "Serena Williams won 23."
+        }
+      },
+      {
+        "prompt": "What sport is part of a triathlon? One was plenty.",
+        "accepted": [
+          "sport:swimming",
+          "sport:cycling",
+          "sport:athletics",
+          "sport:cross-country-skiing",
+          "product:xh25-wheelchair-racing-sport"
+        ],
+        "publisherQuestion": {
+          "text": "What sport is part of a triathlon? One was plenty.",
+          "short": "Part of a triathlon",
+          "seconds": 25,
+          "accept": [
+            "sport:swimming",
+            "sport:cycling",
+            "sport:athletics",
+            "sport:cross-country-skiing",
+            "product:xh25-wheelchair-racing-sport"
+          ],
+          "obvious": [
+            "sport:swimming",
+            "sport:cycling",
+            "sport:athletics"
+          ],
+          "top": [
+            "Swimming",
+            "Cycling",
+            "Athletics",
+            "Cross-country skiing"
+          ],
+          "obviousName": "Swimming",
+          "via": {
+            "sport:marathon": "sport:athletics",
+            "sport:open-water-swimming": "sport:swimming",
+            "sport:skiing": "sport:cross-country-skiing"
+          },
+          "closed": true
+        }
+      },
+      {
+        "prompt": "Name a sport from the first modern Olympics, in 1896. I was young then.",
+        "accepted": [
+          "sport:athletics",
+          "sport:swimming",
+          "sport:cycling",
+          "sport:tennis",
+          "sport:gymnastics",
+          "sport:wrestling",
+          "sport:fencing",
+          "sport:weightlifting",
+          "sport:shooting",
+          "sport:shot-put",
+          "sport:discus-throw",
+          "sport:long-jump",
+          "sport:high-jump",
+          "sport:triple-jump",
+          "sport:pole-vault",
+          "sport:hurdles"
+        ],
+        "publisherQuestion": {
+          "text": "Name a sport from the first modern Olympics, in 1896. I was young then.",
+          "short": "At the 1896 Olympics",
+          "seconds": 25,
+          "accept": [
+            "sport:athletics",
+            "sport:swimming",
+            "sport:cycling",
+            "sport:tennis",
+            "sport:gymnastics",
+            "sport:wrestling",
+            "sport:fencing",
+            "sport:weightlifting",
+            "sport:shooting",
+            "sport:shot-put",
+            "sport:discus-throw",
+            "sport:long-jump",
+            "sport:high-jump",
+            "sport:triple-jump",
+            "sport:pole-vault",
+            "sport:hurdles"
+          ],
+          "obvious": [
+            "sport:athletics"
+          ],
+          "top": [
+            "Athletics",
+            "Swimming",
+            "Cycling",
+            "Tennis",
+            "Gymnastics",
+            "Wrestling",
+            "Fencing",
+            "Weightlifting"
+          ],
+          "obviousName": "Athletics",
+          "says": {
+            "sport:rowing": "Planned. The weather said no.",
+            "sport:sailing": "Planned. The weather said no.",
+            "sport:boxing": "Not until 1904.",
+            "sport:archery": "Not until 1900.",
+            "sport:football": "Not until 1900.",
+            "sport:basketball": "Not until 1936.",
+            "sport:javelin-throw": "Not until 1908.",
+            "sport:hammer-throw": "Not until 1900."
+          },
+          "via": {
+            "sport:marathon": "sport:athletics",
+            "animal:xu-discus-fish": "sport:discus-throw"
+          },
+          "closed": true
+        }
+      },
+      {
+        "prompt": "Name a sport that has relay races. Nobody passes me anything.",
+        "accepted": [
+          "sport:athletics",
+          "sport:swimming",
+          "sport:cross-country-skiing",
+          "sport:biathlon",
+          "sport:cycling",
+          "sport:speed-skating",
+          "sport:short-track-speed-skating",
+          "sport:triathlon",
+          "sport:luge",
+          "sport:orienteering",
+          "sport:open-water-swimming",
+          "sport:canoeing",
+          "sport:ski-mountaineering",
+          "sport:nordic-combined",
+          "sport:modern-pentathlon",
+          "sport:aquathlon",
+          "sport:sled-dog-racing",
+          "sport:crossfit",
+          "product:xh25-inline-skating-sport",
+          "product:xk66-finswimming",
+          "product:xk66-lifesaving",
+          "product:xk66-obstacle-course-racing",
+          "sport:hurdles",
+          "product:xk66-hyrox",
+          "sport:race-walking",
+          "product:xh25-wheelchair-racing-sport",
+          "sport:horse-racing",
+          "sport:rowing",
+          "sport:skiing",
+          "new:hurdling",
+          "new:racewalking",
+          "sport:karting",
+          "sport:sport-climbing",
+          "sport:snowboarding",
+          "new:endurance-running",
+          "new:sack-race",
+          "new:hobby-horsing",
+          "sport:jet-skiing",
+          "new:wheelchair-racing",
+          "sport:dragon-boat-racing",
+          "sport:parkour",
+          "sport:freestyle-skiing",
+          "sport:paddleboarding",
+          "sport:windsurfing",
+          "new:ostacle-run",
+          "new:salto-ostacoli",
+          "new:motorcycle-racing",
+          "new:equitazione",
+          "sport:kitesurfing",
+          "new:cup-stacking",
+          "new:indurance-raxing",
+          "sport:scuba-diving",
+          "game:nordic skiing"
+        ],
+        "publisherQuestion": {
+          "text": "Name a sport that has relay races. Nobody passes me anything.",
+          "short": "Has relay races",
+          "seconds": 25,
+          "accept": [
+            "sport:athletics",
+            "sport:swimming",
+            "sport:cross-country-skiing",
+            "sport:biathlon",
+            "sport:cycling",
+            "sport:speed-skating",
+            "sport:short-track-speed-skating",
+            "sport:triathlon",
+            "sport:luge",
+            "sport:orienteering",
+            "sport:open-water-swimming",
+            "sport:canoeing",
+            "sport:ski-mountaineering",
+            "sport:nordic-combined",
+            "sport:modern-pentathlon",
+            "sport:aquathlon",
+            "sport:sled-dog-racing",
+            "sport:crossfit",
+            "product:xh25-inline-skating-sport",
+            "product:xk66-finswimming",
+            "product:xk66-lifesaving",
+            "product:xk66-obstacle-course-racing",
+            "sport:hurdles",
+            "product:xk66-hyrox",
+            "sport:race-walking",
+            "product:xh25-wheelchair-racing-sport"
+          ],
+          "obvious": [
+            "sport:athletics",
+            "sport:swimming"
+          ],
+          "top": [
+            "Athletics",
+            "Swimming",
+            "Cross-country skiing",
+            "Biathlon",
+            "Cycling",
+            "Speed skating",
+            "Short-track speed skating",
+            "Triathlon"
+          ],
+          "obviousName": "Athletics",
+          "via": {
+            "sport:marathon": "sport:athletics",
+            "sport:skiing": "sport:cross-country-skiing",
+            "animal:xa-butterfly": "sport:swimming",
+            "marvel:iron-man": "sport:triathlon"
+          }
+        }
+      },
+      {
+        "prompt": "Name a sport with a 100-meter race. I'm still warming up.",
+        "accepted": [
+          "sport:athletics",
+          "sport:swimming",
+          "sport:speed-skating",
+          "sport:modern-pentathlon",
+          "product:xh25-inline-skating-sport",
+          "product:xk66-finswimming",
+          "product:xk66-lifesaving",
+          "product:xk66-obstacle-course-racing",
+          "sport:hurdles",
+          "product:xk66-decathlon",
+          "product:xk66-heptathlon",
+          "product:xh25-wheelchair-racing-sport"
+        ],
+        "publisherQuestion": {
+          "text": "Name a sport with a 100-meter race. I'm still warming up.",
+          "short": "Has a 100-meter race",
+          "seconds": 25,
+          "accept": [
+            "sport:athletics",
+            "sport:swimming",
+            "sport:speed-skating",
+            "sport:modern-pentathlon",
+            "product:xh25-inline-skating-sport",
+            "product:xk66-finswimming",
+            "product:xk66-lifesaving",
+            "product:xk66-obstacle-course-racing",
+            "sport:hurdles",
+            "product:xk66-decathlon",
+            "product:xk66-heptathlon",
+            "product:xh25-wheelchair-racing-sport"
+          ],
+          "obvious": [
+            "sport:athletics",
+            "sport:swimming"
+          ],
+          "top": [
+            "Athletics",
+            "Swimming",
+            "Speed skating",
+            "Modern pentathlon"
+          ],
+          "obviousName": "Athletics",
+          "says": {
+            "sport:cycling": "Too short for a bike.",
+            "sport:rowing": "2,000 meters. Not 100.",
+            "sport:race-walking": "Walking races are much longer than 100 meters."
+          },
+          "via": {
+            "sport:marathon": "sport:athletics",
+            "sport:open-water-swimming": "sport:swimming",
+            "animal:xa-butterfly": "sport:swimming",
+            "company:xk-decathlon": "product:xk66-decathlon"
+          },
+          "closed": true,
+          "face": "smirk"
+        }
+      }
+    ],
+    "answers": [
+      {
+        "id": "sport:football",
+        "label": "Football",
+        "aliases": [
+          "soccer",
+          "association football",
+          "calcio",
+          "fútbol",
+          "futbol",
+          "futebol",
+          "voetbal",
+          "Fútbol",
+          "footy",
+          "fußball",
+          "fussball",
+          "foot",
+          "footbal",
+          "football soccer",
+          "soccer football",
+          "soccor",
+          "socer",
+          "women's soccer"
+        ]
+      },
+      {
+        "id": "sport:rugby-union",
+        "label": "Rugby union",
+        "aliases": [
+          "rugby",
+          "rugby fifteens",
+          "rugby sevens",
+          "rugby 7s",
+          "sevens",
+          "rugby à xv",
+          "rugby a 15",
+          "rugby xv",
+          "15 a side rugby"
+        ]
+      },
+      {
+        "id": "sport:cricket",
+        "label": "Cricket",
+        "aliases": [
+          "criquet",
+          "criquete",
+          "kriket",
+          "criket",
+          "क्रिकेट"
+        ]
+      },
+      {
+        "id": "sport:basketball",
+        "label": "Basketball",
+        "aliases": [
+          "hoops",
+          "baloncesto",
+          "pallacanestro",
+          "basquete",
+          "Men's basketball",
+          "bball",
+          "b-ball",
+          "basket",
+          "basquet",
+          "basquetebol"
+        ]
+      },
+      {
+        "id": "sport:skiing",
+        "label": "Skiing",
+        "aliases": [
+          "alpine skiing",
+          "downhill skiing",
+          "downhill",
+          "slalom",
+          "ski racing",
+          "sci",
+          "sci alpino",
+          "esquí",
+          "esqui",
+          "ski",
+          "esquiando",
+          "skifahren",
+          "sking"
+        ]
+      },
+      {
+        "id": "sport:futsal",
+        "label": "Futsal",
+        "aliases": [
+          "futbol sala",
+          "futebol de salao",
+          "futbol de salon",
+          "five a side",
+          "5 a side",
+          "five-a-side",
+          "indoor soccer",
+          "indoor football",
+          "calcetto",
+          "calcio a 5",
+          "hallenfußball",
+          "zaalvoetbal"
+        ]
+      },
+      {
+        "id": "sport:volleyball",
+        "label": "Volleyball",
+        "aliases": [
+          "indoor volleyball",
+          "pallavolo",
+          "voleibol",
+          "voleybol",
+          "Vóleibol",
+          "volley",
+          "vball",
+          "voley",
+          "vôlei"
+        ]
+      },
+      {
+        "id": "sport:beach-volleyball",
+        "label": "Beach volleyball",
+        "aliases": [
+          "beach volley",
+          "volleyball on the beach",
+          "volley playa",
+          "vóley playa",
+          "voleibol de playa",
+          "vôlei de praia"
+        ]
+      },
+      {
+        "id": "sport:handball",
+        "label": "Handball",
+        "aliases": [
+          "team handball",
+          "olympic handball",
+          "balonmano",
+          "andebol",
+          "pallamano",
+          "handebol",
+          "European handball"
+        ]
+      },
+      {
+        "id": "sport:water-polo",
+        "label": "Water polo",
+        "aliases": [
+          "pallanuoto",
+          "waterpolo",
+          "polo acuático",
+          "polo aquatico",
+          "wasserball"
+        ]
+      },
+      {
+        "id": "sport:field-hockey",
+        "label": "Field hockey",
+        "aliases": [
+          "hockey",
+          "hockey sobre césped",
+          "hockey sobre hierba",
+          "hockey sobre grama",
+          "hockey em campo",
+          "hockey sur gazon",
+          "hockey su prato",
+          "veldhockey",
+          "hóquei sobre grama"
+        ]
+      },
+      {
+        "id": "sport:ice-hockey",
+        "label": "Ice hockey",
+        "aliases": [
+          "hockey",
+          "hockey su ghiaccio",
+          "hockey sobre hielo",
+          "eishockey",
+          "ijshockey",
+          "hockey sur glace",
+          "hóquei no gelo",
+          "hocky",
+          "hockei",
+          "хоккей",
+          "アイスホッケー",
+          "hockey on ice"
+        ]
+      },
+      {
+        "id": "sport:rugby-league",
+        "label": "Rugby league",
+        "aliases": [
+          "rugby",
+          "rugby 13"
+        ]
+      },
+      {
+        "id": "sport:australian-rules-football",
+        "label": "Australian rules football",
+        "aliases": [
+          "aussie rules",
+          "australian football",
+          "afl",
+          "fútbol australiano"
+        ]
+      },
+      {
+        "id": "sport:baseball",
+        "label": "Baseball",
+        "aliases": [
+          "béisbol",
+          "beisebol",
+          "bisbol",
+          "honkbal"
+        ]
+      },
+      {
+        "id": "sport:softball",
+        "label": "Softball",
+        "aliases": [
+          "fastpitch softball",
+          "beer league softball",
+          "slow pitch softball"
+        ]
+      },
+      {
+        "id": "sport:lacrosse",
+        "label": "Lacrosse",
+        "aliases": [
+          "lax"
+        ]
+      },
+      {
+        "id": "sport:netball",
+        "label": "Netball",
+        "aliases": [
+          "netbol",
+          "balón red",
+          "balonred"
+        ]
+      },
+      {
+        "id": "sport:polo",
+        "label": "Polo",
+        "aliases": []
+      },
+      {
+        "id": "sport:kabaddi",
+        "label": "Kabaddi",
+        "aliases": [
+          "kabbadi",
+          "कबड्डी"
+        ]
+      },
+      {
+        "id": "sport:ultimate-frisbee",
+        "label": "Ultimate frisbee",
+        "aliases": [
+          "ultimate",
+          "frisbee",
+          "ultimate disc"
+        ]
+      },
+      {
+        "id": "sport:curling",
+        "label": "Curling",
+        "aliases": [
+          "curling on ice",
+          "ice curling",
+          "kerling",
+          "curlling"
+        ]
+      },
+      {
+        "id": "sport:tennis",
+        "label": "Tennis",
+        "aliases": [
+          "lawn tennis",
+          "tenis",
+          "tennis sport",
+          "teniss"
+        ]
+      },
+      {
+        "id": "sport:badminton",
+        "label": "Badminton",
+        "aliases": [
+          "federball",
+          "shuttle badminton"
+        ]
+      },
+      {
+        "id": "sport:table-tennis",
+        "label": "Table tennis",
+        "aliases": [
+          "ping pong",
+          "tennistavolo",
+          "tenis de mesa",
+          "tischtennis",
+          "tennis de table",
+          "tafeltennis",
+          "乒乓球",
+          "pimpón"
+        ]
+      },
+      {
+        "id": "sport:squash",
+        "label": "Squash",
+        "aliases": [
+          "squash rackets",
+          "squash racquets"
+        ]
+      },
+      {
+        "id": "sport:padel",
+        "label": "Padel",
+        "aliases": [
+          "padel tennis"
+        ]
+      },
+      {
+        "id": "sport:pickleball",
+        "label": "Pickleball",
+        "aliases": [
+          "pickle",
+          "pickl"
+        ]
+      },
+      {
+        "id": "sport:boxing",
+        "label": "Boxing",
+        "aliases": [
+          "boxeo",
+          "pugilato",
+          "boxe",
+          "boxen",
+          "pugilism",
+          "boxe anglaise",
+          "boks",
+          "boxeing",
+          "boksen"
+        ]
+      },
+      {
+        "id": "sport:wrestling",
+        "label": "Wrestling",
+        "aliases": [
+          "freestyle wrestling",
+          "greco-roman wrestling",
+          "amateur wrestling",
+          "olympic wrestling",
+          "lutte",
+          "worstelen",
+          "lucha",
+          "lotta",
+          "greco roman",
+          "pro wrestling",
+          "professional wrestling",
+          "wrestle"
+        ]
+      },
+      {
+        "id": "sport:judo",
+        "label": "Judo",
+        "aliases": []
+      },
+      {
+        "id": "sport:taekwondo",
+        "label": "Taekwondo",
+        "aliases": [
+          "tae kwon do",
+          "tkd"
+        ]
+      },
+      {
+        "id": "sport:karate",
+        "label": "Karate",
+        "aliases": []
+      },
+      {
+        "id": "sport:fencing",
+        "label": "Fencing",
+        "aliases": [
+          "esgrima",
+          "scherma",
+          "fechten",
+          "escrime",
+          "sword fighting",
+          "schermen",
+          "epee",
+          "saber fencing",
+          "foil fencing"
+        ]
+      },
+      {
+        "id": "sport:mixed-martial-arts",
+        "label": "Mixed martial arts",
+        "aliases": [
+          "mma",
+          "cage fighting",
+          "ufc"
+        ]
+      },
+      {
+        "id": "sport:kickboxing",
+        "label": "Kickboxing",
+        "aliases": []
+      },
+      {
+        "id": "sport:muay-thai",
+        "label": "Muay Thai",
+        "aliases": [
+          "thai boxing"
+        ]
+      },
+      {
+        "id": "sport:brazilian-jiu-jitsu",
+        "label": "Brazilian jiu-jitsu",
+        "aliases": [
+          "bjj",
+          "jiu-jitsu",
+          "gracie jiu-jitsu",
+          "jiu jitsu",
+          "brazilian jiu jitsu",
+          "jujitsu",
+          "jiujitsu"
+        ]
+      },
+      {
+        "id": "sport:athletics",
+        "label": "Athletics",
+        "aliases": [
+          "track and field",
+          "track",
+          "running",
+          "atletismo",
+          "athlétisme",
+          "atletica",
+          "leichtathletik",
+          "sprinting",
+          "100m",
+          "100 meters",
+          "100 metres",
+          "100m sprint",
+          "track & field",
+          "foot race",
+          "sprint race",
+          "relay race",
+          "4x100",
+          "athletic",
+          "run",
+          "runing",
+          "jogging",
+          "running race",
+          "long distance running",
+          "distance running",
+          "road running",
+          "atletiek",
+          "laufen",
+          "hardlopen",
+          "correr",
+          "corsa",
+          "5k",
+          "10k",
+          "400m",
+          "800m",
+          "1500m",
+          "100 meter dash",
+          "relays",
+          "steeplechase",
+          "para athletics",
+          "heptathlon",
+          "friidrott",
+          "lekkoatletyka",
+          "легкая атлетика",
+          "лёгкая атлетика",
+          "course à pied",
+          "sprints",
+          "100 m dash",
+          "100 yard dash",
+          "indoor track",
+          "outdoor track",
+          "mile run",
+          "jog",
+          "paralympic running",
+          "paralympic track"
+        ]
+      },
+      {
+        "id": "sport:triathlon",
+        "label": "Triathlon",
+        "aliases": []
+      },
+      {
+        "id": "sport:modern-pentathlon",
+        "label": "Modern pentathlon",
+        "aliases": [
+          "pentathlon"
+        ]
+      },
+      {
+        "id": "sport:gymnastics",
+        "label": "Gymnastics",
+        "aliases": [
+          "artistic gymnastics",
+          "rhythmic gymnastics",
+          "trampoline",
+          "trampolining",
+          "gimnasia",
+          "gymnastic",
+          "ginnastica",
+          "turnen",
+          "ginastica",
+          "gymnastique",
+          "parallel bars",
+          "pommel horse",
+          "uneven bars",
+          "horizontal bar",
+          "rope climbing",
+          "artistic gymnastic"
+        ]
+      },
+      {
+        "id": "sport:weightlifting",
+        "label": "Weightlifting",
+        "aliases": [
+          "olympic weightlifting",
+          "weight lifting",
+          "weights",
+          "lifting",
+          "halterofilia",
+          "sollevamento pesi",
+          "gewichtheben",
+          "gewichtheffen",
+          "haltérophilie",
+          "clean and jerk"
+        ]
+      },
+      {
+        "id": "sport:archery",
+        "label": "Archery",
+        "aliases": []
+      },
+      {
+        "id": "sport:shooting",
+        "label": "Shooting",
+        "aliases": [
+          "sport shooting",
+          "shooting sports",
+          "rifle shooting",
+          "pistol shooting",
+          "target shooting",
+          "tiro",
+          "schießen",
+          "schieten",
+          "rifle",
+          "pistol"
+        ]
+      },
+      {
+        "id": "sport:cycling",
+        "label": "Cycling",
+        "aliases": [
+          "road cycling",
+          "track cycling",
+          "bmx",
+          "mountain biking",
+          "bike racing",
+          "biking",
+          "ciclismo",
+          "radsport",
+          "bicycling",
+          "bike riding",
+          "bicycle",
+          "bicycle racing",
+          "riding a bike",
+          "radfahren",
+          "bike",
+          "bikes",
+          "cycle",
+          "bike race",
+          "bike ride",
+          "road biking",
+          "mtb",
+          "bici",
+          "bicicletta",
+          "bicicleta",
+          "fietsen",
+          "wielrennen",
+          "cyclisme",
+          "vélo"
+        ]
+      },
+      {
+        "id": "sport:equestrian",
+        "label": "Equestrian",
+        "aliases": [
+          "equestrianism",
+          "horse riding",
+          "horseback riding",
+          "show jumping",
+          "dressage",
+          "eventing"
+        ]
+      },
+      {
+        "id": "sport:horse-racing",
+        "label": "Horse racing",
+        "aliases": [
+          "thoroughbred racing",
+          "horseracing",
+          "horse race"
+        ]
+      },
+      {
+        "id": "sport:golf",
+        "label": "Golf",
+        "aliases": [
+          "golfe",
+          "playing golf",
+          "golfing",
+          "glof",
+          "pga golf",
+          "ゴルフ",
+          "高尔夫",
+          "golfen"
+        ]
+      },
+      {
+        "id": "sport:sport-climbing",
+        "label": "Sport climbing",
+        "aliases": [
+          "climbing",
+          "rock climbing",
+          "bouldering",
+          "speed climbing",
+          "competitive climbing"
+        ]
+      },
+      {
+        "id": "sport:skateboarding",
+        "label": "Skateboarding",
+        "aliases": [
+          "skateboard"
+        ]
+      },
+      {
+        "id": "sport:breaking",
+        "label": "Breaking",
+        "aliases": [
+          "breakdancing",
+          "breakdance",
+          "b-boying"
+        ]
+      },
+      {
+        "id": "sport:swimming",
+        "label": "Swimming",
+        "aliases": [
+          "swim",
+          "swimmer",
+          "natación",
+          "natacion",
+          "nuoto",
+          "schwimmen",
+          "natation",
+          "zwemmen",
+          "natação",
+          "competitive swimming",
+          "breaststroke",
+          "backstroke",
+          "front crawl",
+          "100m freestyle",
+          "lake swimming",
+          "pływanie",
+          "плавание",
+          "100m butterfly",
+          "para swimming",
+          "butterfly stroke",
+          "swimming race",
+          "swim race",
+          "swimming relay",
+          "swim relay",
+          "relay swimming"
+        ]
+      },
+      {
+        "id": "sport:diving",
+        "label": "Diving",
+        "aliases": [
+          "springboard diving",
+          "platform diving",
+          "dive",
+          "synchronized diving",
+          "olympic diving",
+          "clavados",
+          "saltos ornamentales",
+          "tuffi",
+          "plongeon",
+          "wasserspringen",
+          "divin",
+          "10m diving",
+          "double diving",
+          "synchronised diving"
+        ]
+      },
+      {
+        "id": "sport:artistic-swimming",
+        "label": "Artistic swimming",
+        "aliases": [
+          "synchronized swimming",
+          "synchronised swimming",
+          "synchro",
+          "natación artística",
+          "natacion sincronizada",
+          "natation synchronisée",
+          "synchronschwimmen",
+          "water ballet"
+        ]
+      },
+      {
+        "id": "sport:rowing",
+        "label": "Rowing",
+        "aliases": [
+          "crew",
+          "sculling",
+          "remo",
+          "aviron",
+          "rudern",
+          "roeien",
+          "canottaggio",
+          "row"
+        ]
+      },
+      {
+        "id": "sport:canoeing",
+        "label": "Canoeing",
+        "aliases": [
+          "kayaking",
+          "canoe",
+          "kayak",
+          "canoe sprint",
+          "canoe slalom",
+          "piragüismo",
+          "piraguismo",
+          "canotaje",
+          "canoa"
+        ]
+      },
+      {
+        "id": "sport:sailing",
+        "label": "Sailing",
+        "aliases": [
+          "yachting",
+          "yacht racing",
+          "vela",
+          "voile",
+          "segeln",
+          "zeilen"
+        ]
+      },
+      {
+        "id": "sport:windsurfing",
+        "label": "Windsurfing",
+        "aliases": [
+          "sailboarding",
+          "boardsailing"
+        ]
+      },
+      {
+        "id": "sport:surfing",
+        "label": "Surfing",
+        "aliases": [
+          "surf",
+          "surfen"
+        ]
+      },
+      {
+        "id": "sport:water-skiing",
+        "label": "Water skiing",
+        "aliases": [
+          "waterskiing"
+        ]
+      },
+      {
+        "id": "sport:cross-country-skiing",
+        "label": "Cross-country skiing",
+        "aliases": [
+          "xc skiing",
+          "x country skiing",
+          "ski de fond",
+          "esquí de fondo",
+          "langlauf",
+          "sci di fondo",
+          "esqui cross-country",
+          "cross country",
+          "cross country ski"
+        ]
+      },
+      {
+        "id": "sport:ski-jumping",
+        "label": "Ski jumping",
+        "aliases": [
+          "ski jump",
+          "salto con gli sci",
+          "salto de esquí",
+          "saut à ski",
+          "skispringen"
+        ]
+      },
+      {
+        "id": "sport:snowboarding",
+        "label": "Snowboarding",
+        "aliases": [
+          "snowboard",
+          "snowboard cross",
+          "snowboardcross",
+          "boardercross"
+        ]
+      },
+      {
+        "id": "sport:biathlon",
+        "label": "Biathlon",
+        "aliases": [
+          "Ski shooting"
+        ]
+      },
+      {
+        "id": "sport:figure-skating",
+        "label": "Figure skating",
+        "aliases": [
+          "ice dance",
+          "ice dancing",
+          "skating",
+          "ice skating",
+          "pair skating",
+          "pairs skating",
+          "synchronized skating",
+          "synchronised skating",
+          "pattinaggio artistico",
+          "patinaje artístico",
+          "Patinage artistique",
+          "figure skate",
+          "eiskunstlauf",
+          "kunstschaatsen",
+          "patinação artística",
+          "ice skate"
+        ]
+      },
+      {
+        "id": "sport:speed-skating",
+        "label": "Speed skating",
+        "aliases": [
+          "long track speed skating",
+          "long track",
+          "skating",
+          "ice skating",
+          "patinaje de velocidad",
+          "patinaje de velocidad sobre hielo",
+          "patinagem de velocidade",
+          "patinage de vitesse",
+          "eisschnelllauf",
+          "pattinaggio di velocità",
+          "hardrijden op de schaats",
+          "schaatsen",
+          "ice skate"
+        ]
+      },
+      {
+        "id": "sport:short-track-speed-skating",
+        "label": "Short-track speed skating",
+        "aliases": [
+          "short track",
+          "short track skating",
+          "skating",
+          "ice skating",
+          "patinaje de velocidad en pista corta",
+          "patinage de vitesse sur piste courte"
+        ]
+      },
+      {
+        "id": "sport:bobsleigh",
+        "label": "Bobsleigh",
+        "aliases": [
+          "bobsled",
+          "bobsledding",
+          "bob",
+          "bobsleigh racing",
+          "Monobob",
+          "Four-man bobsled"
+        ]
+      },
+      {
+        "id": "sport:luge",
+        "label": "Luge",
+        "aliases": [
+          "slittino",
+          "Relay luge"
+        ]
+      },
+      {
+        "id": "sport:skeleton",
+        "label": "Skeleton",
+        "aliases": []
+      },
+      {
+        "id": "sport:motorcycle-racing",
+        "label": "Motorcycle racing",
+        "aliases": [
+          "motogp",
+          "motorbike racing",
+          "motorsport"
+        ]
+      },
+      {
+        "id": "sport:rallying",
+        "label": "Rallying",
+        "aliases": [
+          "rally",
+          "rally driving",
+          "rally racing",
+          "wrc",
+          "motorsport",
+          "motor racing"
+        ]
+      },
+      {
+        "id": "sport:darts",
+        "label": "Darts",
+        "aliases": []
+      },
+      {
+        "id": "sport:snooker",
+        "label": "Snooker",
+        "aliases": []
+      },
+      {
+        "id": "sport:pool",
+        "label": "Pool",
+        "aliases": [
+          "billiards",
+          "pocket billiards",
+          "eight-ball",
+          "8-ball",
+          "nine-ball",
+          "cue sports",
+          "9 ball",
+          "sinuca",
+          "snooker pool",
+          "Chinese eight-ball",
+          "8ball"
+        ]
+      },
+      {
+        "id": "sport:bowling",
+        "label": "Bowling",
+        "aliases": [
+          "ten-pin bowling",
+          "tenpin bowling",
+          "ten pin",
+          "bowl",
+          "10 pin bowling",
+          "bolos",
+          "boliche",
+          "bowlen"
+        ]
+      },
+      {
+        "id": "sport:chess",
+        "label": "Chess",
+        "aliases": []
+      },
+      {
+        "id": "sport:korfball",
+        "label": "Korfball",
+        "aliases": [
+          "korfbal"
+        ]
+      },
+      {
+        "id": "sport:floorball",
+        "label": "Floorball",
+        "aliases": [
+          "salibandy",
+          "unihockey",
+          "innebandy",
+          "unihoc",
+          "floor hockey"
+        ]
+      },
+      {
+        "id": "sport:bandy",
+        "label": "Bandy",
+        "aliases": [
+          "russian hockey"
+        ]
+      },
+      {
+        "id": "sport:hurling",
+        "label": "Hurling",
+        "aliases": [
+          "iomáint",
+          "iomaint"
+        ]
+      },
+      {
+        "id": "sport:camogie",
+        "label": "Camogie",
+        "aliases": [
+          "camógaíocht"
+        ]
+      },
+      {
+        "id": "sport:shinty",
+        "label": "Shinty",
+        "aliases": [
+          "camanachd",
+          "camanachd shinty"
+        ]
+      },
+      {
+        "id": "sport:croquet",
+        "label": "Croquet",
+        "aliases": [
+          "croquet mallet"
+        ]
+      },
+      {
+        "id": "sport:roller-hockey",
+        "label": "Roller hockey",
+        "aliases": [
+          "rink hockey",
+          "quad hockey",
+          "hardball hockey"
+        ]
+      },
+      {
+        "id": "sport:inline-hockey",
+        "label": "Inline hockey",
+        "aliases": [
+          "roller inline hockey",
+          "in-line hockey"
+        ]
+      },
+      {
+        "id": "sport:para-ice-hockey",
+        "label": "Para ice hockey",
+        "aliases": [
+          "sledge hockey",
+          "sled hockey",
+          "para hockey"
+        ]
+      },
+      {
+        "id": "sport:underwater-hockey",
+        "label": "Underwater hockey",
+        "aliases": [
+          "octopush",
+          "uwh"
+        ]
+      },
+      {
+        "id": "sport:street-hockey",
+        "label": "Street hockey",
+        "aliases": [
+          "ball hockey",
+          "dek hockey",
+          "road hockey"
+        ]
+      },
+      {
+        "id": "sport:gaelic-football",
+        "label": "Gaelic football",
+        "aliases": [
+          "gaa football",
+          "gaelic footy",
+          "peil"
+        ]
+      },
+      {
+        "id": "sport:beach-soccer",
+        "label": "Beach soccer",
+        "aliases": [
+          "beach football",
+          "beach futebol"
+        ]
+      },
+      {
+        "id": "sport:sepak-takraw",
+        "label": "Sepak takraw",
+        "aliases": [
+          "takraw",
+          "kick volleyball",
+          "sepak raga"
+        ]
+      },
+      {
+        "id": "sport:racquetball",
+        "label": "Racquetball",
+        "aliases": [
+          "racketball"
+        ]
+      },
+      {
+        "id": "sport:basque-pelota",
+        "label": "Basque pelota",
+        "aliases": [
+          "pelota",
+          "jai alai",
+          "jai-alai",
+          "fronton",
+          "frontón",
+          "pelota vasca",
+          "paleta",
+          "pala"
+        ]
+      },
+      {
+        "id": "sport:bocce",
+        "label": "Bocce",
+        "aliases": [
+          "bocce ball",
+          "bocci"
+        ]
+      },
+      {
+        "id": "sport:petanque",
+        "label": "Pétanque",
+        "aliases": [
+          "petanque",
+          "boules",
+          "jeu de boules"
+        ]
+      },
+      {
+        "id": "sport:lawn-bowls",
+        "label": "Lawn bowls",
+        "aliases": [
+          "bowls",
+          "lawn bowling",
+          "bowling on the green"
+        ]
+      },
+      {
+        "id": "sport:dodgeball",
+        "label": "Dodgeball",
+        "aliases": [
+          "dodge ball",
+          "dodgeball game"
+        ]
+      },
+      {
+        "id": "sport:kickball",
+        "label": "Kickball",
+        "aliases": [
+          "kick ball"
+        ]
+      },
+      {
+        "id": "sport:flag-football",
+        "label": "Flag football",
+        "aliases": []
+      },
+      {
+        "id": "sport:rugby-sevens",
+        "label": "Rugby sevens",
+        "aliases": [
+          "sevens",
+          "7s rugby",
+          "rugby 7s",
+          "seven-a-side rugby"
+        ]
+      },
+      {
+        "id": "sport:wakeboarding",
+        "label": "Wakeboarding",
+        "aliases": [
+          "wakeboard"
+        ]
+      },
+      {
+        "id": "sport:kitesurfing",
+        "label": "Kitesurfing",
+        "aliases": [
+          "kiteboarding",
+          "kite surfing",
+          "kite boarding",
+          "formula kite"
+        ]
+      },
+      {
+        "id": "sport:paddleboarding",
+        "label": "Stand-up paddleboarding",
+        "aliases": [
+          "paddleboarding",
+          "paddle boarding",
+          "paddleboard",
+          "stand up paddle"
+        ]
+      },
+      {
+        "id": "sport:bodyboarding",
+        "label": "Bodyboarding",
+        "aliases": [
+          "boogie boarding",
+          "boogie board",
+          "bodyboard"
+        ]
+      },
+      {
+        "id": "sport:rafting",
+        "label": "Rafting",
+        "aliases": [
+          "white water rafting",
+          "whitewater rafting",
+          "white-water rafting"
+        ]
+      },
+      {
+        "id": "sport:motocross",
+        "label": "Motocross",
+        "aliases": [
+          "dirt bike racing",
+          "dirt biking",
+          "supercross",
+          "enduro"
+        ]
+      },
+      {
+        "id": "sport:karting",
+        "label": "Karting",
+        "aliases": [
+          "go-karting",
+          "go karting",
+          "go-kart racing",
+          "kart racing",
+          "go karts"
+        ]
+      },
+      {
+        "id": "sport:rodeo",
+        "label": "Rodeo",
+        "aliases": [
+          "bull riding",
+          "barrel racing",
+          "bronc riding",
+          "bronco riding",
+          "calf roping"
+        ]
+      },
+      {
+        "id": "sport:disc-golf",
+        "label": "Disc golf",
+        "aliases": [
+          "frisbee golf",
+          "frolf",
+          "folf"
+        ]
+      },
+      {
+        "id": "sport:mini-golf",
+        "label": "Mini golf",
+        "aliases": [
+          "minigolf",
+          "miniature golf",
+          "crazy golf",
+          "putt-putt",
+          "putt putt",
+          "crazygolf"
+        ]
+      },
+      {
+        "id": "sport:powerlifting",
+        "label": "Powerlifting",
+        "aliases": [
+          "power lifting",
+          "para powerlifting"
+        ]
+      },
+      {
+        "id": "sport:bodybuilding",
+        "label": "Bodybuilding",
+        "aliases": [
+          "body building",
+          "mr olympia"
+        ]
+      },
+      {
+        "id": "sport:crossfit",
+        "label": "CrossFit (sport)",
+        "aliases": [
+          "crossfit games",
+          "cross fit"
+        ]
+      },
+      {
+        "id": "sport:parkour",
+        "label": "Parkour",
+        "aliases": [
+          "freerunning",
+          "free running",
+          "free-running"
+        ]
+      },
+      {
+        "id": "sport:freestyle-skiing",
+        "label": "Freestyle skiing",
+        "aliases": [
+          "moguls",
+          "aerials",
+          "ski cross",
+          "freeski",
+          "freeskiing",
+          "slopestyle skiing",
+          "halfpipe skiing"
+        ]
+      },
+      {
+        "id": "sport:ski-mountaineering",
+        "label": "Ski mountaineering",
+        "aliases": [
+          "skimo",
+          "ski touring race"
+        ]
+      },
+      {
+        "id": "sport:nordic-combined",
+        "label": "Nordic combined",
+        "aliases": [
+          "nordic combination"
+        ]
+      },
+      {
+        "id": "sport:sled-dog-racing",
+        "label": "Sled dog racing",
+        "aliases": [
+          "dog sledding",
+          "dogsledding",
+          "mushing",
+          "iditarod",
+          "dog sled racing"
+        ]
+      },
+      {
+        "id": "sport:fishing",
+        "label": "Sport fishing",
+        "aliases": [
+          "fishing",
+          "angling",
+          "sportfishing",
+          "fly fishing"
+        ]
+      },
+      {
+        "id": "sport:arm-wrestling",
+        "label": "Arm wrestling",
+        "aliases": [
+          "armwrestling",
+          "arm-wrestling"
+        ]
+      },
+      {
+        "id": "sport:tug-of-war",
+        "label": "Tug of war",
+        "aliases": [
+          "tug-of-war",
+          "rope pulling"
+        ]
+      },
+      {
+        "id": "sport:canoe-polo",
+        "label": "Canoe polo",
+        "aliases": [
+          "kayak polo"
+        ]
+      },
+      {
+        "id": "sport:cheerleading",
+        "label": "Cheerleading",
+        "aliases": [
+          "competitive cheer",
+          "cheerleader"
+        ]
+      },
+      {
+        "id": "sport:orienteering",
+        "label": "Orienteering",
+        "aliases": [
+          "orienteering race"
+        ]
+      },
+      {
+        "id": "sport:capoeira",
+        "label": "Capoeira",
+        "aliases": []
+      },
+      {
+        "id": "sport:footvolley",
+        "label": "Footvolley",
+        "aliases": [
+          "futevôlei",
+          "futevolei",
+          "foot volley"
+        ]
+      },
+      {
+        "id": "sport:scuba-diving",
+        "label": "Scuba diving",
+        "aliases": [
+          "scuba",
+          "buceo",
+          "diving with scuba",
+          "plongée"
+        ]
+      },
+      {
+        "id": "sport:freediving",
+        "label": "Freediving",
+        "aliases": [
+          "free diving",
+          "apnea",
+          "apnoea",
+          "breath-hold diving"
+        ]
+      },
+      {
+        "id": "sport:cliff-diving",
+        "label": "Cliff diving",
+        "aliases": [
+          "high diving",
+          "cliff jumping"
+        ]
+      },
+      {
+        "id": "sport:snorkeling",
+        "label": "Snorkeling",
+        "aliases": [
+          "snorkelling",
+          "snorkel"
+        ]
+      },
+      {
+        "id": "sport:jet-skiing",
+        "label": "Jet skiing",
+        "aliases": [
+          "jet ski",
+          "jetski",
+          "jet-ski",
+          "jet ski racing",
+          "personal watercraft racing",
+          "aquabike"
+        ]
+      },
+      {
+        "id": "sport:open-water-swimming",
+        "label": "Open water swimming",
+        "aliases": [
+          "open-water swimming",
+          "marathon swimming",
+          "sea swimming"
+        ]
+      },
+      {
+        "id": "sport:powerboat-racing",
+        "label": "Powerboat racing",
+        "aliases": [
+          "boat racing",
+          "speedboat racing",
+          "f1 powerboat",
+          "offshore powerboat racing",
+          "motorboat racing"
+        ]
+      },
+      {
+        "id": "sport:dragon-boat-racing",
+        "label": "Dragon boat racing",
+        "aliases": [
+          "dragon boat",
+          "dragon boating",
+          "dragonboat"
+        ]
+      },
+      {
+        "id": "sport:underwater-rugby",
+        "label": "Underwater rugby",
+        "aliases": [
+          "uwr"
+        ]
+      },
+      {
+        "id": "sport:spearfishing",
+        "label": "Spearfishing",
+        "aliases": [
+          "spear fishing",
+          "spearfishing sport"
+        ]
+      },
+      {
+        "id": "sport:wakesurfing",
+        "label": "Wakesurfing",
+        "aliases": [
+          "wake surfing",
+          "wakesurf"
+        ]
+      },
+      {
+        "id": "sport:aquathlon",
+        "label": "Aquathlon",
+        "aliases": [
+          "swim run",
+          "swimrun"
+        ]
+      },
+      {
+        "id": "sport:ringette",
+        "label": "Ringette",
+        "aliases": []
+      },
+      {
+        "id": "sport:broomball",
+        "label": "Broomball",
+        "aliases": []
+      },
+      {
+        "id": "sport:ice-climbing",
+        "label": "Ice climbing",
+        "aliases": [
+          "ice-climbing"
+        ]
+      },
+      {
+        "id": "sport:ice-fishing",
+        "label": "Ice fishing",
+        "aliases": [
+          "ice-fishing"
+        ]
+      },
+      {
+        "id": "sport:ice-speedway",
+        "label": "Ice speedway",
+        "aliases": [
+          "ice racing",
+          "ice speedway racing",
+          "motorcycle ice racing"
+        ]
+      },
+      {
+        "id": "sport:ice-stock-sport",
+        "label": "Ice stock sport",
+        "aliases": [
+          "eisstockschießen",
+          "eisstockschiessen",
+          "ice stock",
+          "bavarian curling"
+        ]
+      },
+      {
+        "id": "sport:ice-cross-downhill",
+        "label": "Ice cross downhill",
+        "aliases": [
+          "crashed ice",
+          "red bull crashed ice",
+          "ice cross",
+          "downhill ice skating"
+        ]
+      },
+      {
+        "id": "sport:ice-yachting",
+        "label": "Ice yachting",
+        "aliases": [
+          "iceboating",
+          "ice boating",
+          "ice sailing",
+          "iceboat racing"
+        ]
+      },
+      {
+        "id": "sport:goalball",
+        "label": "Goalball",
+        "aliases": []
+      },
+      {
+        "id": "sport:quidditch",
+        "label": "Quadball",
+        "aliases": [
+          "quidditch",
+          "muggle quidditch"
+        ]
+      },
+      {
+        "id": "sport:polocrosse",
+        "label": "Polocrosse",
+        "aliases": []
+      },
+      {
+        "id": "sport:wheelchair-basketball",
+        "label": "Wheelchair basketball",
+        "aliases": []
+      },
+      {
+        "id": "sport:wheelchair-tennis",
+        "label": "Wheelchair tennis",
+        "aliases": []
+      },
+      {
+        "id": "sport:sitting-volleyball",
+        "label": "Sitting volleyball",
+        "aliases": [
+          "seated volleyball"
+        ]
+      },
+      {
+        "id": "sport:3x3-basketball",
+        "label": "3x3 basketball",
+        "aliases": [
+          "3 on 3 basketball",
+          "three on three basketball",
+          "3x3"
+        ]
+      },
+      {
+        "id": "sport:four-square",
+        "label": "Four square",
+        "aliases": [
+          "4 square",
+          "foursquare"
+        ]
+      },
+      {
+        "id": "sport:kho-kho",
+        "label": "Kho kho",
+        "aliases": [
+          "kho-kho",
+          "khokho"
+        ]
+      },
+      {
+        "id": "sport:tchoukball",
+        "label": "Tchoukball",
+        "aliases": []
+      },
+      {
+        "id": "sport:throwball",
+        "label": "Throwball",
+        "aliases": []
+      },
+      {
+        "id": "sport:shuffleboard",
+        "label": "Shuffleboard",
+        "aliases": [
+          "shuffle board",
+          "deck shuffleboard"
+        ]
+      },
+      {
+        "id": "sport:wallyball",
+        "label": "Wallyball",
+        "aliases": []
+      },
+      {
+        "id": "sport:fives",
+        "label": "Fives",
+        "aliases": [
+          "eton fives",
+          "rugby fives"
+        ]
+      },
+      {
+        "id": "sport:real-tennis",
+        "label": "Real tennis",
+        "aliases": [
+          "royal tennis",
+          "court tennis",
+          "jeu de paume"
+        ]
+      },
+      {
+        "id": "sport:platform-tennis",
+        "label": "Platform tennis",
+        "aliases": [
+          "paddle tennis",
+          "paddle"
+        ]
+      },
+      {
+        "id": "sport:beach-tennis",
+        "label": "Beach tennis",
+        "aliases": [
+          "tenis playa",
+          "tennis da spiaggia",
+          "beach-tennis"
+        ]
+      },
+      {
+        "id": "sport:soft-tennis",
+        "label": "Soft tennis",
+        "aliases": []
+      },
+      {
+        "id": "sport:frescobol",
+        "label": "Frescobol",
+        "aliases": [
+          "matkot",
+          "beach paddle ball",
+          "paddleball",
+          "paddle ball",
+          "racchettoni"
+        ]
+      },
+      {
+        "id": "sport:speedminton",
+        "label": "Speedminton",
+        "aliases": [
+          "crossminton",
+          "speed badminton"
+        ]
+      },
+      {
+        "id": "sport:racketlon",
+        "label": "Racketlon",
+        "aliases": []
+      },
+      {
+        "id": "sport:frontenis",
+        "label": "Frontenis",
+        "aliases": []
+      },
+      {
+        "id": "sport:rounders",
+        "label": "Rounders (sport)",
+        "aliases": [
+          "rounders"
+        ]
+      },
+      {
+        "id": "sport:stickball",
+        "label": "Stickball",
+        "aliases": [
+          "stick ball",
+          "Dominican stickball"
+        ]
+      },
+      {
+        "id": "sport:kendo",
+        "label": "Kendo",
+        "aliases": [
+          "kendō",
+          "japanese fencing"
+        ]
+      },
+      {
+        "id": "sport:pesapallo",
+        "label": "Pesäpallo",
+        "aliases": [
+          "pesapallo",
+          "finnish baseball"
+        ]
+      },
+      {
+        "id": "sport:carom-billiards",
+        "label": "Carom billiards",
+        "aliases": [
+          "carom",
+          "carambole",
+          "three-cushion billiards",
+          "3 cushion billiards",
+          "billar",
+          "biliardo",
+          "bilhar"
+        ]
+      },
+      {
+        "id": "sport:gilli-danda",
+        "label": "Gilli-danda",
+        "aliases": [
+          "gilli danda",
+          "gulli danda",
+          "tipcat"
+        ]
+      },
+      {
+        "id": "sport:stoolball",
+        "label": "Stoolball",
+        "aliases": []
+      },
+      {
+        "id": "sport:bike-polo",
+        "label": "Bike polo",
+        "aliases": [
+          "bicycle polo",
+          "cycle polo",
+          "hardcourt bike polo"
+        ]
+      },
+      {
+        "id": "product:xh25-inline-skating-sport",
+        "label": "Roller skating",
+        "aliases": [
+          "inline skating",
+          "rollerblading",
+          "rollerskating",
+          "quad skating",
+          "aggressive skating",
+          "aggressive inline",
+          "inline speed skating",
+          "roller speed skating",
+          "roller skate",
+          "roller skates",
+          "rollerskate",
+          "rollerskates",
+          "rollerblade",
+          "rollerblades",
+          "roller blading",
+          "roller blade",
+          "inline skate",
+          "inline skates",
+          "in-line skating",
+          "in line skating",
+          "roller sports",
+          "patinaje sobre ruedas",
+          "patin à roulettes",
+          "rollschuhlaufen",
+          "skeeleren",
+          "rolschaatsen"
+        ]
+      },
+      {
+        "id": "sport:shot-put",
+        "label": "Shot put",
+        "aliases": [
+          "shotput",
+          "shot putting",
+          "putting the shot"
+        ]
+      },
+      {
+        "id": "sport:discus-throw",
+        "label": "Discus throw",
+        "aliases": [
+          "discus",
+          "discus throwing",
+          "throwing the discus",
+          "discuss throw",
+          "disk throwing"
+        ]
+      },
+      {
+        "id": "sport:javelin-throw",
+        "label": "Javelin throw",
+        "aliases": [
+          "javelin",
+          "javelin throwing",
+          "throwing the javelin",
+          "javelin toss"
+        ]
+      },
+      {
+        "id": "sport:hammer-throw",
+        "label": "Hammer throw",
+        "aliases": [
+          "hammer throwing",
+          "throwing the hammer",
+          "hammer toss"
+        ]
+      },
+      {
+        "id": "sport:long-jump",
+        "label": "Long jump",
+        "aliases": [
+          "long jumping",
+          "broad jump"
+        ]
+      },
+      {
+        "id": "sport:high-jump",
+        "label": "High jump",
+        "aliases": [
+          "high jumping"
+        ]
+      },
+      {
+        "id": "sport:triple-jump",
+        "label": "Triple jump",
+        "aliases": [
+          "triple jumping",
+          "hop skip and jump"
+        ]
+      },
+      {
+        "id": "sport:pole-vault",
+        "label": "Pole vault",
+        "aliases": [
+          "pole vaulting",
+          "pole jump",
+          "pole jumping"
+        ]
+      },
+      {
+        "id": "sport:hurdles",
+        "label": "Hurdles",
+        "aliases": [
+          "hurdling",
+          "hurdle race",
+          "hurdle racing",
+          "hurdles race",
+          "110m hurdles",
+          "100m hurdles",
+          "400m hurdles",
+          "110 meter hurdles",
+          "100 meter hurdles",
+          "400 meter hurdles",
+          "110 metre hurdles",
+          "100 metre hurdles",
+          "hurdle run",
+          "hurdle running"
+        ]
+      },
+      {
+        "id": "sport:race-walking",
+        "label": "Race walking",
+        "aliases": [
+          "racewalking",
+          "race walk",
+          "speed walking",
+          "speed walk",
+          "speedwalking",
+          "power walking",
+          "fast walking",
+          "olympic walking",
+          "walking race",
+          "walking"
+        ]
+      },
+      {
+        "id": "product:xh25-wheelchair-racing-sport",
+        "label": "Wheelchair racing",
+        "aliases": [
+          "wheelchair race",
+          "wheelchair running",
+          "wheelchair run",
+          "wheelchair track",
+          "wheelchair sprint",
+          "wheelchair sprinting",
+          "wheelchair athletics",
+          "wheel chair race",
+          "wheel chair racing",
+          "wheelchair marathon",
+          "racing wheelchair"
+        ]
+      },
+      {
+        "id": "new:esports",
+        "label": "Esports",
+        "aliases": []
+      },
+      {
+        "id": "new:elephant-polo",
+        "label": "Elephant polo",
+        "aliases": []
+      },
+      {
+        "id": "game:footgolf",
+        "label": "Footgolf",
+        "aliases": [
+          "foot golf",
+          "football golf",
+          "soccer golf"
+        ]
+      },
+      {
+        "id": "game:roller derby",
+        "label": "Roller derby",
+        "aliases": []
+      },
+      {
+        "id": "new:powerchair-football",
+        "label": "Powerchair football",
+        "aliases": []
+      },
+      {
+        "id": "new:cyclo-cross",
+        "label": "Cyclo-cross",
+        "aliases": []
+      },
+      {
+        "id": "new:women-s-lacrosse",
+        "label": "Women's lacrosse",
+        "aliases": []
+      },
+      {
+        "id": "game:sambo",
+        "label": "Sambo",
+        "aliases": [
+          "combat sambo"
+        ]
+      },
+      {
+        "id": "new:paragliding",
+        "label": "Paragliding",
+        "aliases": []
+      },
+      {
+        "id": "sport:stock-car-racing",
+        "label": "Stock car racing",
+        "aliases": [
+          "nascar",
+          "motorsport",
+          "motor racing",
+          "car racing",
+          "auto racing"
+        ]
+      },
+      {
+        "id": "new:cycle-ball",
+        "label": "Cycle ball",
+        "aliases": []
+      },
+      {
+        "id": "new:powerchair-hockey",
+        "label": "Powerchair hockey",
+        "aliases": []
+      },
+      {
+        "id": "new:teqball",
+        "label": "Teqball",
+        "aliases": []
+      },
+      {
+        "id": "new:racewalking",
+        "label": "racewalking",
+        "aliases": []
+      },
+      {
+        "id": "new:wheelchair-fencing",
+        "label": "Wheelchair fencing",
+        "aliases": []
+      },
+      {
+        "id": "new:touch",
+        "label": "Touch",
+        "aliases": []
+      },
+      {
+        "id": "new:artistic-roller-skating",
+        "label": "Artistic roller skating",
+        "aliases": []
+      },
+      {
+        "id": "product:Q900489",
+        "label": "Carrom",
+        "aliases": []
+      },
+      {
+        "id": "new:touch-rugby",
+        "label": "Touch rugby",
+        "aliases": []
+      },
+      {
+        "id": "new:indoor-netball",
+        "label": "Indoor netball",
+        "aliases": []
+      },
+      {
+        "id": "game:sanda",
+        "label": "Sanda",
+        "aliases": [
+          "Sanshou"
+        ]
+      },
+      {
+        "id": "game:twenty20",
+        "label": "Twenty20",
+        "aliases": [
+          "T20",
+          "twenty20 cricket",
+          "T20 cricket"
+        ]
+      },
+      {
+        "id": "new:ski-flying",
+        "label": "Ski flying",
+        "aliases": []
+      },
+      {
+        "id": "new:kendama",
+        "label": "Kendama",
+        "aliases": []
+      },
+      {
+        "id": "new:ballroom-dance",
+        "label": "Ballroom dance",
+        "aliases": []
+      },
+      {
+        "id": "new:roundnet",
+        "label": "Roundnet",
+        "aliases": []
+      },
+      {
+        "id": "new:blind-cricket",
+        "label": "Blind cricket",
+        "aliases": []
+      },
+      {
+        "id": "game:indoor cricket",
+        "label": "Indoor cricket",
+        "aliases": []
+      },
+      {
+        "id": "new:oztag",
+        "label": "Oztag",
+        "aliases": []
+      },
+      {
+        "id": "game:nordic skiing",
+        "label": "Nordic skiing",
+        "aliases": []
+      },
+      {
+        "id": "new:table-football",
+        "label": "Table football",
+        "aliases": []
+      },
+      {
+        "id": "new:women-s-association-football",
+        "label": "Women's association football",
+        "aliases": []
+      },
+      {
+        "id": "new:pole-dance",
+        "label": "Pole dance",
+        "aliases": []
+      },
+      {
+        "id": "new:amputee-football",
+        "label": "Amputee football",
+        "aliases": []
+      },
+      {
+        "id": "sport:drag-racing",
+        "label": "Drag racing",
+        "aliases": [
+          "drag race",
+          "drag strip racing"
+        ]
+      },
+      {
+        "id": "new:wheelchair-rugby-league",
+        "label": "Wheelchair rugby league",
+        "aliases": []
+      },
+      {
+        "id": "new:equestrian-vaulting",
+        "label": "Equestrian vaulting",
+        "aliases": []
+      },
+      {
+        "id": "new:indoor-hockey",
+        "label": "Indoor hockey",
+        "aliases": []
+      },
+      {
+        "id": "new:giant-slalom",
+        "label": "Giant slalom",
+        "aliases": []
+      },
+      {
+        "id": "new:baton-twirling",
+        "label": "Baton twirling",
+        "aliases": []
+      },
+      {
+        "id": "new:acrobatic-gymnastics",
+        "label": "Acrobatic gymnastics",
+        "aliases": []
+      },
+      {
+        "id": "new:kyokushin",
+        "label": "Kyokushin",
+        "aliases": []
+      },
+      {
+        "id": "new:parachuting",
+        "label": "Parachuting",
+        "aliases": []
+      },
+      {
+        "id": "new:carriage-driving",
+        "label": "Carriage driving",
+        "aliases": []
+      },
+      {
+        "id": "product:Q718",
+        "label": "Chess (game)",
+        "aliases": [
+          "Schach",
+          "Ajedrez",
+          "Échecs",
+          "Scacchi",
+          "Schaken",
+          "Schachspiel",
+          "chesss"
+        ]
+      },
+      {
+        "id": "new:mounted-games",
+        "label": "Mounted games",
+        "aliases": []
+      },
+      {
+        "id": "game:wushu",
+        "label": "Wushu",
+        "aliases": []
+      },
+      {
+        "id": "new:para-snowboarding",
+        "label": "Para-snowboarding",
+        "aliases": []
+      },
+      {
+        "id": "new:aesthetic-group-gymnastics",
+        "label": "Aesthetic group gymnastics",
+        "aliases": []
+      },
+      {
+        "id": "new:motorcycle-speedway",
+        "label": "Motorcycle speedway",
+        "aliases": []
+      },
+      {
+        "id": "new:clay-pigeon-shooting",
+        "label": "Clay pigeon shooting",
+        "aliases": []
+      },
+      {
+        "id": "new:blind-football",
+        "label": "Blind football",
+        "aliases": []
+      },
+      {
+        "id": "new:minifootball",
+        "label": "Minifootball",
+        "aliases": []
+      },
+      {
+        "id": "new:nine-pin-bowling",
+        "label": "Nine-pin bowling",
+        "aliases": []
+      },
+      {
+        "id": "new:para-cycling",
+        "label": "Para-cycling",
+        "aliases": []
+      },
+      {
+        "id": "new:lead-climbing",
+        "label": "Lead climbing",
+        "aliases": []
+      },
+      {
+        "id": "new:paraclimbing",
+        "label": "Paraclimbing",
+        "aliases": []
+      },
+      {
+        "id": "new:telemark-skiing",
+        "label": "Telemark skiing",
+        "aliases": []
+      },
+      {
+        "id": "game:jujutsu",
+        "label": "Jujutsu",
+        "aliases": [
+          "jujitsu"
+        ]
+      },
+      {
+        "id": "new:skydiving",
+        "label": "Skydiving",
+        "aliases": []
+      },
+      {
+        "id": "new:skeet-shooting",
+        "label": "Skeet shooting",
+        "aliases": []
+      },
+      {
+        "id": "new:segway-polo",
+        "label": "Segway polo",
+        "aliases": []
+      },
+      {
+        "id": "new:bmx-freestyle",
+        "label": "BMX freestyle",
+        "aliases": []
+      },
+      {
+        "id": "new:alpine-snowboarding",
+        "label": "Alpine snowboarding",
+        "aliases": []
+      },
+      {
+        "id": "new:paracanoe",
+        "label": "Paracanoe",
+        "aliases": []
+      },
+      {
+        "id": "new:snow-polo",
+        "label": "Snow polo",
+        "aliases": []
+      },
+      {
+        "id": "new:indiaca",
+        "label": "Indiaca",
+        "aliases": []
+      },
+      {
+        "id": "new:downhill-mountain-biking",
+        "label": "Downhill mountain biking",
+        "aliases": []
+      },
+      {
+        "id": "new:cross-country-mountain-biking",
+        "label": "Cross-country mountain biking",
+        "aliases": []
+      },
+      {
+        "id": "new:horseball",
+        "label": "Horseball",
+        "aliases": []
+      },
+      {
+        "id": "new:nordic-walking",
+        "label": "Nordic walking",
+        "aliases": []
+      },
+      {
+        "id": "new:freestyle-snowboarding",
+        "label": "Freestyle snowboarding",
+        "aliases": []
+      },
+      {
+        "id": "new:women-s-cricket",
+        "label": "Women's cricket",
+        "aliases": []
+      },
+      {
+        "id": "new:wheelchair-rugby",
+        "label": "Wheelchair rugby",
+        "aliases": []
+      },
+      {
+        "id": "new:walking-football",
+        "label": "Walking football",
+        "aliases": []
+      },
+      {
+        "id": "new:dwarf-football",
+        "label": "Dwarf football",
+        "aliases": []
+      },
+      {
+        "id": "new:finswimming",
+        "label": "Finswimming",
+        "aliases": []
+      },
+      {
+        "id": "new:hobby-horsing",
+        "label": "Hobby horsing",
+        "aliases": []
+      },
+      {
+        "id": "new:other-game-q1710069",
+        "label": "Subbuteo",
+        "aliases": []
+      },
+      {
+        "id": "new:women-s-basketball",
+        "label": "Women's basketball",
+        "aliases": []
+      },
+      {
+        "id": "new:swamp-football",
+        "label": "Swamp football",
+        "aliases": []
+      },
+      {
+        "id": "new:drone-racing",
+        "label": "Drone racing",
+        "aliases": []
+      },
+      {
+        "id": "new:dinghy-sailing",
+        "label": "Dinghy sailing",
+        "aliases": []
+      },
+      {
+        "id": "new:aerobic-gymnastics",
+        "label": "Aerobic gymnastics",
+        "aliases": []
+      },
+      {
+        "id": "new:paintball",
+        "label": "Paintball",
+        "aliases": []
+      },
+      {
+        "id": "new:socca",
+        "label": "Socca",
+        "aliases": []
+      },
+      {
+        "id": "new:formula-three",
+        "label": "Formula Three",
+        "aliases": []
+      },
+      {
+        "id": "new:chess-boxing",
+        "label": "Chess boxing",
+        "aliases": []
+      },
+      {
+        "id": "sport:american-football",
+        "label": "American football",
+        "aliases": [
+          "gridiron",
+          "gridiron football",
+          "us football",
+          "fútbol americano",
+          "futebol americano",
+          "amerikaans voetbal"
+        ]
+      },
+      {
+        "id": "sport:formula-one",
+        "label": "Formula One",
+        "aliases": [
+          "f1",
+          "formula 1",
+          "motorsport",
+          "motor racing"
+        ]
+      },
+      {
+        "id": "sport:indycar",
+        "label": "IndyCar racing",
+        "aliases": [
+          "indycar",
+          "indy car",
+          "indy 500",
+          "indianapolis 500",
+          "indy racing"
+        ]
+      },
+      {
+        "id": "new:arnis",
+        "label": "Arnis",
+        "aliases": []
+      },
+      {
+        "id": "new:jousting",
+        "label": "Jousting",
+        "aliases": []
+      },
+      {
+        "id": "new:box-lacrosse",
+        "label": "Box lacrosse",
+        "aliases": []
+      },
+      {
+        "id": "new:formula-two",
+        "label": "Formula Two",
+        "aliases": []
+      },
+      {
+        "id": "game:tee ball",
+        "label": "Tee-ball",
+        "aliases": [
+          "t ball"
+        ]
+      },
+      {
+        "id": "game:tobogganing",
+        "label": "Tobogganing",
+        "aliases": []
+      },
+      {
+        "id": "new:endurance-racing",
+        "label": "Endurance racing",
+        "aliases": []
+      },
+      {
+        "id": "new:mountaineering",
+        "label": "Mountaineering",
+        "aliases": []
+      },
+      {
+        "id": "new:tang-soo-do",
+        "label": "Tang Soo Do",
+        "aliases": []
+      },
+      {
+        "id": "new:american-handball",
+        "label": "American handball",
+        "aliases": []
+      },
+      {
+        "id": "new:cowboy-polo",
+        "label": "Cowboy polo",
+        "aliases": []
+      },
+      {
+        "id": "new:banana-ball",
+        "label": "Banana Ball",
+        "aliases": []
+      },
+      {
+        "id": "game:test cricket",
+        "label": "Test cricket",
+        "aliases": []
+      },
+      {
+        "id": "new:motorcycling",
+        "label": "Motorcycling",
+        "aliases": []
+      },
+      {
+        "id": "new:snowmobiling",
+        "label": "Snowmobiling",
+        "aliases": []
+      },
+      {
+        "id": "new:alpine-climbing",
+        "label": "Alpine climbing",
+        "aliases": []
+      },
+      {
+        "id": "new:sledding",
+        "label": "Sledding",
+        "aliases": []
+      },
+      {
+        "id": "new:bmx-racing",
+        "label": "BMX racing",
+        "aliases": []
+      },
+      {
+        "id": "new:canadian-football",
+        "label": "Canadian football",
+        "aliases": []
+      },
+      {
+        "id": "new:traditional-climbing",
+        "label": "Traditional climbing",
+        "aliases": []
+      },
+      {
+        "id": "new:big-air",
+        "label": "Big air",
+        "aliases": []
+      },
+      {
+        "id": "new:extreme-skiing",
+        "label": "Extreme skiing",
+        "aliases": []
+      },
+      {
+        "id": "new:vigoro",
+        "label": "Vigoro",
+        "aliases": []
+      },
+      {
+        "id": "new:ski-archery",
+        "label": "Ski archery",
+        "aliases": []
+      },
+      {
+        "id": "new:speed-golf",
+        "label": "Speed golf",
+        "aliases": []
+      },
+      {
+        "id": "new:freeride-skiing",
+        "label": "Freeride skiing",
+        "aliases": []
+      },
+      {
+        "id": "new:slalom-skiing",
+        "label": "Slalom skiing",
+        "aliases": []
+      },
+      {
+        "id": "new:airsoft",
+        "label": "Airsoft",
+        "aliases": []
+      },
+      {
+        "id": "new:frisian-handball",
+        "label": "Frisian handball",
+        "aliases": []
+      },
+      {
+        "id": "new:lawn-mower-racing",
+        "label": "Lawn mower racing",
+        "aliases": []
+      },
+      {
+        "id": "new:ice-canoeing",
+        "label": "Ice canoeing",
+        "aliases": []
+      },
+      {
+        "id": "new:para-golf",
+        "label": "Para golf",
+        "aliases": []
+      },
+      {
+        "id": "new:ski-orienteering",
+        "label": "Ski orienteering",
+        "aliases": []
+      },
+      {
+        "id": "new:historical-european-martial-arts",
+        "label": "Historical European martial arts",
+        "aliases": []
+      },
+      {
+        "id": "new:mounted-archery",
+        "label": "Mounted archery",
+        "aliases": []
+      },
+      {
+        "id": "new:buzkashi",
+        "label": "Buzkashi",
+        "aliases": []
+      },
+      {
+        "id": "new:kudo",
+        "label": "Kūdō",
+        "aliases": []
+      },
+      {
+        "id": "new:hang-gliding",
+        "label": "Hang gliding",
+        "aliases": []
+      },
+      {
+        "id": "new:handcycling",
+        "label": "Handcycling",
+        "aliases": []
+      },
+      {
+        "id": "new:formula-3000",
+        "label": "Formula 3000",
+        "aliases": []
+      },
+      {
+        "id": "new:wheelchair-lacrosse",
+        "label": "Wheelchair lacrosse",
+        "aliases": []
+      },
+      {
+        "id": "new:falconry",
+        "label": "Falconry",
+        "aliases": []
+      },
+      {
+        "id": "new:long-drive",
+        "label": "Long drive",
+        "aliases": []
+      },
+      {
+        "id": "new:team-roping",
+        "label": "Team roping",
+        "aliases": []
+      },
+      {
+        "id": "game:savate",
+        "label": "Savate",
+        "aliases": []
+      },
+      {
+        "id": "new:lightsaber-combat",
+        "label": "Lightsaber combat",
+        "aliases": []
+      },
+      {
+        "id": "new:drifting",
+        "label": "Drifting",
+        "aliases": []
+      },
+      {
+        "id": "new:wheelchair-curling",
+        "label": "Wheelchair curling",
+        "aliases": []
+      },
+      {
+        "id": "new:vovinam",
+        "label": "Vovinam",
+        "aliases": []
+      },
+      {
+        "id": "new:snowshoeing",
+        "label": "Snowshoeing",
+        "aliases": []
+      },
+      {
+        "id": "new:caving",
+        "label": "Caving",
+        "aliases": []
+      },
+      {
+        "id": "new:field-lacrosse",
+        "label": "Field lacrosse",
+        "aliases": []
+      },
+      {
+        "id": "new:wing-foiling",
+        "label": "Wing foiling",
+        "aliases": []
+      },
+      {
+        "id": "new:downhill-skateboarding",
+        "label": "Downhill skateboarding",
+        "aliases": []
+      },
+      {
+        "id": "new:gaelic-handball",
+        "label": "Gaelic handball",
+        "aliases": []
+      },
+      {
+        "id": "game:super g",
+        "label": "Super-G",
+        "aliases": [
+          "Super giant slalom"
+        ]
+      },
+      {
+        "id": "game:one day international",
+        "label": "One Day International",
+        "aliases": [
+          "one day cricket",
+          "ODI"
+        ]
+      },
+      {
+        "id": "new:supermoto",
+        "label": "Supermoto",
+        "aliases": []
+      },
+      {
+        "id": "new:formula-5000",
+        "label": "Formula 5000",
+        "aliases": []
+      },
+      {
+        "id": "new:raspall",
+        "label": "Raspall",
+        "aliases": []
+      },
+      {
+        "id": "new:mountainboarding",
+        "label": "Mountainboarding",
+        "aliases": []
+      },
+      {
+        "id": "new:paraskiing",
+        "label": "Paraskiing",
+        "aliases": []
+      },
+      {
+        "id": "new:snow-volleyball",
+        "label": "Snow volleyball",
+        "aliases": []
+      },
+      {
+        "id": "new:shotokan",
+        "label": "Shotokan",
+        "aliases": []
+      },
+      {
+        "id": "new:wheelchair-handball",
+        "label": "Wheelchair handball",
+        "aliases": []
+      },
+      {
+        "id": "new:monoskiing",
+        "label": "Monoskiing",
+        "aliases": []
+      },
+      {
+        "id": "new:rinkball",
+        "label": "Rinkball",
+        "aliases": []
+      },
+      {
+        "id": "new:ladies-gaelic-football",
+        "label": "Ladies' Gaelic football",
+        "aliases": []
+      },
+      {
+        "id": "new:kyudo",
+        "label": "Kyūdō",
+        "aliases": []
+      },
+      {
+        "id": "new:touring-car-racing",
+        "label": "Touring car racing",
+        "aliases": []
+      },
+      {
+        "id": "new:sea-kayaking",
+        "label": "Sea kayaking",
+        "aliases": []
+      },
+      {
+        "id": "new:ski-touring",
+        "label": "Ski touring",
+        "aliases": []
+      },
+      {
+        "id": "new:wheelchair-boxing",
+        "label": "Wheelchair boxing",
+        "aliases": []
+      },
+      {
+        "id": "new:rallycross",
+        "label": "Rallycross",
+        "aliases": []
+      },
+      {
+        "id": "new:hunting",
+        "label": "Hunting",
+        "aliases": []
+      },
+      {
+        "id": "new:jugger",
+        "label": "Jugger",
+        "aliases": []
+      },
+      {
+        "id": "new:cross-country-cycling",
+        "label": "Cross-country cycling",
+        "aliases": []
+      },
+      {
+        "id": "new:western-riding",
+        "label": "Western riding",
+        "aliases": []
+      },
+      {
+        "id": "new:slopestyle",
+        "label": "Slopestyle",
+        "aliases": []
+      },
+      {
+        "id": "new:valencian-pilota",
+        "label": "Valencian pilota",
+        "aliases": []
+      },
+      {
+        "id": "new:military-patrol",
+        "label": "Military patrol",
+        "aliases": []
+      },
+      {
+        "id": "new:snowkiting",
+        "label": "Snowkiting",
+        "aliases": []
+      },
+      {
+        "id": "new:freestyle-motocross",
+        "label": "Freestyle motocross",
+        "aliases": []
+      },
+      {
+        "id": "new:college-football",
+        "label": "College football",
+        "aliases": []
+      },
+      {
+        "id": "new:deer-hunting",
+        "label": "Deer hunting",
+        "aliases": []
+      },
+      {
+        "id": "new:other-product-q10860242",
+        "label": "Bouncer",
+        "aliases": []
+      },
+      {
+        "id": "new:longboarding",
+        "label": "Longboarding",
+        "aliases": []
+      },
+      {
+        "id": "new:trap-shooting",
+        "label": "Trap shooting",
+        "aliases": []
+      },
+      {
+        "id": "new:eton-wall-game",
+        "label": "Eton wall game",
+        "aliases": []
+      },
+      {
+        "id": "new:shooting-sport",
+        "label": "Shooting sport",
+        "aliases": []
+      },
+      {
+        "id": "new:snowmobile-racing",
+        "label": "Snowmobile racing",
+        "aliases": []
+      },
+      {
+        "id": "new:underwater-target-shooting",
+        "label": "Underwater target shooting",
+        "aliases": []
+      },
+      {
+        "id": "new:motorcycle-drag-racing",
+        "label": "Motorcycle drag racing",
+        "aliases": []
+      },
+      {
+        "id": "new:sixes-lacrosse",
+        "label": "Sixes lacrosse",
+        "aliases": []
+      },
+      {
+        "id": "new:ice-golf",
+        "label": "Ice golf",
+        "aliases": []
+      },
+      {
+        "id": "new:criterium",
+        "label": "Criterium",
+        "aliases": []
+      },
+      {
+        "id": "new:harness-racing",
+        "label": "Harness racing",
+        "aliases": []
+      },
+      {
+        "id": "new:wheelchair-golf",
+        "label": "Wheelchair golf",
+        "aliases": []
+      },
+      {
+        "id": "new:ski-ballet",
+        "label": "Ski ballet",
+        "aliases": []
+      },
+      {
+        "id": "new:reindeer-racing",
+        "label": "Reindeer racing",
+        "aliases": []
+      },
+      {
+        "id": "new:wok-racing",
+        "label": "Wok racing",
+        "aliases": []
+      },
+      {
+        "id": "new:sidecar-racing",
+        "label": "Sidecar racing",
+        "aliases": []
+      },
+      {
+        "id": "new:sprint-car-racing",
+        "label": "Sprint car racing",
+        "aliases": []
+      },
+      {
+        "id": "new:mountain-bike-orienteering",
+        "label": "Mountain bike orienteering",
+        "aliases": []
+      },
+      {
+        "id": "new:endurocross",
+        "label": "Endurocross",
+        "aliases": []
+      },
+      {
+        "id": "new:backcountry-skiing",
+        "label": "Backcountry skiing",
+        "aliases": []
+      },
+      {
+        "id": "new:tree-climbing",
+        "label": "Tree climbing",
+        "aliases": []
+      },
+      {
+        "id": "new:cave-diving",
+        "label": "Cave diving",
+        "aliases": []
+      },
+      {
+        "id": "new:deep-sea-fishing",
+        "label": "Deep-sea fishing",
+        "aliases": []
+      },
+      {
+        "id": "new:kun-khmer",
+        "label": "Kun Khmer",
+        "aliases": []
+      },
+      {
+        "id": "new:wildwater-canoeing",
+        "label": "Wildwater canoeing",
+        "aliases": []
+      },
+      {
+        "id": "new:group-gt3",
+        "label": "Group GT3",
+        "aliases": []
+      },
+      {
+        "id": "new:skijoring",
+        "label": "Skijoring",
+        "aliases": []
+      },
+      {
+        "id": "new:tent-pegging",
+        "label": "Tent pegging",
+        "aliases": []
+      },
+      {
+        "id": "new:dry-tooling",
+        "label": "Dry-tooling",
+        "aliases": []
+      },
+      {
+        "id": "game:wiffle ball",
+        "label": "Wiffle ball",
+        "aliases": []
+      },
+      {
+        "id": "product:Q188966",
+        "label": "Contract bridge",
+        "aliases": [
+          "Bridge"
+        ]
+      },
+      {
+        "id": "sport:sumo",
+        "label": "Sumo",
+        "aliases": [
+          "sumo wrestling"
+        ]
+      },
+      {
+        "id": "sport:marathon",
+        "label": "Marathon",
+        "aliases": [
+          "marathon running",
+          "running"
+        ]
+      },
+      {
+        "id": "product:xk66-finswimming",
+        "label": "Finswimming",
+        "aliases": [
+          "fin swimming",
+          "monofin swimming"
+        ]
+      },
+      {
+        "id": "product:xk66-lifesaving",
+        "label": "Lifesaving",
+        "aliases": [
+          "life saving",
+          "lifesaving sport",
+          "surf lifesaving",
+          "surf life saving",
+          "lifeguarding"
+        ]
+      },
+      {
+        "id": "product:xk66-obstacle-course-racing",
+        "label": "Obstacle course racing",
+        "aliases": [
+          "obstacle racing",
+          "obstacle course",
+          "obstacle race",
+          "ocr",
+          "spartan race"
+        ]
+      },
+      {
+        "id": "product:xk66-hyrox",
+        "label": "Hyrox",
+        "aliases": [
+          "hyrox race",
+          "hyrox racing"
+        ]
+      },
+      {
+        "id": "new:hurdling",
+        "label": "Hurdling",
+        "aliases": []
+      },
+      {
+        "id": "new:endurance-running",
+        "label": "Endurance Running",
+        "aliases": []
+      },
+      {
+        "id": "new:sack-race",
+        "label": "sack race",
+        "aliases": []
+      },
+      {
+        "id": "new:wheelchair-racing",
+        "label": "Wheelchair racing",
+        "aliases": []
+      },
+      {
+        "id": "new:ostacle-run",
+        "label": "Ostacle Run",
+        "aliases": []
+      },
+      {
+        "id": "new:salto-ostacoli",
+        "label": "Salto Ostacoli",
+        "aliases": []
+      },
+      {
+        "id": "new:motorcycle-racing",
+        "label": "Motorcycle racing",
+        "aliases": []
+      },
+      {
+        "id": "new:equitazione",
+        "label": "Equitazione",
+        "aliases": []
+      },
+      {
+        "id": "new:cup-stacking",
+        "label": "Cup Stacking",
+        "aliases": []
+      },
+      {
+        "id": "new:indurance-raxing",
+        "label": "Indurance Raxing",
+        "aliases": []
+      },
+      {
+        "id": "product:xk66-decathlon",
+        "label": "Decathlon (sport)",
+        "aliases": [
+          "decathlete",
+          "decathalon",
+          "decathlon race"
+        ]
+      },
+      {
+        "id": "product:xk66-heptathlon",
+        "label": "Heptathlon",
+        "aliases": [
+          "heptathlete",
+          "heptathalon",
+          "womens heptathlon"
+        ]
+      }
+    ],
+    "publisherDay": {
+      "n": 66,
+      "v": 1,
+      "start": "t_sport",
+      "questions": [
+        {
+          "text": "Name a sport with a World Cup. I only watch the final.",
+          "short": "Has a World Cup",
+          "seconds": 25,
+          "accept": [
+            "sport:football",
+            "sport:rugby-union",
+            "sport:cricket",
+            "sport:basketball",
+            "sport:skiing",
+            "sport:futsal",
+            "sport:volleyball",
+            "sport:beach-volleyball",
+            "sport:handball",
+            "sport:water-polo",
+            "sport:field-hockey",
+            "sport:ice-hockey",
+            "sport:rugby-league",
+            "sport:australian-rules-football",
+            "sport:baseball",
+            "sport:softball",
+            "sport:lacrosse",
+            "sport:netball",
+            "sport:polo",
+            "sport:kabaddi",
+            "sport:ultimate-frisbee",
+            "sport:curling",
+            "sport:tennis",
+            "sport:badminton",
+            "sport:table-tennis",
+            "sport:squash",
+            "sport:padel",
+            "sport:pickleball",
+            "sport:boxing",
+            "sport:wrestling",
+            "sport:judo",
+            "sport:taekwondo",
+            "sport:karate",
+            "sport:fencing",
+            "sport:mixed-martial-arts",
+            "sport:kickboxing",
+            "sport:muay-thai",
+            "sport:brazilian-jiu-jitsu",
+            "sport:athletics",
+            "sport:triathlon",
+            "sport:modern-pentathlon",
+            "sport:gymnastics",
+            "sport:weightlifting",
+            "sport:archery",
+            "sport:shooting",
+            "sport:cycling",
+            "sport:equestrian",
+            "sport:horse-racing",
+            "sport:golf",
+            "sport:sport-climbing",
+            "sport:skateboarding",
+            "sport:breaking",
+            "sport:swimming",
+            "sport:diving",
+            "sport:artistic-swimming",
+            "sport:rowing",
+            "sport:canoeing",
+            "sport:sailing",
+            "sport:windsurfing",
+            "sport:surfing",
+            "sport:water-skiing",
+            "sport:cross-country-skiing",
+            "sport:ski-jumping",
+            "sport:snowboarding",
+            "sport:biathlon",
+            "sport:figure-skating",
+            "sport:speed-skating",
+            "sport:short-track-speed-skating",
+            "sport:bobsleigh",
+            "sport:luge",
+            "sport:skeleton",
+            "sport:motorcycle-racing",
+            "sport:rallying",
+            "sport:darts",
+            "sport:snooker",
+            "sport:pool",
+            "sport:bowling",
+            "sport:chess",
+            "sport:korfball",
+            "sport:floorball",
+            "sport:bandy",
+            "sport:hurling",
+            "sport:camogie",
+            "sport:shinty",
+            "sport:croquet",
+            "sport:roller-hockey",
+            "sport:inline-hockey",
+            "sport:para-ice-hockey",
+            "sport:underwater-hockey",
+            "sport:street-hockey",
+            "sport:gaelic-football",
+            "sport:beach-soccer",
+            "sport:sepak-takraw",
+            "sport:racquetball",
+            "sport:basque-pelota",
+            "sport:bocce",
+            "sport:petanque",
+            "sport:lawn-bowls",
+            "sport:dodgeball",
+            "sport:kickball",
+            "sport:flag-football",
+            "sport:rugby-sevens",
+            "sport:wakeboarding",
+            "sport:kitesurfing",
+            "sport:paddleboarding",
+            "sport:bodyboarding",
+            "sport:rafting",
+            "sport:motocross",
+            "sport:karting",
+            "sport:rodeo",
+            "sport:disc-golf",
+            "sport:mini-golf",
+            "sport:powerlifting",
+            "sport:bodybuilding",
+            "sport:crossfit",
+            "sport:parkour",
+            "sport:freestyle-skiing",
+            "sport:ski-mountaineering",
+            "sport:nordic-combined",
+            "sport:sled-dog-racing",
+            "sport:fishing",
+            "sport:arm-wrestling",
+            "sport:tug-of-war",
+            "sport:canoe-polo",
+            "sport:cheerleading",
+            "sport:orienteering",
+            "sport:capoeira",
+            "sport:footvolley",
+            "sport:scuba-diving",
+            "sport:freediving",
+            "sport:cliff-diving",
+            "sport:snorkeling",
+            "sport:jet-skiing",
+            "sport:open-water-swimming",
+            "sport:powerboat-racing",
+            "sport:dragon-boat-racing",
+            "sport:underwater-rugby",
+            "sport:spearfishing",
+            "sport:wakesurfing",
+            "sport:aquathlon",
+            "sport:ringette",
+            "sport:broomball",
+            "sport:ice-climbing",
+            "sport:ice-fishing",
+            "sport:ice-speedway",
+            "sport:ice-stock-sport",
+            "sport:ice-cross-downhill",
+            "sport:ice-yachting",
+            "sport:goalball",
+            "sport:quidditch",
+            "sport:polocrosse",
+            "sport:wheelchair-basketball",
+            "sport:wheelchair-tennis",
+            "sport:sitting-volleyball",
+            "sport:3x3-basketball",
+            "sport:four-square",
+            "sport:kho-kho",
+            "sport:tchoukball",
+            "sport:throwball",
+            "sport:shuffleboard",
+            "sport:wallyball",
+            "sport:fives",
+            "sport:real-tennis",
+            "sport:platform-tennis",
+            "sport:beach-tennis",
+            "sport:soft-tennis",
+            "sport:frescobol",
+            "sport:speedminton",
+            "sport:racketlon",
+            "sport:frontenis",
+            "sport:rounders",
+            "sport:stickball",
+            "sport:kendo",
+            "sport:pesapallo",
+            "sport:carom-billiards",
+            "sport:gilli-danda",
+            "sport:stoolball",
+            "sport:bike-polo",
+            "product:xh25-inline-skating-sport",
+            "sport:shot-put",
+            "sport:discus-throw",
+            "sport:javelin-throw",
+            "sport:hammer-throw",
+            "sport:long-jump",
+            "sport:high-jump",
+            "sport:triple-jump",
+            "sport:pole-vault",
+            "sport:hurdles",
+            "sport:race-walking",
+            "product:xh25-wheelchair-racing-sport"
+          ],
+          "obvious": [
+            "sport:football"
+          ],
+          "top": [
+            "Football",
+            "Rugby union",
+            "Cricket",
+            "Basketball",
+            "Skiing",
+            "Volleyball",
+            "Baseball",
+            "Tennis"
+          ],
+          "obviousName": "Football",
+          "says": {
+            "sport:american-football": "The Super Bowl. Not a World Cup.",
+            "sport:formula-one": "That's a world championship."
+          },
+          "via": {
+            "sport:marathon": "sport:athletics"
+          },
+          "ready": "Messi lifted one in 2022."
+        },
+        {
+          "text": "Name a sport where you wear gloves. Never found my size.",
+          "short": "You wear gloves",
+          "seconds": 25,
+          "accept": [
+            "sport:boxing",
+            "sport:baseball",
+            "sport:golf",
+            "sport:ice-hockey",
+            "sport:skiing",
+            "sport:football",
+            "sport:cricket",
+            "sport:american-football",
+            "sport:softball",
+            "sport:mixed-martial-arts",
+            "sport:kickboxing",
+            "sport:muay-thai",
+            "sport:motorcycle-racing",
+            "sport:motocross",
+            "sport:formula-one",
+            "sport:cycling",
+            "sport:field-hockey",
+            "sport:stock-car-racing",
+            "sport:rallying",
+            "sport:indycar",
+            "sport:drag-racing",
+            "sport:karting",
+            "sport:athletics",
+            "sport:weightlifting",
+            "sport:powerlifting",
+            "sport:bodybuilding",
+            "sport:crossfit",
+            "sport:snowboarding",
+            "sport:cross-country-skiing",
+            "sport:biathlon",
+            "sport:ski-jumping",
+            "sport:freestyle-skiing",
+            "sport:ski-mountaineering",
+            "sport:nordic-combined",
+            "sport:fencing",
+            "sport:lacrosse",
+            "sport:handball",
+            "sport:archery",
+            "sport:shooting",
+            "sport:equestrian",
+            "sport:horse-racing",
+            "sport:polo",
+            "sport:polocrosse",
+            "sport:rodeo",
+            "sport:futsal",
+            "sport:beach-soccer",
+            "sport:gaelic-football",
+            "sport:hurling",
+            "sport:camogie",
+            "sport:shinty",
+            "sport:roller-hockey",
+            "sport:inline-hockey",
+            "sport:para-ice-hockey",
+            "sport:street-hockey",
+            "sport:bandy",
+            "sport:ringette",
+            "sport:broomball",
+            "sport:underwater-hockey",
+            "sport:bobsleigh",
+            "sport:luge",
+            "sport:skeleton",
+            "sport:speed-skating",
+            "sport:short-track-speed-skating",
+            "sport:figure-skating",
+            "sport:sled-dog-racing",
+            "sport:ice-fishing",
+            "sport:ice-climbing",
+            "sport:ice-speedway",
+            "sport:ice-yachting",
+            "sport:ice-cross-downhill",
+            "sport:ice-stock-sport",
+            "sport:curling",
+            "sport:scuba-diving",
+            "sport:freediving",
+            "sport:spearfishing",
+            "sport:sailing",
+            "sport:rowing",
+            "sport:canoeing",
+            "sport:canoe-polo",
+            "sport:dragon-boat-racing",
+            "sport:windsurfing",
+            "sport:kitesurfing",
+            "sport:water-skiing",
+            "sport:wakeboarding",
+            "sport:jet-skiing",
+            "sport:powerboat-racing",
+            "sport:rafting",
+            "sport:surfing",
+            "sport:skateboarding",
+            "sport:rugby-union",
+            "sport:rugby-league",
+            "sport:rugby-sevens",
+            "sport:australian-rules-football",
+            "sport:flag-football",
+            "sport:racquetball",
+            "sport:fives",
+            "sport:karate",
+            "sport:taekwondo",
+            "sport:kendo",
+            "sport:bowling",
+            "sport:snooker",
+            "sport:pool",
+            "sport:carom-billiards",
+            "sport:sport-climbing",
+            "sport:fishing",
+            "sport:ultimate-frisbee",
+            "sport:quidditch",
+            "sport:triathlon",
+            "sport:modern-pentathlon",
+            "sport:breaking",
+            "sport:parkour",
+            "sport:stoolball",
+            "sport:bike-polo",
+            "sport:pesapallo",
+            "sport:wheelchair-basketball",
+            "sport:paddleboarding",
+            "product:xh25-inline-skating-sport",
+            "sport:hammer-throw",
+            "product:xh25-wheelchair-racing-sport"
+          ],
+          "obvious": [
+            "sport:boxing"
+          ],
+          "top": [
+            "Boxing",
+            "Baseball",
+            "Golf",
+            "Ice hockey",
+            "Skiing",
+            "Football",
+            "Cricket",
+            "Athletics"
+          ],
+          "obviousName": "Boxing",
+          "says": {
+            "sport:basketball": "Bare hands only."
+          },
+          "via": {
+            "sport:marathon": "sport:athletics"
+          },
+          "ready": "Muhammad Ali wore them."
+        },
+        {
+          "text": "Name a sport you can play in Wii Sports. Mind the TV.",
+          "short": "In Wii Sports",
+          "seconds": 25,
+          "accept": [
+            "sport:tennis",
+            "sport:bowling",
+            "sport:baseball",
+            "sport:golf",
+            "sport:boxing"
+          ],
+          "obvious": [
+            "sport:tennis",
+            "sport:bowling"
+          ],
+          "top": [
+            "Tennis",
+            "Bowling",
+            "Baseball",
+            "Golf",
+            "Boxing"
+          ],
+          "obviousName": "Tennis",
+          "says": {
+            "sport:basketball": "That's Wii Sports Resort.",
+            "sport:table-tennis": "That's Wii Sports Resort.",
+            "sport:archery": "That's Wii Sports Resort.",
+            "sport:wakeboarding": "That's Wii Sports Resort.",
+            "sport:canoeing": "That's Wii Sports Resort.",
+            "sport:cycling": "That's Wii Sports Resort."
+          },
+          "ready": "Ten pins. One ball.",
+          "closed": true
+        },
+        {
+          "text": "Name a sport that has a Grand Slam. Slam is my word.",
+          "short": "Has a Grand Slam",
+          "seconds": 25,
+          "accept": [
+            "sport:tennis",
+            "sport:golf",
+            "sport:baseball",
+            "sport:rugby-union",
+            "sport:curling",
+            "sport:darts",
+            "sport:judo",
+            "sport:wrestling",
+            "sport:softball",
+            "sport:table-tennis",
+            "sport:taekwondo",
+            "sport:brazilian-jiu-jitsu",
+            "sport:horse-racing",
+            "sport:equestrian",
+            "sport:stock-car-racing",
+            "sport:chess",
+            "sport:figure-skating",
+            "sport:bowling",
+            "sport:beach-volleyball",
+            "sport:wheelchair-tennis",
+            "sport:fishing",
+            "sport:badminton",
+            "sport:basketball"
+          ],
+          "obvious": [
+            "sport:tennis"
+          ],
+          "top": [
+            "Tennis",
+            "Golf",
+            "Baseball",
+            "Rugby union",
+            "Curling",
+            "Darts",
+            "Judo",
+            "Basketball"
+          ],
+          "obviousName": "Tennis",
+          "via": {
+            "company:Q35339": "sport:wrestling",
+            "game:Q124313307": "sport:wrestling"
+          },
+          "ready": "Serena Williams won 23."
+        },
+        {
+          "text": "What sport is part of a triathlon? One was plenty.",
+          "short": "Part of a triathlon",
+          "seconds": 25,
+          "accept": [
+            "sport:swimming",
+            "sport:cycling",
+            "sport:athletics",
+            "sport:cross-country-skiing",
+            "product:xh25-wheelchair-racing-sport"
+          ],
+          "obvious": [
+            "sport:swimming",
+            "sport:cycling",
+            "sport:athletics"
+          ],
+          "top": [
+            "Swimming",
+            "Cycling",
+            "Athletics",
+            "Cross-country skiing"
+          ],
+          "obviousName": "Swimming",
+          "via": {
+            "sport:marathon": "sport:athletics",
+            "sport:open-water-swimming": "sport:swimming",
+            "sport:skiing": "sport:cross-country-skiing"
+          },
+          "closed": true
+        },
+        {
+          "text": "Name a sport from the first modern Olympics, in 1896. I was young then.",
+          "short": "At the 1896 Olympics",
+          "seconds": 25,
+          "accept": [
+            "sport:athletics",
+            "sport:swimming",
+            "sport:cycling",
+            "sport:tennis",
+            "sport:gymnastics",
+            "sport:wrestling",
+            "sport:fencing",
+            "sport:weightlifting",
+            "sport:shooting",
+            "sport:shot-put",
+            "sport:discus-throw",
+            "sport:long-jump",
+            "sport:high-jump",
+            "sport:triple-jump",
+            "sport:pole-vault",
+            "sport:hurdles"
+          ],
+          "obvious": [
+            "sport:athletics"
+          ],
+          "top": [
+            "Athletics",
+            "Swimming",
+            "Cycling",
+            "Tennis",
+            "Gymnastics",
+            "Wrestling",
+            "Fencing",
+            "Weightlifting"
+          ],
+          "obviousName": "Athletics",
+          "says": {
+            "sport:rowing": "Planned. The weather said no.",
+            "sport:sailing": "Planned. The weather said no.",
+            "sport:boxing": "Not until 1904.",
+            "sport:archery": "Not until 1900.",
+            "sport:football": "Not until 1900.",
+            "sport:basketball": "Not until 1936.",
+            "sport:javelin-throw": "Not until 1908.",
+            "sport:hammer-throw": "Not until 1900."
+          },
+          "via": {
+            "sport:marathon": "sport:athletics",
+            "animal:xu-discus-fish": "sport:discus-throw"
+          },
+          "closed": true
+        },
+        {
+          "text": "Name a sport that has relay races. Nobody passes me anything.",
+          "short": "Has relay races",
+          "seconds": 25,
+          "accept": [
+            "sport:athletics",
+            "sport:swimming",
+            "sport:cross-country-skiing",
+            "sport:biathlon",
+            "sport:cycling",
+            "sport:speed-skating",
+            "sport:short-track-speed-skating",
+            "sport:triathlon",
+            "sport:luge",
+            "sport:orienteering",
+            "sport:open-water-swimming",
+            "sport:canoeing",
+            "sport:ski-mountaineering",
+            "sport:nordic-combined",
+            "sport:modern-pentathlon",
+            "sport:aquathlon",
+            "sport:sled-dog-racing",
+            "sport:crossfit",
+            "product:xh25-inline-skating-sport",
+            "product:xk66-finswimming",
+            "product:xk66-lifesaving",
+            "product:xk66-obstacle-course-racing",
+            "sport:hurdles",
+            "product:xk66-hyrox",
+            "sport:race-walking",
+            "product:xh25-wheelchair-racing-sport"
+          ],
+          "obvious": [
+            "sport:athletics",
+            "sport:swimming"
+          ],
+          "top": [
+            "Athletics",
+            "Swimming",
+            "Cross-country skiing",
+            "Biathlon",
+            "Cycling",
+            "Speed skating",
+            "Short-track speed skating",
+            "Triathlon"
+          ],
+          "obviousName": "Athletics",
+          "via": {
+            "sport:marathon": "sport:athletics",
+            "sport:skiing": "sport:cross-country-skiing",
+            "animal:xa-butterfly": "sport:swimming",
+            "marvel:iron-man": "sport:triathlon"
+          }
+        },
+        {
+          "text": "Name a sport with a 100-meter race. I'm still warming up.",
+          "short": "Has a 100-meter race",
+          "seconds": 25,
+          "accept": [
+            "sport:athletics",
+            "sport:swimming",
+            "sport:speed-skating",
+            "sport:modern-pentathlon",
+            "product:xh25-inline-skating-sport",
+            "product:xk66-finswimming",
+            "product:xk66-lifesaving",
+            "product:xk66-obstacle-course-racing",
+            "sport:hurdles",
+            "product:xk66-decathlon",
+            "product:xk66-heptathlon",
+            "product:xh25-wheelchair-racing-sport"
+          ],
+          "obvious": [
+            "sport:athletics",
+            "sport:swimming"
+          ],
+          "top": [
+            "Athletics",
+            "Swimming",
+            "Speed skating",
+            "Modern pentathlon"
+          ],
+          "obviousName": "Athletics",
+          "says": {
+            "sport:cycling": "Too short for a bike.",
+            "sport:rowing": "2,000 meters. Not 100.",
+            "sport:race-walking": "Walking races are much longer than 100 meters."
+          },
+          "via": {
+            "sport:marathon": "sport:athletics",
+            "sport:open-water-swimming": "sport:swimming",
+            "animal:xa-butterfly": "sport:swimming",
+            "company:xk-decathlon": "product:xk66-decathlon"
+          },
+          "closed": true,
+          "face": "smirk"
+        }
+      ],
+      "route": [
+        "sport:cricket",
+        "sport:boxing",
+        "sport:bowling",
+        "sport:golf",
+        "sport:cycling",
+        "sport:fencing",
+        "sport:biathlon",
+        "sport:swimming"
+      ],
+      "routeNames": [
+        "Cricket",
+        "Boxing",
+        "Bowling",
+        "Golf",
+        "Cycling",
+        "Fencing",
+        "Biathlon",
+        "Swimming"
+      ]
+    }
+  }
+}

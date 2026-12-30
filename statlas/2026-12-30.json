@@ -1,0 +1,378 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "statlas",
+  "editionId": 33,
+  "sourceDate": "2026-12-30",
+  "sourceUrl": "https://geographido.com/statlas",
+  "payload": {
+    "quizRamp": [
+      [
+        0.9,
+        0.91,
+        0.98
+      ],
+      [
+        0.73,
+        0.77,
+        0.98
+      ],
+      [
+        0.52,
+        0.58,
+        0.94
+      ],
+      [
+        0.27,
+        0.28,
+        0.7
+      ]
+    ],
+    "rounds": [
+      {
+        "answer": {
+          "id": "local-near-category-5",
+          "name": "Distance to a Category 5 storm",
+          "definition": "Straight-line distance to the nearest place a Category 5 hurricane, typhoon or cyclone has passed since 1980. Winds of 252 km/h or more.",
+          "legend": [
+            "0 km",
+            "5,300 km or more"
+          ],
+          "source": "IBTrACS, NOAA",
+          "licence": "public domain",
+          "group": "distance"
+        },
+        "choices": [
+          {
+            "id": "local-cloud-od",
+            "name": "How much light clouds block",
+            "definition": "Cloud optical depth in visible light. Thicker clouds have larger values. Based on 2001–2020 averages.",
+            "legend": [
+              "2.24 or less",
+              "8.63 or more"
+            ],
+            "source": "NASA POWER CERES SYN1deg",
+            "licence": "NASA open data",
+            "group": "earth"
+          },
+          {
+            "id": "local-near-category-5",
+            "name": "Distance to a Category 5 storm",
+            "definition": "Straight-line distance to the nearest place a Category 5 hurricane, typhoon or cyclone has passed since 1980. Winds of 252 km/h or more.",
+            "legend": [
+              "0 km",
+              "5,300 km or more"
+            ],
+            "source": "IBTrACS, NOAA",
+            "licence": "public domain",
+            "group": "distance"
+          },
+          {
+            "id": "local-near-eight-thousander",
+            "name": "Distance to a mountain above 8,000 m",
+            "definition": "Straight-line distance to the nearest mountain above 8,000 m. The 14 mountains higher than 8,000 metres.",
+            "legend": [
+              "0 km",
+              "15,200 km or more"
+            ],
+            "source": "International Climbing and Mountaineering Federation",
+            "licence": "",
+            "group": "distance"
+          },
+          {
+            "id": "local-range-ondatra-zibethicus",
+            "name": "Muskrat range",
+            "definition": "Percentage of land within 350 km in the mapped range of Ondatra zibethicus. This measures range, not abundance. Places without data stay flat.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 70.8,
+              "lon": 24.6
+            }
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-range-ursus-maritimus",
+          "name": "Polar bear range",
+          "definition": "Percentage of land within 350 km in the mapped range of Ursus maritimus. This measures range, not abundance.",
+          "legend": [
+            "0%",
+            "100%"
+          ],
+          "source": "Faurby et al., PHYLACINE 1.2",
+          "licence": "CC0",
+          "group": "wildlife",
+          "focus": {
+            "lat": 81.3,
+            "lon": -85.6
+          }
+        },
+        "choices": [
+          {
+            "id": "local-range-ursus-maritimus",
+            "name": "Polar bear range",
+            "definition": "Percentage of land within 350 km in the mapped range of Ursus maritimus. This measures range, not abundance.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 81.3,
+              "lon": -85.6
+            }
+          },
+          {
+            "id": "local-plants-myrtaceae",
+            "name": "Myrtle family species",
+            "definition": "How many species of the family Myrtaceae are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "250 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          },
+          {
+            "id": "local-near-rugby-final",
+            "name": "Distance to a Rugby World Cup final host",
+            "definition": "Straight-line distance to the nearest Rugby World Cup final host. The cities where a men's Rugby World Cup was decided, up to Paris in 2023.",
+            "legend": [
+              "0 km",
+              "8,500 km or more"
+            ],
+            "source": "World Rugby",
+            "licence": "",
+            "group": "distance"
+          },
+          {
+            "id": "local-range-vormela-peregusna",
+            "name": "Marbled polecat range",
+            "definition": "Percentage of land within 350 km in the mapped range of Vormela peregusna. This measures range, not abundance.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 44.4,
+              "lon": 70.6
+            }
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-plants-astragalus",
+          "name": "Milkvetch species",
+          "definition": "How many species of the genus Astragalus are native to each botanical region: a country, or a state or province of a large one.",
+          "legend": [
+            "0 species",
+            "170 species or more"
+          ],
+          "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+          "licence": "CC BY 3.0",
+          "group": "plants"
+        },
+        "choices": [
+          {
+            "id": "climate-steppe",
+            "name": "Land with a steppe climate",
+            "definition": "Share of the land with a semi-arid steppe (BSh and BSk) climate in the Köppen-Geiger classification, 1981-2010.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "CHELSA V2.1 (kg0), Köppen-Geiger",
+            "licence": "CC BY 4.0"
+          },
+          {
+            "id": "lettuce",
+            "name": "Lettuce fields",
+            "definition": "Share of the land harvested for lettuce and chicory, 2020.",
+            "legend": [
+              "0% of the land",
+              "0.39% of the land or more"
+            ],
+            "source": "CROPGRIDS v1.08 (Tang et al. 2024)",
+            "licence": "CC BY 4.0"
+          },
+          {
+            "id": "local-plants-astragalus",
+            "name": "Milkvetch species",
+            "definition": "How many species of the genus Astragalus are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "170 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          },
+          {
+            "id": "lentil",
+            "name": "Lentil fields",
+            "definition": "Share of the land harvested for lentils, 2020.",
+            "legend": [
+              "0% of the land",
+              "4.1% of the land or more"
+            ],
+            "source": "CROPGRIDS v1.07 (Tang et al. 2024)",
+            "licence": "CC BY 4.0"
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-range-lynx-rufus",
+          "name": "Bobcat range",
+          "definition": "Percentage of land within 350 km in the mapped range of Lynx rufus. This measures range, not abundance.",
+          "legend": [
+            "0%",
+            "100%"
+          ],
+          "source": "Faurby et al., PHYLACINE 1.2",
+          "licence": "CC0",
+          "group": "wildlife",
+          "focus": {
+            "lat": 39.4,
+            "lon": -98.7
+          }
+        },
+        "choices": [
+          {
+            "id": "local-plants-bromeliaceae",
+            "name": "Bromeliad species",
+            "definition": "How many species of the family Bromeliaceae are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "509 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          },
+          {
+            "id": "local-suitable-rye",
+            "name": "Suitability for growing rye",
+            "definition": "How well local conditions suit this crop according to the 2024 model. A high score does not mean the crop is grown here. Places without data stay flat.",
+            "legend": [
+              "0",
+              "1"
+            ],
+            "source": "Wang and Dong, Global crop suitability",
+            "licence": "CC BY 4.0",
+            "group": "earth"
+          },
+          {
+            "id": "local-range-lynx-rufus",
+            "name": "Bobcat range",
+            "definition": "Percentage of land within 350 km in the mapped range of Lynx rufus. This measures range, not abundance.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 39.4,
+              "lon": -98.7
+            }
+          },
+          {
+            "id": "local-plants-phoenix",
+            "name": "Date palm species",
+            "definition": "How many species of the genus Phoenix are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "4 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-power-si-tilted-avg-vertical",
+          "name": "Sunlight on a wall facing the equator",
+          "definition": "Average sunlight on an upright wall that faces the equator. Based on 2001–2020 averages.",
+          "legend": [
+            "76.14 W/m² or less",
+            "180 W/m² or more"
+          ],
+          "source": "NASA POWER CERES SYN1deg",
+          "licence": "NASA open data",
+          "group": "earth"
+        },
+        "choices": [
+          {
+            "id": "local-plants-apiaceae",
+            "name": "Carrot family species",
+            "definition": "How many species of the family Apiaceae are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "196 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          },
+          {
+            "id": "local-plants-brassicaceae",
+            "name": "Cabbage family species",
+            "definition": "How many species of the family Brassicaceae are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "227 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          },
+          {
+            "id": "local-power-si-tilted-avg-vertical",
+            "name": "Sunlight on a wall facing the equator",
+            "definition": "Average sunlight on an upright wall that faces the equator. Based on 2001–2020 averages.",
+            "legend": [
+              "76.14 W/m² or less",
+              "180 W/m² or more"
+            ],
+            "source": "NASA POWER CERES SYN1deg",
+            "licence": "NASA open data",
+            "group": "earth"
+          },
+          {
+            "id": "local-range-orycteropus-afer",
+            "name": "Aardvark range",
+            "definition": "Percentage of land within 350 km in the mapped range of Orycteropus afer. This measures range, not abundance. Places without data stay flat.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": -1.5,
+              "lon": 21.5
+            }
+          }
+        ]
+      }
+    ]
+  }
+}
