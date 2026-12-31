@@ -1,0 +1,371 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "maptap",
+  "editionId": 923,
+  "sourceDate": "2026-12-31",
+  "sourceUrl": "https://maptap.gg/data/this_day_in_history/December31.js",
+  "payload": {
+    "cities": [
+      {
+        "id": "2026-12-31-ederle",
+        "title": "What For?",
+        "name": "Calais, France",
+        "orangeText": "Was English for 211 years, until 1558.",
+        "showTriviaPicture": "./assets/December31/gertrude1.jpeg",
+        "credit": "Spaarnestad Photo / Nationaal Archief",
+        "p2": "./assets/December31/gertrude1.jpeg",
+        "c2": "Spaarnestad Photo / Nationaal Archief",
+        "p3": "./assets/December31/gertrude2.jpeg",
+        "c3": "Le Miroir des sports, 1926",
+        "p4": "./assets/December31/gertrude2.jpeg",
+        "c4": "Le Miroir des sports, 1926",
+        "lat": 50.9582,
+        "lng": 1.8503,
+        "labelLat": 45,
+        "labelLng": -30,
+        "trivia": "In 1926, only five people had ever swum the English Channel. All of them were men, because, of course, a woman simply couldn't have the endurance.(p)In 1925, Gertrude Ederle, a 19-year-old Olympic medalist from New York, made her first attempt. Partway across, her trainer decided she was in trouble and told another swimmer to grab her. Touching her disqualified the swim. Gertrude was furious.(p)On the morning of August 6, 1926, she walked into the water at Cap Gris-Nez, France, and tried again. She swam through cold water, rough seas, strong tides, and jellyfish. Every hour or so, her crew tossed her a line with broth or chocolate. Around noon, the weather turned. The winds picked up. Waves reached 6 feet (1.8 m). Most of the reporters on the press boat were seasick.(p)Her new trainer wanted to pull her out. She shouted back, \"What for?\"(p)She came ashore at Kingsdown, England, 14 hours and 39 minutes after she started. She was the first woman to complete the swim. The strait is 21 miles (34km) across at its narrowest point, but with the heavy current and weather, it's estimated her swim was 35 miles (56 km). Even so, she beat the record by 1 hour and 54 minutes. ",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Gertrude_Ederle",
+          "https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/ederle-gertrude-caroline-trudy-gertie",
+          "https://en.wikipedia.org/wiki/List_of_successful_English_Channel_swimmers"
+        ]
+      },
+      {
+        "id": "2026-12-31-goddard",
+        "title": "The Cabbage Patch",
+        "name": "Kennedy Space Center, Florida, USA",
+        "orangeText": "Shares its island with a national wildlife refuge.",
+        "showTriviaPicture": "./assets/December31/goddard1.jpeg",
+        "credit": "Esther Goddard / Clark University Archive",
+        "p2": "./assets/December31/goddard1.jpeg",
+        "c2": "Esther Goddard / Clark University Archive",
+        "p3": "./assets/December31/goddard1.jpeg",
+        "c3": "Esther Goddard / Clark University Archive",
+        "p4": "./assets/December31/goddard2.jpeg",
+        "c4": "NASA / John Kraus",
+        "p5": "./assets/December31/goddard3.jpeg",
+        "c5": "NASA",
+        "lat": 28.5729,
+        "lng": -80.649,
+        "labelLat": 20,
+        "labelLng": -90,
+        "trivia": "In 1920, a physics professor named Robert Goddard published a paper suggesting that a rocket could reach the Moon. The New York Times told him he \"lacked the knowledge ladled out daily in high schools.\" They argued that, because there was no air in space, a rocket couldn't work. (p)Rockets had existed since the 1200s. The Chinese used them as military weapons and fireworks. But they were all powered by gunpowder. Robert believed liquid fuels would enable much more powerful rockets. He spent years experimenting with gasoline and liquid oxygen.(p)100 years ago, in March 1926, Robert, his wife Esther, and two assistants went out to his Aunt Effie's farm in Massachusetts. They set up a rocket that weighed 10 pounds. They ignited it, and it lifted off, reaching a height of 41 feet (12.5m). It crashed into a cabbage patch. The entire flight lasted 2.5 seconds. Not a single newspaper reported it.(p)Well, I guess we all start somewhere. By 1929, he was on his 4th launch ... it reached a height of 90 feet (27m) and flew for 5.5 seconds. The newspaper headline read, \"Moon Rocket Misses Target by 238,799 1/2 Miles.\"(p)By 1935, his rockets were breaking the sound barrier. By 1937, they were reaching heights of 9,000 feet (2.7km). Robert died in 1945, at the age of 62, without ever seeing a rocket reach space.(p)This year, in April 2026, 4 astronauts flew their rocket behind the moon, breaking the distance record set by Apollo 13 in 1970. If our progress in 2027 continues, we'll land people on the moon again in early 2028.",
+        "sources": [
+          "https://en.wikipedia.org/wiki/Robert_H._Goddard",
+          "https://en.wikipedia.org/wiki/Artemis_II"
+        ]
+      },
+      {
+        "id": "2026-12-31-kakapo",
+        "title": "51 Parrots",
+        "name": "Milford Sound, New Zealand",
+        "orangeText": "Not a sound at all: it's a fjord, carved by glaciers.",
+        "showTriviaPicture": "./assets/December31/kakapo1.jpeg",
+        "credit": "Jake Osborne / Public domain",
+        "p2": "./assets/December31/kakapo2.jpeg",
+        "c2": "Department of Conservation / CC BY 2.0",
+        "p3": "./assets/December31/kakapo3.jpeg",
+        "c3": "Department of Conservation / CC BY 2.0",
+        "p4": "./assets/December31/kakapo3.jpeg",
+        "c4": "Department of Conservation / CC BY 2.0",
+        "p5": "./assets/December31/kakapo3.jpeg",
+        "c5": "Department of Conservation / CC BY 2.0",
+        "lat": -44.6414,
+        "lng": 167.8974,
+        "labelLat": 35,
+        "labelLng": 115,
+        "trivia": "The kākāpō is a big, flightless parrot, native to the islands of New Zealand. They can weigh up to 9 pounds (4 kg). It comes out at night, and nests on the ground ... which worked out fine, until people brought cats and other predators. By the 1920s, the parrot was completely gone from the North Island. (p)By the early 1970s, scientists weren't sure if the species still existed. Between 1974 and 1978, search teams found a total of 18 kākāpō. All of them were male.(p)In 1975, one of those males was caught near Milford Sound. They named the bird Richard Henry, after a man who had tried to save the kākāpō in the 1890s. He would turn out to be the last kākāpō in southern New Zealand. Two years later, a population was found on Stewart Island ... but feral cats were killing the birds there, too. (p)We moved the surviving parrots to smaller, predator-free islands. By 1995, we had a good sense of how many kākāpō were left. 51. In the whole world. Every one of them had a name. (p)They were fitted with radio transmitters. Scientists monitored their weight, and provided extra food. If a mother had more eggs than she could manage, they were given to another mother whose eggs were infertile. Sick chicks were taken away, nursed back to health, and returned to the wild. (p)In 2026, 90 chicks were successfully raised (as many as the first 16 years of the program, combined). There are now 325 kākāpō. There are so many that we're not naming every chick any more. ",
+        "sources": [
+          "https://www.doc.govt.nz/news/media-releases/2026-media-releases/kakapo-population-reaches-new-milestone/",
+          "https://en.wikipedia.org/wiki/K%C4%81k%C4%81p%C5%8D"
+        ]
+      },
+      {
+        "id": "2026-12-31-mercator",
+        "title": "Correct the Map",
+        "name": "Sokodé, Togo",
+        "orangeText": "Togo's entire coastline is 56 km long.",
+        "showTriviaPicture": "./assets/December31/map1.jpeg",
+        "credit": "MapTap / Natural Earth",
+        "p2": "./assets/December31/map1.jpeg",
+        "c2": "MapTap / Natural Earth",
+        "p3": "./assets/December31/map2.jpeg",
+        "c3": "MapTap / Natural Earth",
+        "p4": "./assets/December31/map2.jpeg",
+        "c4": "MapTap / Natural Earth",
+        "lat": 8.9833,
+        "lng": 1.1333,
+        "labelLat": 25,
+        "labelLng": 30,
+        "trivia": "In 1926, nearly all of Africa was ruled by European countries. Ethiopia and Liberia were among the very few exceptions. Our maps also under-represented Africa ... by a lot. In 1569, Gerardus Mercator from Belgium introduced what we now call the Mercator map. A sailor could draw a line between two points, set their compass, and follow a straight path to get there. It was so much easier to navigate in a straight line over long distances. (p)This map became the standard way to look at the world. But the Mercator map stretches everything near the poles. On a Mercator map, Greenland looks about as big as Africa. (p)A campaign called \"Correct the Map\", started by two African nonprofits, pushed for an equal-area map called Equal Earth, designed in 2018 by three cartographers. The Togo foreign minister carried it to the United Nations ... \"A fair map does not change the geography of the world, it changes how we see the world.\"(p)This year, the UN voted. 164 countries were in favor of the Equal Earth map. 1 was against (the United States). France went further, and announced it would stop teaching Mercator in its schools.(p)How big is Africa? It is 14 times larger than Greenland. Africa is large enough to contain the United States, China, India, Japan, Mexico, and all 27 countries of the European Union combined.(n)(n)No offense, United Nations, but MapTap got this one right from day 1. ",
+        "sources": [
+          "https://www.bbc.com/news/articles/ce30vp55dnlo",
+          "https://en.wikipedia.org/wiki/Equal_Earth_projection"
+        ]
+      },
+      {
+        "id": "2026-12-31-born1926",
+        "title": "Born in 1926",
+        "name": "Papeete, Tahiti, French Polynesia",
+        "orangeText": "Tahiti is the largest of French Polynesia's 118 islands.",
+        "showTriviaPicture": "./assets/December31/world1.jpeg",
+        "credit": "MapTap / data: Our World in Data",
+        "p2": "./assets/December31/world1.jpeg",
+        "c2": "MapTap / data: Our World in Data",
+        "p3": "./assets/December31/world2.jpeg",
+        "c3": "MapTap / data: Our World in Data",
+        "p4": "./assets/December31/world3.jpeg",
+        "c4": "MapTap / data: Protected Planet (UNEP-WCMC)",
+        "p5": "./assets/December31/world3.jpeg",
+        "c5": "MapTap / data: Protected Planet (UNEP-WCMC)",
+        "lat": -17.5516,
+        "lng": -149.5585,
+        "labelLat": 35,
+        "labelLng": -175,
+        "focusOnMe": 1,
+        "trivia": "Happy last day of 2026!(n)(n)Sometimes, it can be hard to tell if the world is getting better or worse. What was it like to be born 100 years ago, in 1926?(p)There were ~2 billion people on Earth. About 1 in 3 children born that year would die before their 5th birthday (today, less than 4%). There were no antibiotics. Penicillin wouldn't be discovered for another 2 years, and diseases like tuberculosis, which we can cure today, were among the world's biggest killers.(p)If you survived childhood, you probably never learned to read. Roughly two-thirds of adults couldn't (today, nearly 90% can). Many children worked instead of going to school. Your home almost certainly had no electricity (today, ~92%). More than half of humanity lived in what we'd now call extreme poverty (today, ~10%). Average life expectancy was under 40 (today, ~73).(p)Nature had almost no protection. Even by 1990, less than 8% of the world's land and less than 1% of its oceans were protected. Today, protected land and ocean add up to an area larger than Asia and Antarctica combined. More than half of it has been added since 2010. In the past two years alone, French Polynesia protected an area of ocean bigger than Mongolia (shaded).(n)(n)It's not all roses. Just turn on the news. There's still so much more to do.(n)(n)Tomorrow is a new year. Let's get to work.",
+        "sources": [
+          "https://ourworldindata.org/child-mortality",
+          "https://ourworldindata.org/literacy",
+          "https://ourworldindata.org/protected-areas-and-conservation"
+        ]
+      }
+    ],
+    "globeOverlays": [
+      {
+        "kind": "fill",
+        "points": [
+          [
+            -7.9,
+            -135.93
+          ],
+          [
+            -10.6,
+            -135.22
+          ],
+          [
+            -11.75,
+            -135.46
+          ],
+          [
+            -12.76,
+            -136.09
+          ],
+          [
+            -13.95,
+            -135.47
+          ],
+          [
+            -15.28,
+            -135.37
+          ],
+          [
+            -15.9,
+            -134.16
+          ],
+          [
+            -16.86,
+            -133.28
+          ],
+          [
+            -18.03,
+            -132.83
+          ],
+          [
+            -19.25,
+            -132.84
+          ],
+          [
+            -20.76,
+            -131.98
+          ],
+          [
+            -25.68,
+            -132.99
+          ],
+          [
+            -26.58,
+            -133.43
+          ],
+          [
+            -26.45,
+            -137.93
+          ],
+          [
+            -25.07,
+            -140.77
+          ],
+          [
+            -24.89,
+            -141.82
+          ],
+          [
+            -25.58,
+            -140.77
+          ],
+          [
+            -26.56,
+            -140.04
+          ],
+          [
+            -27.69,
+            -139.73
+          ],
+          [
+            -28.84,
+            -139.86
+          ],
+          [
+            -29.88,
+            -140.42
+          ],
+          [
+            -30.67,
+            -141.35
+          ],
+          [
+            -31.23,
+            -143.82
+          ],
+          [
+            -30.71,
+            -145.88
+          ],
+          [
+            -29.94,
+            -147.11
+          ],
+          [
+            -28.69,
+            -147.95
+          ],
+          [
+            -27.23,
+            -148.11
+          ],
+          [
+            -26.56,
+            -150.79
+          ],
+          [
+            -25.92,
+            -151.95
+          ],
+          [
+            -25.86,
+            -153.91
+          ],
+          [
+            -24.9,
+            -156.14
+          ],
+          [
+            -21.41,
+            -156.32
+          ],
+          [
+            -19.26,
+            -154.81
+          ],
+          [
+            -17.32,
+            -157.25
+          ],
+          [
+            -15.86,
+            -158.13
+          ],
+          [
+            -14.33,
+            -157.64
+          ],
+          [
+            -13.28,
+            -156.8
+          ],
+          [
+            -12.49,
+            -155.05
+          ],
+          [
+            -13.83,
+            -152.81
+          ],
+          [
+            -13.84,
+            -151.06
+          ],
+          [
+            -12.42,
+            -149.44
+          ],
+          [
+            -11.97,
+            -147.99
+          ],
+          [
+            -11.16,
+            -147.03
+          ],
+          [
+            -10.98,
+            -145.67
+          ],
+          [
+            -11.36,
+            -143.41
+          ],
+          [
+            -11.13,
+            -143.03
+          ],
+          [
+            -9.42,
+            -143.91
+          ],
+          [
+            -7.04,
+            -143.94
+          ],
+          [
+            -5.53,
+            -143
+          ],
+          [
+            -4.65,
+            -141.39
+          ],
+          [
+            -4.58,
+            -140.08
+          ],
+          [
+            -5.02,
+            -138.84
+          ]
+        ],
+        "color": "#3fb6c8",
+        "opacity": 0.35,
+        "story": 5,
+        "step": 1
+      }
+    ],
+    "readOrder": [
+      "2026-12-31-ederle",
+      "2026-12-31-goddard",
+      "2026-12-31-kakapo",
+      "2026-12-31-mercator",
+      "2026-12-31-born1926"
+    ],
+    "scoring": {
+      "_comment": "Round-scoring floors read at runtime by web (index.html/beta.html via js/scoring-config.js) AND iOS (ScoringConfig.swift). Edit roundScoring below to change scoring on BOTH platforms at once — no app release needed. Clients fall back to their built-in defaults (country 25 / continent 10 / cap 80) if this file is unreachable. iOS only picks up changes once a build containing ScoringConfig.swift is live and adopted.",
+      "version": 2,
+      "updated": "2026-06-19",
+      "roundScoring": {
+        "countryFloor": 25,
+        "continentFloor": 10,
+        "scoreCap": 80
+      }
+    }
+  }
+}

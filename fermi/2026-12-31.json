@@ -1,0 +1,32 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "fermi",
+  "editionId": 158,
+  "sourceDate": "2026-12-31",
+  "sourceUrl": "https://fermi.gg/",
+  "payload": {
+    "rounds": [
+      {
+        "id": "q836",
+        "prompt": "When midnight strikes in New York, how many people on Earth are still waiting for the New Year?",
+        "unit": "people",
+        "answer": 370000000,
+        "source": "US Census Bureau; World Bank, 2025"
+      },
+      {
+        "id": "q838",
+        "prompt": "Learning a language is a classic New Year's resolution. How many people were using Duolingo each day by the end of 2025?",
+        "unit": "people",
+        "answer": 52700000,
+        "source": "Duolingo Q4 2025 results"
+      },
+      {
+        "id": "q837",
+        "prompt": "If you walked 10,000 steps every day of 2026, how far would you have gone by the end of the year?",
+        "unit": "kilometers",
+        "answer": 2600,
+        "source": "ACSM's Health & Fitness Journal, 2008"
+      }
+    ]
+  }
+}

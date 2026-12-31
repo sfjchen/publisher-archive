@@ -1,0 +1,80 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "headcount",
+  "editionId": 71,
+  "sourceDate": "2026-12-30",
+  "sourceUrl": "https://headcountgame.com/archive/71",
+  "payload": {
+    "date": "2026-12-30",
+    "party": {
+      "date": "2026-12-30",
+      "number": 71,
+      "questions": [
+        {
+          "type": "split",
+          "text": "Do you have a doormat outside your door?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "crowd": [
+            74,
+            26
+          ]
+        },
+        {
+          "type": "ranking",
+          "text": "Which of these makes you cry most?",
+          "options": [
+            "Goodbyes",
+            "Movies",
+            "Music",
+            "Weddings"
+          ],
+          "crowd": [
+            41,
+            37,
+            13,
+            9
+          ]
+        },
+        {
+          "type": "typical",
+          "text": "How many times a week do you weigh yourself? (0 if never)",
+          "unit": "times",
+          "median": 1
+        },
+        {
+          "type": "underdog",
+          "text": "On an escalator, what do you do?",
+          "options": [
+            "Stand to one side",
+            "Stand wherever",
+            "Walk up it",
+            "Take the stairs instead"
+          ],
+          "crowd": [
+            53,
+            25,
+            19,
+            3
+          ]
+        },
+        {
+          "type": "pie",
+          "text": "How do you get takeout?",
+          "options": [
+            "Pick it up",
+            "Delivery",
+            "Eat there instead"
+          ],
+          "crowd": [
+            52,
+            41,
+            7
+          ]
+        }
+      ]
+    }
+  }
+}

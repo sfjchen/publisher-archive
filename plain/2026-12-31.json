@@ -1,0 +1,494 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "plain",
+  "editionId": 75,
+  "sourceDate": "2026-12-31",
+  "sourceUrl": "https://playplain.app/archive/75",
+  "payload": {
+    "rounds": [
+      {
+        "prompt": "How many players are on the court in a singles tennis match?",
+        "reveal": "Round 1 · Sport by Numbers\nHow many players are on the court in a singles tennis match?\nThe answer\n2 players\nIn doubles there are four, and the court is about 2.7 m wider."
+      },
+      {
+        "prompt": "What percentage of online searches did Google handle in 2025?",
+        "reveal": "Round 2 · Everyday Numbers\nWhat percentage of online searches did Google handle in 2025?\nThe answer\n90%\nSecond place went to Microsoft's Bing, far behind."
+      },
+      {
+        "prompt": "How much horsepower can a horse reach at its peak?",
+        "reveal": "Round 3 · Everyday Numbers\nHow much horsepower can a horse reach at its peak?\nThe answer\n15 horsepower\nIt lasts only a few seconds. Over a working day a horse manages about one."
+      },
+      {
+        "prompt": "How far is Mexico City from Berlin in a straight line?",
+        "reveal": "Round 4 · Planet & Space · Golden Round\nHow far is Mexico City from Berlin in a straight line?\nThe answer\n9,741 km\nBoth are capitals, and Mexico City lies more than 2,000 m higher."
+      },
+      {
+        "prompt": "How much beer does the average German drink in a year?",
+        "reveal": "Round 5 · Everyday Numbers\nHow much beer does the average German drink in a year?\nThe answer\n84 litres\nThat was the figure for 2025. In 1995 it was still about 130 litres."
+      },
+      {
+        "prompt": "Which US state has the most people?",
+        "reveal": "Round 6 · State Populations\nWhich US state has the most people?\nTarget 39190157\nBest answer\nCalifornia\nDialed\n39190157",
+        "answerTable": {
+          "puzzleId": "2026-12-31",
+          "roundIndex": 5,
+          "categoryId": "us-state-population",
+          "answers": [
+            {
+              "id": "california",
+              "name": "California",
+              "value": 39190157,
+              "tier": "dialed",
+              "points": 100
+            },
+            {
+              "id": "texas",
+              "name": "Texas",
+              "value": 31931417,
+              "tier": "warm",
+              "points": 85,
+              "aka": [
+                "TX"
+              ]
+            },
+            {
+              "id": "florida",
+              "name": "Florida",
+              "value": 23663798,
+              "tier": "warm",
+              "points": 70
+            },
+            {
+              "id": "new-york",
+              "name": "New York",
+              "value": 19900119,
+              "tier": "cold",
+              "points": 62,
+              "aka": [
+                "NY",
+                "New York State"
+              ]
+            },
+            {
+              "id": "pennsylvania",
+              "name": "Pennsylvania",
+              "value": 13048688,
+              "tier": "cold",
+              "points": 52,
+              "aka": [
+                "PA"
+              ]
+            },
+            {
+              "id": "illinois",
+              "name": "Illinois",
+              "value": 12662091,
+              "tier": "cold",
+              "points": 50
+            },
+            {
+              "id": "ohio",
+              "name": "Ohio",
+              "value": 11901242,
+              "tier": "cold",
+              "points": 47
+            },
+            {
+              "id": "georgia",
+              "name": "Georgia",
+              "value": 11355196,
+              "tier": "cold",
+              "points": 45,
+              "aka": [
+                "GA"
+              ]
+            },
+            {
+              "id": "north-carolina",
+              "name": "North Carolina",
+              "value": 11290301,
+              "tier": "cold",
+              "points": 43,
+              "aka": [
+                "NC"
+              ]
+            },
+            {
+              "id": "michigan",
+              "name": "Michigan",
+              "value": 10126665,
+              "tier": "cold",
+              "points": 40
+            },
+            {
+              "id": "new-jersey",
+              "name": "New Jersey",
+              "value": 9543179,
+              "tier": "cold",
+              "points": 38,
+              "aka": [
+                "NJ"
+              ]
+            },
+            {
+              "id": "virginia",
+              "name": "Virginia",
+              "value": 8889959,
+              "tier": "cold",
+              "points": 36,
+              "aka": [
+                "VA"
+              ]
+            },
+            {
+              "id": "washington",
+              "name": "Washington",
+              "value": 8023225,
+              "tier": "miss",
+              "points": 33,
+              "aka": [
+                "Washington State"
+              ]
+            },
+            {
+              "id": "arizona",
+              "name": "Arizona",
+              "value": 7641705,
+              "tier": "miss",
+              "points": 32,
+              "aka": [
+                "AZ"
+              ]
+            },
+            {
+              "id": "tennessee",
+              "name": "Tennessee",
+              "value": 7357735,
+              "tier": "miss",
+              "points": 30,
+              "aka": [
+                "TN"
+              ]
+            },
+            {
+              "id": "massachusetts",
+              "name": "Massachusetts",
+              "value": 7140516,
+              "tier": "miss",
+              "points": 28
+            },
+            {
+              "id": "indiana",
+              "name": "Indiana",
+              "value": 6992737,
+              "tier": "miss",
+              "points": 27
+            },
+            {
+              "id": "missouri",
+              "name": "Missouri",
+              "value": 6278680,
+              "tier": "miss",
+              "points": 25,
+              "aka": [
+                "MO"
+              ]
+            },
+            {
+              "id": "maryland",
+              "name": "Maryland",
+              "value": 6259376,
+              "tier": "miss",
+              "points": 23,
+              "aka": [
+                "MD"
+              ]
+            },
+            {
+              "id": "colorado",
+              "name": "Colorado",
+              "value": 6015054,
+              "tier": "miss",
+              "points": 22
+            },
+            {
+              "id": "wisconsin",
+              "name": "Wisconsin",
+              "value": 5977333,
+              "tier": "miss",
+              "points": 21
+            },
+            {
+              "id": "minnesota",
+              "name": "Minnesota",
+              "value": 5844822,
+              "tier": "miss",
+              "points": 20,
+              "aka": [
+                "MN"
+              ]
+            },
+            {
+              "id": "south-carolina",
+              "name": "South Carolina",
+              "value": 5636904,
+              "tier": "miss",
+              "points": 18,
+              "aka": [
+                "SC"
+              ]
+            },
+            {
+              "id": "alabama",
+              "name": "Alabama",
+              "value": 5214862,
+              "tier": "miss",
+              "points": 17
+            },
+            {
+              "id": "kentucky",
+              "name": "Kentucky",
+              "value": 4614998,
+              "tier": "miss",
+              "points": 16
+            },
+            {
+              "id": "louisiana",
+              "name": "Louisiana",
+              "value": 4606282,
+              "tier": "miss",
+              "points": 15,
+              "aka": [
+                "LA"
+              ]
+            },
+            {
+              "id": "oregon",
+              "name": "Oregon",
+              "value": 4266309,
+              "tier": "miss",
+              "points": 14
+            },
+            {
+              "id": "oklahoma",
+              "name": "Oklahoma",
+              "value": 4133747,
+              "tier": "miss",
+              "points": 12
+            },
+            {
+              "id": "connecticut",
+              "name": "Connecticut",
+              "value": 3686500,
+              "tier": "miss",
+              "points": 11
+            },
+            {
+              "id": "utah",
+              "name": "Utah",
+              "value": 3565806,
+              "tier": "miss",
+              "points": 10
+            },
+            {
+              "id": "nevada",
+              "name": "Nevada",
+              "value": 3291983,
+              "tier": "miss",
+              "points": 9,
+              "aka": [
+                "NV"
+              ]
+            },
+            {
+              "id": "iowa",
+              "name": "Iowa",
+              "value": 3242990,
+              "tier": "miss",
+              "points": 8,
+              "aka": [
+                "IA"
+              ]
+            },
+            {
+              "id": "arkansas",
+              "name": "Arkansas",
+              "value": 3124088,
+              "tier": "miss",
+              "points": 7
+            },
+            {
+              "id": "kansas",
+              "name": "Kansas",
+              "value": 2979590,
+              "tier": "miss",
+              "points": 7,
+              "aka": [
+                "KS"
+              ]
+            },
+            {
+              "id": "mississippi",
+              "name": "Mississippi",
+              "value": 2948251,
+              "tier": "miss",
+              "points": 6,
+              "aka": [
+                "MS"
+              ]
+            },
+            {
+              "id": "new-mexico",
+              "name": "New Mexico",
+              "value": 2113038,
+              "tier": "miss",
+              "points": 5,
+              "aka": [
+                "NM"
+              ]
+            },
+            {
+              "id": "idaho",
+              "name": "Idaho",
+              "value": 2057203,
+              "tier": "miss",
+              "points": 4
+            },
+            {
+              "id": "nebraska",
+              "name": "Nebraska",
+              "value": 2018881,
+              "tier": "miss",
+              "points": 4
+            },
+            {
+              "id": "west-virginia",
+              "name": "West Virginia",
+              "value": 1762869,
+              "tier": "miss",
+              "points": 3,
+              "aka": [
+                "WV"
+              ]
+            },
+            {
+              "id": "hawaii",
+              "name": "Hawaii",
+              "value": 1429505,
+              "tier": "miss",
+              "points": 3,
+              "aka": [
+                "HI"
+              ]
+            },
+            {
+              "id": "new-hampshire",
+              "name": "New Hampshire",
+              "value": 1419137,
+              "tier": "miss",
+              "points": 2,
+              "aka": [
+                "NH"
+              ]
+            },
+            {
+              "id": "maine",
+              "name": "Maine",
+              "value": 1414313,
+              "tier": "miss",
+              "points": 2,
+              "aka": [
+                "ME"
+              ]
+            },
+            {
+              "id": "montana",
+              "name": "Montana",
+              "value": 1149584,
+              "tier": "miss",
+              "points": 2,
+              "aka": [
+                "MT"
+              ]
+            },
+            {
+              "id": "rhode-island",
+              "name": "Rhode Island",
+              "value": 1116098,
+              "tier": "miss",
+              "points": 1,
+              "aka": [
+                "RI"
+              ]
+            },
+            {
+              "id": "delaware",
+              "name": "Delaware",
+              "value": 1069295,
+              "tier": "miss",
+              "points": 1
+            },
+            {
+              "id": "south-dakota",
+              "name": "South Dakota",
+              "value": 941493,
+              "tier": "miss",
+              "points": 0,
+              "aka": [
+                "SD"
+              ]
+            },
+            {
+              "id": "north-dakota",
+              "name": "North Dakota",
+              "value": 801444,
+              "tier": "miss",
+              "points": 0,
+              "aka": [
+                "ND"
+              ]
+            },
+            {
+              "id": "alaska",
+              "name": "Alaska",
+              "value": 734384,
+              "tier": "miss",
+              "points": 0,
+              "aka": [
+                "AK"
+              ]
+            },
+            {
+              "id": "vermont",
+              "name": "Vermont",
+              "value": 641312,
+              "tier": "miss",
+              "points": 0,
+              "aka": [
+                "VT"
+              ]
+            },
+            {
+              "id": "wyoming",
+              "name": "Wyoming",
+              "value": 589138,
+              "tier": "miss",
+              "points": 0
+            }
+          ],
+          "counts": {
+            "dialed": 1,
+            "close": 0,
+            "warm": 2,
+            "cold": 9,
+            "miss": 38
+          }
+        }
+      },
+      {
+        "prompt": "In what year did Usain Bolt run his 100 m world record of 9.58 seconds?",
+        "reveal": "Round 7 · Guess the Year · Finale\nIn what year did Usain Bolt run his 100 m world record of 9.58 seconds?\nThe answer\n2009\nHe ran it in Berlin, exactly one year after winning his first Olympic gold."
+      }
+    ]
+  }
+}

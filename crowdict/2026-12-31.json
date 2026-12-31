@@ -1,0 +1,822 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "crowdict",
+  "editionId": 78,
+  "sourceDate": "2026-12-31",
+  "sourceUrl": "https://crowdict.com/archive/78",
+  "payload": {
+    "prompts": [
+      {
+        "id": "nye-party-thing",
+        "text": "Name something you might see at a New Year's Eve party",
+        "category": "books",
+        "difficulty": 3,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Fireworks",
+            "band": 4
+          },
+          {
+            "aid": 15,
+            "canonical": "Drinks",
+            "band": 3
+          },
+          {
+            "aid": 1,
+            "canonical": "Champagne",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "Balloons",
+            "band": 2
+          },
+          {
+            "aid": 2,
+            "canonical": "Confetti",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Party hats",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Countdown",
+            "band": 1
+          },
+          {
+            "aid": 12,
+            "canonical": "Midnight kiss",
+            "band": 1
+          },
+          {
+            "aid": 31,
+            "canonical": "Food",
+            "band": 1
+          },
+          {
+            "aid": 36,
+            "canonical": "Cake",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.25
+          ],
+          [
+            15,
+            0.151
+          ],
+          [
+            1,
+            0.106
+          ],
+          [
+            3,
+            0.053
+          ],
+          [
+            2,
+            0.046
+          ]
+        ],
+        "others": 0.394
+      },
+      {
+        "id": "archive-87-1-what-instrument-could-you-play-to-make-music",
+        "text": "Name a musical instrument",
+        "category": "music",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 6,
+            "canonical": "Guitar",
+            "band": 4
+          },
+          {
+            "aid": 7,
+            "canonical": "Piano",
+            "band": 3
+          },
+          {
+            "aid": 12,
+            "canonical": "Violin",
+            "band": 3
+          },
+          {
+            "aid": 10,
+            "canonical": "Trumpet",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "Flute",
+            "band": 2
+          },
+          {
+            "aid": 1,
+            "canonical": "Cello",
+            "band": 1
+          },
+          {
+            "aid": 2,
+            "canonical": "Clarinet",
+            "band": 1
+          },
+          {
+            "aid": 4,
+            "canonical": "Drums",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Saxophone",
+            "band": 1
+          },
+          {
+            "aid": 11,
+            "canonical": "Ukulele",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            6,
+            0.443
+          ],
+          [
+            7,
+            0.304
+          ],
+          [
+            12,
+            0.059
+          ],
+          [
+            10,
+            0.05
+          ],
+          [
+            5,
+            0.045
+          ]
+        ],
+        "others": 0.099
+      },
+      {
+        "id": "nye-drink",
+        "text": "Name a drink people have at a New Year's Eve party",
+        "category": "food",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Champagne",
+            "band": 4
+          },
+          {
+            "aid": 1,
+            "canonical": "Wine",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Beer",
+            "band": 3
+          },
+          {
+            "aid": 36,
+            "canonical": "Liquor",
+            "band": 2
+          },
+          {
+            "aid": 12,
+            "canonical": "Coca-Cola",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Vodka",
+            "band": 1
+          },
+          {
+            "aid": 5,
+            "canonical": "Prosecco",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Cocktails",
+            "band": 1
+          },
+          {
+            "aid": 14,
+            "canonical": "Sparkling Wine",
+            "band": 1
+          },
+          {
+            "aid": 22,
+            "canonical": "Eggnog",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.523
+          ],
+          [
+            1,
+            0.165
+          ],
+          [
+            2,
+            0.102
+          ],
+          [
+            36,
+            0.041
+          ],
+          [
+            12,
+            0.017
+          ]
+        ],
+        "others": 0.152
+      },
+      {
+        "id": "dmu-mamma-mia-song",
+        "text": "Name a song from the Mamma Mia! musical or films",
+        "category": "music",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Mamma Mia",
+            "band": 4
+          },
+          {
+            "aid": 1,
+            "canonical": "Dancing Queen",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "The Winner Takes It All",
+            "band": 3
+          },
+          {
+            "aid": 5,
+            "canonical": "Money, Money, Money",
+            "band": 2
+          },
+          {
+            "aid": 7,
+            "canonical": "Lay All Your Love on Me",
+            "band": 2
+          },
+          {
+            "aid": 2,
+            "canonical": "Super Trouper",
+            "band": 1
+          },
+          {
+            "aid": 4,
+            "canonical": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Honey, Honey",
+            "band": 1
+          },
+          {
+            "aid": 11,
+            "canonical": "Waterloo",
+            "band": 1
+          },
+          {
+            "aid": 12,
+            "canonical": "Slipping Through My Fingers",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.654
+          ],
+          [
+            1,
+            0.154
+          ],
+          [
+            3,
+            0.037
+          ],
+          [
+            5,
+            0.021
+          ],
+          [
+            7,
+            0.015
+          ]
+        ],
+        "others": 0.119
+      },
+      {
+        "id": "nye-city",
+        "text": "Name a city famous for its New Year's Eve celebrations",
+        "category": "places",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "New York City",
+            "band": 4
+          },
+          {
+            "aid": 1,
+            "canonical": "London",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Sydney",
+            "band": 3
+          },
+          {
+            "aid": 5,
+            "canonical": "Las Vegas",
+            "band": 2
+          },
+          {
+            "aid": 6,
+            "canonical": "Paris",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Dubai",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Rio de Janeiro",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Tokyo",
+            "band": 1
+          },
+          {
+            "aid": 42,
+            "canonical": "Los Angeles",
+            "band": 1
+          },
+          {
+            "aid": 68,
+            "canonical": "Beijing",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.836
+          ],
+          [
+            1,
+            0.035
+          ],
+          [
+            2,
+            0.023
+          ],
+          [
+            5,
+            0.016
+          ],
+          [
+            6,
+            0.016
+          ]
+        ],
+        "others": 0.074
+      },
+      {
+        "id": "archive-53-1-which-brand-is-known-for-making-luxury-watche",
+        "text": "Name a brand that makes luxury watches",
+        "category": "books",
+        "difficulty": 2,
+        "board": [
+          {
+            "aid": 9,
+            "canonical": "Rolex",
+            "band": 4
+          },
+          {
+            "aid": 6,
+            "canonical": "Omega",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Cartier",
+            "band": 3
+          },
+          {
+            "aid": 10,
+            "canonical": "Tag Heuer",
+            "band": 2
+          },
+          {
+            "aid": 7,
+            "canonical": "Patek Philippe",
+            "band": 2
+          },
+          {
+            "aid": 0,
+            "canonical": "Audemars Piguet",
+            "band": 1
+          },
+          {
+            "aid": 1,
+            "canonical": "Breitling",
+            "band": 1
+          },
+          {
+            "aid": 3,
+            "canonical": "Hublot",
+            "band": 1
+          },
+          {
+            "aid": 5,
+            "canonical": "Movado",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Richard Mille",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            9,
+            0.859
+          ],
+          [
+            6,
+            0.027
+          ],
+          [
+            2,
+            0.025
+          ],
+          [
+            10,
+            0.011
+          ],
+          [
+            7,
+            0.009
+          ]
+        ],
+        "others": 0.069
+      },
+      {
+        "id": "archive-89-2-whats-one-thing-youd-pull-out-of-your-wardrob",
+        "text": "Name something you wear in winter weather",
+        "category": "body",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 1,
+            "canonical": "Coat",
+            "band": 4
+          },
+          {
+            "aid": 7,
+            "canonical": "Jacket",
+            "band": 3
+          },
+          {
+            "aid": 10,
+            "canonical": "Sweater",
+            "band": 3
+          },
+          {
+            "aid": 9,
+            "canonical": "Scarf",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "Hat",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Gloves",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Hoodie",
+            "band": 1
+          },
+          {
+            "aid": 8,
+            "canonical": "Mittens",
+            "band": 1
+          },
+          {
+            "aid": 11,
+            "canonical": "Winter boots",
+            "band": 1
+          },
+          {
+            "aid": 12,
+            "canonical": "Wool socks",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            1,
+            0.393
+          ],
+          [
+            7,
+            0.231
+          ],
+          [
+            10,
+            0.129
+          ],
+          [
+            9,
+            0.064
+          ],
+          [
+            5,
+            0.045
+          ]
+        ],
+        "others": 0.138
+      },
+      {
+        "id": "games-offered-at-casinos",
+        "text": "Name a game offered at casinos",
+        "category": "sport",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 9,
+            "canonical": "Poker",
+            "band": 4
+          },
+          {
+            "aid": 2,
+            "canonical": "Blackjack",
+            "band": 3
+          },
+          {
+            "aid": 13,
+            "canonical": "Slots",
+            "band": 3
+          },
+          {
+            "aid": 10,
+            "canonical": "Roulette",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Craps",
+            "band": 2
+          },
+          {
+            "aid": 0,
+            "canonical": "Baccarat",
+            "band": 1
+          },
+          {
+            "aid": 1,
+            "canonical": "Bingo",
+            "band": 1
+          },
+          {
+            "aid": 5,
+            "canonical": "Keno",
+            "band": 1
+          },
+          {
+            "aid": 14,
+            "canonical": "Texas hold'em",
+            "band": 1
+          },
+          {
+            "aid": 16,
+            "canonical": "Video poker",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            9,
+            0.386
+          ],
+          [
+            2,
+            0.333
+          ],
+          [
+            13,
+            0.129
+          ],
+          [
+            10,
+            0.092
+          ],
+          [
+            4,
+            0.015
+          ]
+        ],
+        "others": 0.045
+      },
+      {
+        "id": "rock-band",
+        "text": "Name a rock band",
+        "category": "music",
+        "difficulty": 3,
+        "board": [
+          {
+            "aid": 3,
+            "canonical": "AC/DC",
+            "band": 4
+          },
+          {
+            "aid": 0,
+            "canonical": "The Beatles",
+            "band": 3
+          },
+          {
+            "aid": 8,
+            "canonical": "Metallica",
+            "band": 3
+          },
+          {
+            "aid": 1,
+            "canonical": "Queen",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "Nirvana",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "The Rolling Stones",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Pink Floyd",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Guns N' Roses",
+            "band": 1
+          },
+          {
+            "aid": 22,
+            "canonical": "KISS",
+            "band": 1
+          },
+          {
+            "aid": 49,
+            "canonical": "Paramore",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            3,
+            0.163
+          ],
+          [
+            0,
+            0.161
+          ],
+          [
+            8,
+            0.126
+          ],
+          [
+            1,
+            0.097
+          ],
+          [
+            5,
+            0.085
+          ]
+        ],
+        "others": 0.368
+      },
+      {
+        "id": "types-of-balloons",
+        "text": "Name a kind of balloon",
+        "category": "books",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 7,
+            "canonical": "Hot air balloon",
+            "band": 4
+          },
+          {
+            "aid": 6,
+            "canonical": "Helium balloon",
+            "band": 3
+          },
+          {
+            "aid": 16,
+            "canonical": "Water balloon",
+            "band": 3
+          },
+          {
+            "aid": 8,
+            "canonical": "Latex balloon",
+            "band": 2
+          },
+          {
+            "aid": 11,
+            "canonical": "Party balloon",
+            "band": 2
+          },
+          {
+            "aid": 1,
+            "canonical": "Air-filled balloon",
+            "band": 1
+          },
+          {
+            "aid": 2,
+            "canonical": "Balloon animal",
+            "band": 1
+          },
+          {
+            "aid": 3,
+            "canonical": "Foil balloon",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Parade balloon",
+            "band": 1
+          },
+          {
+            "aid": 17,
+            "canonical": "Weather balloon",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            7,
+            0.36
+          ],
+          [
+            6,
+            0.333
+          ],
+          [
+            16,
+            0.069
+          ],
+          [
+            8,
+            0.06
+          ],
+          [
+            11,
+            0.057
+          ]
+        ],
+        "others": 0.121
+      }
+    ],
+    "boardVersion": "d1b4d2b0637b"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "pyralinks",
+  "editionId": "2026-12-31",
+  "sourceDate": "2026-12-31",
+  "sourceUrl": "https://www.pyralinks.com/",
+  "payload": {
+    "category": "pyraphemes",
+    "nodes": [
+      {
+        "text": "re"
+      },
+      {
+        "text": "cur",
+        "clue": "happen again or keep coming back"
+      },
+      {
+        "text": "past",
+        "clue": "meal, especially a formal or festive one"
+      },
+      {
+        "text": "l",
+        "clue": "form into a curved or spiral shape"
+      },
+      {
+        "text": "t",
+        "clue": "rudely brief or abrupt in speech"
+      },
+      {
+        "text": "e",
+        "clue": "thick, soft mixture; insert copied text"
+      },
+      {
+        "text": "a",
+        "clue": "Italian food made from wheat dough in various shapes"
+      },
+      {
+        "text": "ast",
+        "clue": "coming at the end; continue over time"
+      },
+      {
+        "text": "augh",
+        "clue": "make sounds of amusement or joy"
+      },
+      {
+        "text": "ipsy",
+        "clue": "mildly drunk and a bit unsteady"
+      },
+      {
+        "text": "oast",
+        "clue": "browned bread; raised glasses honoring someone"
+      },
+      {
+        "text": "vening",
+        "clue": "time from late afternoon until night"
+      },
+      {
+        "text": "ve",
+        "clue": "day or night before a holiday or event"
+      },
+      {
+        "text": "ppetizer",
+        "clue": "small dish served before the main course"
+      },
+      {
+        "text": "nnual",
+        "clue": "happening once a year"
+      }
+    ]
+  }
+}

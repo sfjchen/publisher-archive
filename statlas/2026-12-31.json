@@ -1,0 +1,382 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "statlas",
+  "editionId": 34,
+  "sourceDate": "2026-12-31",
+  "sourceUrl": "https://geographido.com/statlas",
+  "payload": {
+    "quizRamp": [
+      [
+        0.9,
+        0.91,
+        0.98
+      ],
+      [
+        0.73,
+        0.77,
+        0.98
+      ],
+      [
+        0.52,
+        0.58,
+        0.94
+      ],
+      [
+        0.27,
+        0.28,
+        0.7
+      ]
+    ],
+    "rounds": [
+      {
+        "answer": {
+          "id": "local-range-talpa-europaea",
+          "name": "European mole range",
+          "definition": "Percentage of land within 350 km in the mapped range of Talpa europaea. This measures range, not abundance.",
+          "legend": [
+            "0%",
+            "100%"
+          ],
+          "source": "Faurby et al., PHYLACINE 1.2",
+          "licence": "CC0",
+          "group": "wildlife",
+          "focus": {
+            "lat": 54.1,
+            "lon": 25.9
+          }
+        },
+        "choices": [
+          {
+            "id": "local-range-talpa-europaea",
+            "name": "European mole range",
+            "definition": "Percentage of land within 350 km in the mapped range of Talpa europaea. This measures range, not abundance.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 54.1,
+              "lon": 25.9
+            }
+          },
+          {
+            "id": "local-near-universal",
+            "name": "Distance to a Universal Studios park",
+            "definition": "Straight-line distance to the nearest Universal Studios park. The Universal Studios parks in Hollywood, Florida, Japan, Singapore and Beijing.",
+            "legend": [
+              "0 km",
+              "8,900 km or more"
+            ],
+            "source": "Universal Destinations & Experiences and Wikidata",
+            "licence": "",
+            "group": "distance"
+          },
+          {
+            "id": "nh3-homes",
+            "name": "Ammonia from heating and cooking",
+            "definition": "Tonnes a year of ammonia from fuel burned to heat and cook in homes (EDGAR sector RCO), for each square kilometre, 2022.",
+            "legend": [
+              "0 tonnes per km²",
+              "0.31 tonnes per km² or more"
+            ],
+            "source": "EDGAR v8.1 air pollutants, European Commission JRC",
+            "licence": "CC BY 4.0"
+          },
+          {
+            "id": "local-hot",
+            "name": "Months hotter than 30°C",
+            "definition": "Months with a mean temperature above 30°C. Based on 2001–2020 averages.",
+            "legend": [
+              "0 months",
+              "12 months"
+            ],
+            "source": "NASA POWER MERRA-2",
+            "licence": "NASA open data",
+            "group": "earth"
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-near-solar",
+          "name": "Distance to a solar farm",
+          "definition": "Straight-line distance to the nearest solar farm.",
+          "legend": [
+            "0 km",
+            "900 km or more"
+          ],
+          "source": "OpenStreetMap contributors",
+          "licence": "ODbL",
+          "group": "distance"
+        },
+        "choices": [
+          {
+            "id": "local-near-solar",
+            "name": "Distance to a solar farm",
+            "definition": "Straight-line distance to the nearest solar farm.",
+            "legend": [
+              "0 km",
+              "900 km or more"
+            ],
+            "source": "OpenStreetMap contributors",
+            "licence": "ODbL",
+            "group": "distance"
+          },
+          {
+            "id": "local-aod-55-adj",
+            "name": "Haze from airborne particles",
+            "definition": "Aerosol optical depth at 550 nm. Larger values mean dust, smoke and other particles block more light. Based on 2001–2020 averages.",
+            "legend": [
+              "0",
+              "0.65 or more"
+            ],
+            "source": "NASA POWER CERES SYN1deg",
+            "licence": "NASA open data",
+            "group": "earth"
+          },
+          {
+            "id": "ramie",
+            "name": "Ramie fields",
+            "definition": "Share of the land harvested for ramie, 2020.",
+            "legend": [
+              "0% of the land",
+              "0.028% of the land or more"
+            ],
+            "source": "CROPGRIDS v1.08 (Tang et al. 2024)",
+            "licence": "CC BY 4.0"
+          },
+          {
+            "id": "local-range-myotis-lucifugus",
+            "name": "Little brown bat range",
+            "definition": "Percentage of land within 350 km in the mapped range of Myotis lucifugus. This measures range, not abundance.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 50.9,
+              "lon": -100.2
+            }
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-range-erethizon-dorsatum",
+          "name": "North American porcupine range",
+          "definition": "Percentage of land within 350 km in the mapped range of Erethizon dorsatum. This measures range, not abundance.",
+          "legend": [
+            "0%",
+            "100%"
+          ],
+          "source": "Faurby et al., PHYLACINE 1.2",
+          "licence": "CC0",
+          "group": "wildlife",
+          "focus": {
+            "lat": 52.1,
+            "lon": -104.2
+          }
+        },
+        "choices": [
+          {
+            "id": "local-plants-fragaria",
+            "name": "Wild strawberry species",
+            "definition": "How many species of the genus Fragaria are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "3 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          },
+          {
+            "id": "local-range-erethizon-dorsatum",
+            "name": "North American porcupine range",
+            "definition": "Percentage of land within 350 km in the mapped range of Erethizon dorsatum. This measures range, not abundance.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 52.1,
+              "lon": -104.2
+            }
+          },
+          {
+            "id": "local-near-commonwealth",
+            "name": "Distance to a Commonwealth Games host city",
+            "definition": "Straight-line distance to the nearest Commonwealth Games host city. The host cities from Hamilton in 1930 to Glasgow in 2026.",
+            "legend": [
+              "0 km",
+              "6,600 km or more"
+            ],
+            "source": "Commonwealth Sport",
+            "licence": "",
+            "group": "distance"
+          },
+          {
+            "id": "local-range-hippotragus-equinus",
+            "name": "Roan antelope range",
+            "definition": "Percentage of land within 350 km in the mapped range of Hippotragus equinus. This measures range, not abundance.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 6.9,
+              "lon": 20.8
+            }
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-power-ws10m-jan",
+          "name": "Wind speed in January",
+          "definition": "Average wind speed at 10 m in January. Based on 2001–2020 averages.",
+          "legend": [
+            "0.74 m/s or less",
+            "7.92 m/s or more"
+          ],
+          "source": "NASA POWER MERRA-2",
+          "licence": "NASA open data",
+          "group": "earth"
+        },
+        "choices": [
+          {
+            "id": "local-power-prectotcorr-sum-nov",
+            "name": "Rain and snow in November",
+            "definition": "Average precipitation in November. Based on 2001–2020 averages.",
+            "legend": [
+              "0.11 mm or less",
+              "227 mm or more"
+            ],
+            "source": "NASA POWER MERRA-2",
+            "licence": "NASA open data",
+            "group": "earth"
+          },
+          {
+            "id": "local-power-ws10m-jan",
+            "name": "Wind speed in January",
+            "definition": "Average wind speed at 10 m in January. Based on 2001–2020 averages.",
+            "legend": [
+              "0.74 m/s or less",
+              "7.92 m/s or more"
+            ],
+            "source": "NASA POWER MERRA-2",
+            "licence": "NASA open data",
+            "group": "earth"
+          },
+          {
+            "id": "local-near-eclipse-2045",
+            "name": "Distance to the 2045 total solar eclipse path",
+            "definition": "Straight-line distance to the path of totality on 12 August 2045, where the Moon will cover the whole Sun.",
+            "legend": [
+              "0 km",
+              "10,300 km or more"
+            ],
+            "source": "Eclipse Predictions by Fred Espenak, NASA’s GSFC",
+            "licence": "free to use with credit",
+            "group": "distance"
+          },
+          {
+            "id": "local-plants-fagaceae",
+            "name": "Oak and beech family species",
+            "definition": "How many species of the family Fagaceae are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "91 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-plants-gladiolus",
+          "name": "Gladiolus species",
+          "definition": "How many species of the genus Gladiolus are native to each botanical region: a country, or a state or province of a large one.",
+          "legend": [
+            "0 species",
+            "25 species or more"
+          ],
+          "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+          "licence": "CC BY 3.0",
+          "group": "plants"
+        },
+        "choices": [
+          {
+            "id": "local-plants-gladiolus",
+            "name": "Gladiolus species",
+            "definition": "How many species of the genus Gladiolus are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "25 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          },
+          {
+            "id": "local-range-macaca-mulatta",
+            "name": "Rhesus macaque range",
+            "definition": "Percentage of land within 350 km in the mapped range of Macaca mulatta. This measures range, not abundance.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 26,
+              "lon": 92
+            }
+          },
+          {
+            "id": "local-range-moschus-moschiferus",
+            "name": "Siberian musk deer range",
+            "definition": "Percentage of land within 350 km in the mapped range of Moschus moschiferus. This measures range, not abundance.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 54.7,
+              "lon": 114.4
+            }
+          },
+          {
+            "id": "sheep-per-person",
+            "name": "Sheep per person",
+            "definition": "Sheep for each resident within about 120 km, 2015 sheep and 2025 people.",
+            "legend": [
+              "0 per person",
+              "3.1 per person or more"
+            ],
+            "source": "GLW4 (FAO) and GHSL",
+            "licence": "CC0 and CC BY 4.0"
+          }
+        ]
+      }
+    ]
+  }
+}

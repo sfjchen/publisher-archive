@@ -1,0 +1,334 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "worldle",
+  "editionId": "2026-12-31",
+  "sourceDate": "2026-12-31",
+  "sourceUrl": "https://cdn-assets.teuteuf.fr/data/worldle/games/2026/2026-12-31.json",
+  "payload": {
+    "countryCode": "SA",
+    "landmarkData": {
+      "landmarkCode": 840,
+      "imageCode": 1
+    },
+    "factData": {
+      "generalFactCode": 3,
+      "historyFactCode": 1
+    },
+    "bonus": {
+      "neighbours": [
+        "IQ",
+        "JO",
+        "KW",
+        "OM",
+        "QA",
+        "AE",
+        "YE",
+        "BH"
+      ],
+      "capital": {
+        "capitals": [
+          {
+            "index": 588,
+            "name": "Riyadh",
+            "acceptedNames": [
+              "Riyadh",
+              "Riad",
+              "Riyad",
+              "リヤド",
+              "Rijad",
+              "Riade"
+            ]
+          }
+        ],
+        "pinpoint": {
+          "rightIds": [
+            "right-588"
+          ],
+          "wrongIds": [
+            "wrong-0",
+            "wrong-1",
+            "wrong-2"
+          ]
+        }
+      },
+      "orientation": {
+        "fromCapitalName": "Riyadh",
+        "toCountryCode": "QA",
+        "toCountryName": "Qatar",
+        "toCapitalName": "Doha",
+        "targetBearingDeg": 80,
+        "targetDistanceKm": 489
+      },
+      "flag": {
+        "choices": [
+          "QA",
+          "KW",
+          "IQ",
+          "SA",
+          "AE",
+          "OM",
+          "BH",
+          "JO"
+        ]
+      },
+      "trivia": {
+        "facts": {
+          "mode": "true",
+          "choices": [
+            "eurovision",
+            "nato",
+            "antarcticTreaty",
+            "observesDST"
+          ],
+          "answer": "antarcticTreaty"
+        },
+        "general": {
+          "question": "Saudi Arabia’s King Abdulaziz _______ Festival is famous for its competitions that judge prized _______ in elaborate beauty contests.",
+          "choices": [
+            "Sand Cat, Sand Cats",
+            "Horse, Horses",
+            "Camel, Camels",
+            "Falcon, Falcons"
+          ],
+          "answer": "Camel, Camels"
+        },
+        "history": {
+          "question": "The modern Kingdom of Saudi Arabia was founded by _______.",
+          "choices": [
+            "Abdulaziz Ibn Saud",
+            "Ibn Rashid",
+            "Faisal Bin Hussein",
+            "King Farouk"
+          ],
+          "answer": "Abdulaziz Ibn Saud"
+        }
+      },
+      "landmark": {
+        "landmarkCode": 840,
+        "imageCode": 1,
+        "name": "Quba Mosque",
+        "imageChoices": [
+          {
+            "landmarkCode": 840,
+            "imageCode": 1,
+            "countryCode": "SA",
+            "name": "Quba Mosque"
+          },
+          {
+            "landmarkCode": 1029,
+            "imageCode": 2,
+            "countryCode": "WF",
+            "name": "Mata-Utu Cathedral"
+          },
+          {
+            "landmarkCode": 334,
+            "imageCode": 1,
+            "countryCode": "FK",
+            "name": "Christ Church Cathedral"
+          },
+          {
+            "landmarkCode": 95,
+            "imageCode": 1,
+            "countryCode": "BD",
+            "name": "University of Dhaka"
+          }
+        ],
+        "nameChoices": [
+          {
+            "landmarkCode": 840,
+            "imageCode": 1,
+            "countryCode": "SA",
+            "name": "Quba Mosque"
+          },
+          {
+            "landmarkCode": 90,
+            "imageCode": 1,
+            "countryCode": "BH",
+            "name": "Bab Al Bahrain"
+          },
+          {
+            "landmarkCode": 589,
+            "imageCode": 2,
+            "countryCode": "LU",
+            "name": "Vianden Castle"
+          },
+          {
+            "landmarkCode": 48,
+            "imageCode": 1,
+            "countryCode": "AR",
+            "name": "Buenos Aires Obelisk"
+          },
+          {
+            "landmarkCode": 671,
+            "imageCode": 2,
+            "countryCode": "ME",
+            "name": "Bay of Kotor"
+          },
+          {
+            "landmarkCode": 959,
+            "imageCode": 1,
+            "countryCode": "TR",
+            "name": "Olba"
+          },
+          {
+            "landmarkCode": 782,
+            "imageCode": 1,
+            "countryCode": "QA",
+            "name": "Souq Waqif"
+          },
+          {
+            "landmarkCode": 483,
+            "imageCode": 2,
+            "countryCode": "IE",
+            "name": "Cliffs of Moher"
+          }
+        ]
+      },
+      "emblem": {
+        "choices": [
+          "CI",
+          "CO",
+          "WF",
+          "IR",
+          "SA",
+          "CH",
+          "MK",
+          "SY"
+        ]
+      },
+      "spokenLanguages": {
+        "languages": [
+          {
+            "code": "ara",
+            "name": "Arabic",
+            "phrase": "اسمي"
+          },
+          {
+            "code": "ben",
+            "name": "Bengali",
+            "phrase": "আমার নাম"
+          }
+        ],
+        "choices": [
+          {
+            "code": "suk",
+            "name": "Sukuma"
+          },
+          {
+            "code": "cha",
+            "name": "Chamorro"
+          },
+          {
+            "code": "tsg",
+            "name": "Tausug"
+          },
+          {
+            "code": "pus",
+            "name": "Pashto"
+          },
+          {
+            "code": "yaa",
+            "name": "Yaminawa"
+          },
+          {
+            "code": "heb",
+            "name": "Hebrew"
+          },
+          {
+            "code": "ben",
+            "name": "Bengali"
+          },
+          {
+            "code": "ara",
+            "name": "Arabic"
+          }
+        ]
+      },
+      "gdp": {
+        "perCapita": 36577,
+        "bracket": "$20K - $40K",
+        "comparisonCountries": [
+          {
+            "code": "YE",
+            "name": "Yemen",
+            "gdpPerCapita": 416
+          },
+          {
+            "code": "QA",
+            "name": "Qatar",
+            "gdpPerCapita": 63634
+          },
+          {
+            "code": "KW",
+            "name": "Kuwait",
+            "gdpPerCapita": 28928
+          },
+          {
+            "code": "SA",
+            "name": "Saudi Arabia",
+            "gdpPerCapita": 36577
+          }
+        ],
+        "highestCode": "QA"
+      },
+      "populationCurrency": {
+        "population": {
+          "value": 35325004,
+          "bracket": "35+ million",
+          "choices": [
+            "< 15 million",
+            "15 - 25 million",
+            "25 - 35 million",
+            "35+ million"
+          ]
+        },
+        "currency": {
+          "name": "Riyal",
+          "choices": [
+            "Dinar",
+            "Som",
+            "Riyal",
+            "Lira"
+          ]
+        }
+      },
+      "populousCities": [
+        {
+          "index": 588,
+          "name": "Riyadh",
+          "population": 7009100
+        },
+        {
+          "index": 589,
+          "name": "Jeddah",
+          "population": 3751722
+        },
+        {
+          "index": 591,
+          "name": "Mecca",
+          "population": 2385509
+        },
+        {
+          "index": 1642,
+          "name": "Medinah",
+          "population": 1411599
+        }
+      ],
+      "area": {
+        "choices": [
+          {
+            "code": "IR",
+            "name": "Iran",
+            "size": 1648195
+          },
+          {
+            "code": "SA",
+            "name": "Saudi Arabia",
+            "size": 2149690
+          }
+        ],
+        "largestCode": "SA"
+      }
+    }
+  }
+}
