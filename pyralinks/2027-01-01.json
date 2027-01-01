@@ -1,0 +1,71 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "pyralinks",
+  "editionId": "2027-01-01",
+  "sourceDate": "2027-01-01",
+  "sourceUrl": "https://www.pyralinks.com/",
+  "payload": {
+    "category": "pyraphemes",
+    "nodes": [
+      {
+        "text": "flo"
+      },
+      {
+        "text": "ra",
+        "clue": "all the plant life in a particular region"
+      },
+      {
+        "text": "under",
+        "clue": "struggle clumsily; flat edible ocean fish"
+      },
+      {
+        "text": "dish",
+        "clue": "pungent fleshy edible root"
+      },
+      {
+        "text": "cy",
+        "clue": "slightly indecent or risque; lively"
+      },
+      {
+        "text": "pay",
+        "clue": "pay a worker less than a fair wage"
+      },
+      {
+        "text": "fund",
+        "clue": "give a program too little money"
+      },
+      {
+        "text": "water",
+        "clue": "dirty water left after washing dishes"
+      },
+      {
+        "text": "onor",
+        "clue": "loss of honor or respect; bring shame upon"
+      },
+      {
+        "text": "an",
+        "clue": "bright blue-green color"
+      },
+      {
+        "text": "clone",
+        "clue": "powerful rotating storm with strong winds"
+      },
+      {
+        "text": "master",
+        "clue": "official in charge of paying wages"
+      },
+      {
+        "text": "outs",
+        "clue": "sums paid out, as winnings or settlements"
+      },
+      {
+        "text": "ers",
+        "clue": "people or groups that provide money"
+      },
+      {
+        "text": "amental",
+        "clue": "forming the essential base of something"
+      }
+    ]
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "plain",
+  "editionId": 76,
+  "sourceDate": "2027-01-01",
+  "sourceUrl": "https://playplain.app/archive/76",
+  "payload": {
+    "rounds": [
+      {
+        "prompt": "How long do you have to post your BeReal?",
+        "reveal": "Round 1 · Everyday Numbers\nHow long do you have to post your BeReal?\nThe answer\n2 minutes\nYou can still post after that, but your friends see that you were late."
+      },
+      {
+        "prompt": "Which month is the hottest on Earth on average?",
+        "reveal": "Round 2 · Warmest Months\nWhich month is the hottest on Earth on average?\nTarget 16\nBest answer\nJuly\nDialed\n16",
+        "answerTable": {
+          "puzzleId": "2027-01-01",
+          "roundIndex": 1,
+          "categoryId": "month-temperature",
+          "answers": [
+            {
+              "id": "july",
+              "name": "July",
+              "value": 16,
+              "tier": "dialed",
+              "points": 100
+            },
+            {
+              "id": "august",
+              "name": "August",
+              "value": 15.8,
+              "tier": "close",
+              "points": 98
+            },
+            {
+              "id": "june",
+              "name": "June",
+              "value": 15.7,
+              "tier": "close",
+              "points": 97
+            },
+            {
+              "id": "september",
+              "name": "September",
+              "value": 15.2,
+              "tier": "close",
+              "points": 93
+            },
+            {
+              "id": "may",
+              "name": "May",
+              "value": 15,
+              "tier": "close",
+              "points": 91
+            },
+            {
+              "id": "october",
+              "name": "October",
+              "value": 14.3,
+              "tier": "warm",
+              "points": 84
+            },
+            {
+              "id": "april",
+              "name": "April",
+              "value": 14,
+              "tier": "warm",
+              "points": 82
+            },
+            {
+              "id": "november",
+              "name": "November",
+              "value": 13.2,
+              "tier": "warm",
+              "points": 75
+            },
+            {
+              "id": "march",
+              "name": "March",
+              "value": 13.1,
+              "tier": "warm",
+              "points": 74
+            },
+            {
+              "id": "december",
+              "name": "December",
+              "value": 12.5,
+              "tier": "warm",
+              "points": 69
+            },
+            {
+              "id": "february",
+              "name": "February",
+              "value": 12.4,
+              "tier": "warm",
+              "points": 68
+            },
+            {
+              "id": "january",
+              "name": "January",
+              "value": 12.2,
+              "tier": "warm",
+              "points": 67
+            }
+          ],
+          "counts": {
+            "dialed": 1,
+            "close": 4,
+            "warm": 7,
+            "cold": 0,
+            "miss": 0
+          }
+        }
+      },
+      {
+        "prompt": "How many countries are there in Europe, by the UN's count?",
+        "reveal": "Round 3 · Planet & Space\nHow many countries are there in Europe, by the UN's count?\nThe answer\n44 countries\nRussia and Vatican City are in it. Turkey and Cyprus count as Asia."
+      },
+      {
+        "prompt": "How many stocks are in the S&P 500?",
+        "reveal": "Round 4 · Everyday Numbers · Golden Round\nHow many stocks are in the S&P 500?\nThe answer\n503 stocks\nIt tracks 500 companies, but three of them are in it with two kinds of shares."
+      },
+      {
+        "prompt": "How many people pass through the world's busiest airport each day?",
+        "reveal": "Round 5 · Everyday Numbers\nHow many people pass through the world's busiest airport each day?\nThe answer\n291K people\nIt is Hartsfield–Jackson in Atlanta, with 106.3 million passengers in 2025."
+      },
+      {
+        "prompt": "What percentage of the air is oxygen?",
+        "reveal": "Round 6 · Planet & Space\nWhat percentage of the air is oxygen?\nThe answer\n21%\nNearly all the rest is nitrogen."
+      },
+      {
+        "prompt": "How many hours a day does a koala usually sleep?",
+        "reveal": "Round 7 · Body & Mind · Finale\nHow many hours a day does a koala usually sleep?\nThe answer\n20 hours\nIts eucalyptus leaves give so little energy that it rests most of the day."
+      }
+    ]
+  }
+}

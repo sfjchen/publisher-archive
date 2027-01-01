@@ -1,0 +1,80 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "headcount",
+  "editionId": 72,
+  "sourceDate": "2026-12-31",
+  "sourceUrl": "https://headcountgame.com/archive/72",
+  "payload": {
+    "date": "2026-12-31",
+    "party": {
+      "date": "2026-12-31",
+      "number": 72,
+      "questions": [
+        {
+          "type": "split",
+          "text": "Staying up until midnight on New Year's Eve?",
+          "options": [
+            "Of course",
+            "Asleep by then"
+          ],
+          "crowd": [
+            87,
+            13
+          ]
+        },
+        {
+          "type": "ranking",
+          "text": "Best New Year's Eve food?",
+          "options": [
+            "Finger food",
+            "Pizza",
+            "Fancy dinner",
+            "Whatever's around"
+          ],
+          "crowd": [
+            50,
+            19,
+            17,
+            14
+          ]
+        },
+        {
+          "type": "typical",
+          "text": "How many days into January do your decorations stay up?",
+          "unit": "days",
+          "median": 6
+        },
+        {
+          "type": "underdog",
+          "text": "You find a hair in your food at home. You...",
+          "options": [
+            "Pick it out and keep eating",
+            "Throw away that bite",
+            "Stop eating",
+            "Eat around it"
+          ],
+          "crowd": [
+            70,
+            17,
+            10,
+            3
+          ]
+        },
+        {
+          "type": "pie",
+          "text": "Subtitles on?",
+          "options": [
+            "Sometimes",
+            "Always",
+            "Never"
+          ],
+          "crowd": [
+            45,
+            44,
+            11
+          ]
+        }
+      ]
+    }
+  }
+}

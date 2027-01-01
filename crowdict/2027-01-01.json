@@ -1,0 +1,822 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "crowdict",
+  "editionId": 79,
+  "sourceDate": "2027-01-01",
+  "sourceUrl": "https://crowdict.com/archive/79",
+  "payload": {
+    "prompts": [
+      {
+        "id": "dfd-breakfast-food",
+        "text": "Name a breakfast food",
+        "category": "food",
+        "difficulty": 3,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Eggs",
+            "band": 4
+          },
+          {
+            "aid": 3,
+            "canonical": "Pancakes",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Cereal",
+            "band": 3
+          },
+          {
+            "aid": 4,
+            "canonical": "Bacon",
+            "band": 2
+          },
+          {
+            "aid": 1,
+            "canonical": "Toast",
+            "band": 2
+          },
+          {
+            "aid": 6,
+            "canonical": "Waffles",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Bagel",
+            "band": 1
+          },
+          {
+            "aid": 13,
+            "canonical": "Omelette",
+            "band": 1
+          },
+          {
+            "aid": 22,
+            "canonical": "Bread",
+            "band": 1
+          },
+          {
+            "aid": 31,
+            "canonical": "Bacon and eggs",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.396
+          ],
+          [
+            3,
+            0.172
+          ],
+          [
+            2,
+            0.093
+          ],
+          [
+            4,
+            0.071
+          ],
+          [
+            1,
+            0.037
+          ]
+        ],
+        "others": 0.231
+      },
+      {
+        "id": "gym-exercise",
+        "text": "Name an exercise or move you might do at the gym",
+        "category": "body",
+        "difficulty": 3,
+        "board": [
+          {
+            "aid": 1,
+            "canonical": "Push-up",
+            "band": 4
+          },
+          {
+            "aid": 0,
+            "canonical": "Squat",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Bench press",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "Running",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Biceps curl",
+            "band": 2
+          },
+          {
+            "aid": 6,
+            "canonical": "Sit-up",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Pull-up",
+            "band": 1
+          },
+          {
+            "aid": 11,
+            "canonical": "Jumping jack",
+            "band": 1
+          },
+          {
+            "aid": 13,
+            "canonical": "Stretching",
+            "band": 1
+          },
+          {
+            "aid": 150,
+            "canonical": "Weightlifting",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            1,
+            0.199
+          ],
+          [
+            0,
+            0.138
+          ],
+          [
+            2,
+            0.123
+          ],
+          [
+            3,
+            0.123
+          ],
+          [
+            4,
+            0.069
+          ]
+        ],
+        "others": 0.348
+      },
+      {
+        "id": "app-store-six-figure-ratings",
+        "text": "Name an app with 100,000+ ratings on one country's App Store",
+        "category": "books",
+        "difficulty": 2,
+        "board": [
+          {
+            "aid": 9,
+            "canonical": "TikTok",
+            "band": 4
+          },
+          {
+            "aid": 4,
+            "canonical": "Instagram",
+            "band": 3
+          },
+          {
+            "aid": 12,
+            "canonical": "YouTube",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "Facebook",
+            "band": 2
+          },
+          {
+            "aid": 8,
+            "canonical": "Spotify",
+            "band": 2
+          },
+          {
+            "aid": 0,
+            "canonical": "Amazon",
+            "band": 1
+          },
+          {
+            "aid": 5,
+            "canonical": "Netflix",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Snapchat",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Uber",
+            "band": 1
+          },
+          {
+            "aid": 11,
+            "canonical": "WhatsApp",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            9,
+            0.287
+          ],
+          [
+            4,
+            0.195
+          ],
+          [
+            12,
+            0.116
+          ],
+          [
+            3,
+            0.072
+          ],
+          [
+            8,
+            0.06
+          ]
+        ],
+        "others": 0.27
+      },
+      {
+        "id": "national-teams-at-the-2026-world-cup",
+        "text": "Name a national team that played in the 2026 FIFA World Cup",
+        "category": "sport",
+        "difficulty": 2,
+        "board": [
+          {
+            "aid": 11,
+            "canonical": "Spain",
+            "band": 4
+          },
+          {
+            "aid": 0,
+            "canonical": "Argentina",
+            "band": 3
+          },
+          {
+            "aid": 12,
+            "canonical": "United States",
+            "band": 3
+          },
+          {
+            "aid": 1,
+            "canonical": "Brazil",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "England",
+            "band": 2
+          },
+          {
+            "aid": 2,
+            "canonical": "Canada",
+            "band": 1
+          },
+          {
+            "aid": 5,
+            "canonical": "France",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Germany",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Mexico",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Portugal",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            11,
+            0.24
+          ],
+          [
+            0,
+            0.193
+          ],
+          [
+            12,
+            0.176
+          ],
+          [
+            1,
+            0.134
+          ],
+          [
+            4,
+            0.061
+          ]
+        ],
+        "others": 0.196
+      },
+      {
+        "id": "new-year-tradition",
+        "text": "Name a New Year tradition from anywhere in the world",
+        "category": "books",
+        "difficulty": 3,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Fireworks",
+            "band": 4
+          },
+          {
+            "aid": 10,
+            "canonical": "Eating twelve grapes",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Midnight kiss",
+            "band": 3
+          },
+          {
+            "aid": 4,
+            "canonical": "Times Square ball drop",
+            "band": 2
+          },
+          {
+            "aid": 3,
+            "canonical": "Countdown to midnight",
+            "band": 2
+          },
+          {
+            "aid": 1,
+            "canonical": "Making New Year's resolutions",
+            "band": 1
+          },
+          {
+            "aid": 5,
+            "canonical": "Champagne toast",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "New Year's party",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Staying up until midnight",
+            "band": 1
+          },
+          {
+            "aid": 141,
+            "canonical": "Drinking alcohol",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.279
+          ],
+          [
+            10,
+            0.129
+          ],
+          [
+            2,
+            0.118
+          ],
+          [
+            4,
+            0.11
+          ],
+          [
+            3,
+            0.088
+          ]
+        ],
+        "others": 0.276
+      },
+      {
+        "id": "new-year-lucky-food",
+        "text": "Name a food people eat for good luck at New Year",
+        "category": "food",
+        "difficulty": 2,
+        "board": [
+          {
+            "aid": 1,
+            "canonical": "Grapes",
+            "band": 4
+          },
+          {
+            "aid": 0,
+            "canonical": "Black-eyed Peas",
+            "band": 3
+          },
+          {
+            "aid": 17,
+            "canonical": "Cake",
+            "band": 3
+          },
+          {
+            "aid": 68,
+            "canonical": "Cookies",
+            "band": 2
+          },
+          {
+            "aid": 3,
+            "canonical": "Pork",
+            "band": 2
+          },
+          {
+            "aid": 2,
+            "canonical": "Collard Greens",
+            "band": 1
+          },
+          {
+            "aid": 5,
+            "canonical": "Noodles",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Pork and Sauerkraut",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Fish",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Lentils",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            1,
+            0.591
+          ],
+          [
+            0,
+            0.116
+          ],
+          [
+            17,
+            0.028
+          ],
+          [
+            68,
+            0.024
+          ],
+          [
+            3,
+            0.017
+          ]
+        ],
+        "others": 0.224
+      },
+      {
+        "id": "four-plus-book-series",
+        "text": "Name a book series with at least four published volumes",
+        "category": "books",
+        "difficulty": 2,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Harry Potter",
+            "band": 4
+          },
+          {
+            "aid": 3,
+            "canonical": "The Hunger Games",
+            "band": 3
+          },
+          {
+            "aid": 4,
+            "canonical": "Twilight",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "The Chronicles of Narnia",
+            "band": 2
+          },
+          {
+            "aid": 5,
+            "canonical": "A Song of Ice and Fire",
+            "band": 2
+          },
+          {
+            "aid": 1,
+            "canonical": "Percy Jackson and the Olympians",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Diary of a Wimpy Kid",
+            "band": 1
+          },
+          {
+            "aid": 7,
+            "canonical": "Goosebumps",
+            "band": 1
+          },
+          {
+            "aid": 12,
+            "canonical": "Dune",
+            "band": 1
+          },
+          {
+            "aid": 16,
+            "canonical": "A Court of Thorns and Roses",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.764
+          ],
+          [
+            3,
+            0.064
+          ],
+          [
+            4,
+            0.012
+          ],
+          [
+            2,
+            0.011
+          ],
+          [
+            5,
+            0.011
+          ]
+        ],
+        "others": 0.138
+      },
+      {
+        "id": "zodiac-sign",
+        "text": "Name a sign of the zodiac",
+        "category": "books",
+        "difficulty": 3,
+        "board": [
+          {
+            "aid": 1,
+            "canonical": "Leo",
+            "band": 4
+          },
+          {
+            "aid": 5,
+            "canonical": "Cancer",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Gemini",
+            "band": 3
+          },
+          {
+            "aid": 3,
+            "canonical": "Scorpio",
+            "band": 2
+          },
+          {
+            "aid": 0,
+            "canonical": "Aries",
+            "band": 2
+          },
+          {
+            "aid": 4,
+            "canonical": "Taurus",
+            "band": 1
+          },
+          {
+            "aid": 6,
+            "canonical": "Virgo",
+            "band": 1
+          },
+          {
+            "aid": 9,
+            "canonical": "Capricorn",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Aquarius",
+            "band": 1
+          },
+          {
+            "aid": 11,
+            "canonical": "Pisces",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            1,
+            0.165
+          ],
+          [
+            5,
+            0.158
+          ],
+          [
+            2,
+            0.151
+          ],
+          [
+            3,
+            0.095
+          ],
+          [
+            0,
+            0.083
+          ]
+        ],
+        "others": 0.348
+      },
+      {
+        "id": "archive-114-6-what-single-word-could-you-use-to-tell-someon",
+        "text": "Name one word that describes how you feel",
+        "category": "body",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 5,
+            "canonical": "Happy",
+            "band": 4
+          },
+          {
+            "aid": 9,
+            "canonical": "Sad",
+            "band": 3
+          },
+          {
+            "aid": 12,
+            "canonical": "Tired",
+            "band": 3
+          },
+          {
+            "aid": 7,
+            "canonical": "Hungry",
+            "band": 2
+          },
+          {
+            "aid": 0,
+            "canonical": "Angry",
+            "band": 2
+          },
+          {
+            "aid": 1,
+            "canonical": "Anxious",
+            "band": 1
+          },
+          {
+            "aid": 2,
+            "canonical": "Bored",
+            "band": 1
+          },
+          {
+            "aid": 3,
+            "canonical": "Cold",
+            "band": 1
+          },
+          {
+            "aid": 10,
+            "canonical": "Sleepy",
+            "band": 1
+          },
+          {
+            "aid": 11,
+            "canonical": "Stressed",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            5,
+            0.604
+          ],
+          [
+            9,
+            0.138
+          ],
+          [
+            12,
+            0.064
+          ],
+          [
+            7,
+            0.019
+          ],
+          [
+            0,
+            0.019
+          ]
+        ],
+        "others": 0.156
+      },
+      {
+        "id": "new-years-resolution",
+        "text": "Name a common New Year's resolution",
+        "category": "books",
+        "difficulty": 1,
+        "board": [
+          {
+            "aid": 0,
+            "canonical": "Lose weight",
+            "band": 4
+          },
+          {
+            "aid": 5,
+            "canonical": "Go to the gym",
+            "band": 3
+          },
+          {
+            "aid": 1,
+            "canonical": "Exercise more",
+            "band": 3
+          },
+          {
+            "aid": 2,
+            "canonical": "Eat healthier",
+            "band": 2
+          },
+          {
+            "aid": 49,
+            "canonical": "Earn more money",
+            "band": 2
+          },
+          {
+            "aid": 3,
+            "canonical": "Quit smoking",
+            "band": 1
+          },
+          {
+            "aid": 4,
+            "canonical": "Save money",
+            "band": 1
+          },
+          {
+            "aid": 17,
+            "canonical": "Improve physical health",
+            "band": 1
+          },
+          {
+            "aid": 37,
+            "canonical": "Quit drinking",
+            "band": 1
+          },
+          {
+            "aid": 60,
+            "canonical": "Find a partner",
+            "band": 1
+          }
+        ],
+        "crowd": [
+          [
+            0,
+            0.32
+          ],
+          [
+            5,
+            0.181
+          ],
+          [
+            1,
+            0.166
+          ],
+          [
+            2,
+            0.066
+          ],
+          [
+            49,
+            0.049
+          ]
+        ],
+        "others": 0.218
+      }
+    ],
+    "boardVersion": "02aae883aa00"
+  }
+}

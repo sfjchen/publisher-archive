@@ -1,0 +1,32 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "fermi",
+  "editionId": 159,
+  "sourceDate": "2027-01-01",
+  "sourceUrl": "https://fermi.gg/",
+  "payload": {
+    "rounds": [
+      {
+        "id": "q741",
+        "prompt": "How many couples got married in the US in 2025?",
+        "unit": "couples",
+        "answer": 2011044,
+        "source": "The Wedding Report, 2025"
+      },
+      {
+        "id": "q768",
+        "prompt": "January is the busiest month for gym sign-ups. How many Americans were members of a gym or fitness studio in 2025?",
+        "unit": "people",
+        "answer": 81000000,
+        "source": "Health & Fitness Association, 2026 report"
+      },
+      {
+        "id": "q834",
+        "prompt": "If the Hollywood Sign spelled out the whole alphabet, A to Z, how long would it be?",
+        "unit": "feet",
+        "answer": 1000,
+        "source": "Golden Globes; OpenStreetMap"
+      }
+    ]
+  }
+}

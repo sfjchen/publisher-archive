@@ -1,0 +1,251 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "worldle",
+  "editionId": "2027-01-01",
+  "sourceDate": "2027-01-01",
+  "sourceUrl": "https://cdn-assets.teuteuf.fr/data/worldle/games/2027/2027-01-01.json",
+  "payload": {
+    "countryCode": "HK",
+    "landmarkData": {
+      "landmarkCode": 445,
+      "imageCode": 2
+    },
+    "factData": {
+      "generalFactCode": 6,
+      "historyFactCode": 3
+    },
+    "bonus": {
+      "neighbours": [
+        "MO",
+        "CN"
+      ],
+      "flag": {
+        "choices": [
+          "KH",
+          "CN",
+          "VN",
+          "TW",
+          "MO",
+          "HK",
+          "LA",
+          "PH"
+        ]
+      },
+      "trivia": {
+        "facts": {
+          "mode": "true",
+          "choices": [
+            "inCommonwealth",
+            "antarcticTreaty",
+            "hasUnescoSite",
+            "noStandingArmy"
+          ],
+          "answer": "antarcticTreaty"
+        },
+        "general": {
+          "question": "The name Hong Kong is usually translated from Chinese as 'Fragrant _______'.",
+          "choices": [
+            "Mountain",
+            "Harbour",
+            "River",
+            "Garden"
+          ],
+          "answer": "Harbour"
+        },
+        "history": {
+          "question": "After 156 years of British rule, sovereignty over Hong Kong was handed over to China at midnight on 1 July _______.",
+          "choices": [
+            "1984",
+            "1999",
+            "1997",
+            "2000"
+          ],
+          "answer": "1997"
+        }
+      },
+      "landmark": {
+        "landmarkCode": 445,
+        "imageCode": 2,
+        "name": "Tian Tan Buddha",
+        "imageChoices": [
+          {
+            "landmarkCode": 2,
+            "imageCode": 2,
+            "countryCode": "AF",
+            "name": "Herat Citadel"
+          },
+          {
+            "landmarkCode": 826,
+            "imageCode": 1,
+            "countryCode": "VC",
+            "name": "La Soufriere"
+          },
+          {
+            "landmarkCode": 921,
+            "imageCode": 1,
+            "countryCode": "TW",
+            "name": "Chiang Kai-Shek Memorial Hall"
+          },
+          {
+            "landmarkCode": 445,
+            "imageCode": 2,
+            "countryCode": "HK",
+            "name": "Tian Tan Buddha"
+          }
+        ],
+        "nameChoices": [
+          {
+            "landmarkCode": 1018,
+            "imageCode": 1,
+            "countryCode": "VA",
+            "name": "Gardens of Vatican City"
+          },
+          {
+            "landmarkCode": 857,
+            "imageCode": 2,
+            "countryCode": "SG",
+            "name": "Marina Bay Sands"
+          },
+          {
+            "landmarkCode": 433,
+            "imageCode": 2,
+            "countryCode": "HT",
+            "name": "Sans-Soucis Palace"
+          },
+          {
+            "landmarkCode": 445,
+            "imageCode": 2,
+            "countryCode": "HK",
+            "name": "Tian Tan Buddha"
+          },
+          {
+            "landmarkCode": 781,
+            "imageCode": 1,
+            "countryCode": "PR",
+            "name": "Cabo Rojo"
+          },
+          {
+            "landmarkCode": 758,
+            "imageCode": 2,
+            "countryCode": "PE",
+            "name": "Machu Picchu"
+          },
+          {
+            "landmarkCode": 975,
+            "imageCode": 1,
+            "countryCode": "UA",
+            "name": "Golden Gate"
+          },
+          {
+            "landmarkCode": 373,
+            "imageCode": 1,
+            "countryCode": "GE",
+            "name": "Narikala Fortress"
+          }
+        ]
+      },
+      "emblem": {
+        "choices": [
+          "GY",
+          "HU",
+          "CK",
+          "MO",
+          "HK",
+          "GB",
+          "EE",
+          "GD"
+        ]
+      },
+      "spokenLanguages": {
+        "languages": [
+          {
+            "code": "yue",
+            "name": "Yue Chinese (Cantonese)",
+            "percentage": 88.9,
+            "phrase": "我個名叫"
+          },
+          {
+            "code": "eng",
+            "name": "English",
+            "percentage": 4.3,
+            "phrase": "My name is"
+          }
+        ],
+        "choices": [
+          {
+            "code": "yue",
+            "name": "Yue Chinese (Cantonese)"
+          },
+          {
+            "code": "mnk",
+            "name": "Mandinka"
+          },
+          {
+            "code": "tem",
+            "name": "Temne"
+          },
+          {
+            "code": "eng",
+            "name": "English"
+          },
+          {
+            "code": "nde",
+            "name": "Ndebele"
+          },
+          {
+            "code": "kok",
+            "name": "Konkani"
+          },
+          {
+            "code": "dyo",
+            "name": "Jola-Fogny"
+          },
+          {
+            "code": "xsb",
+            "name": "Sambal"
+          }
+        ]
+      },
+      "gdp": {
+        "perCapita": 60322,
+        "bracket": "$60K - $90K"
+      },
+      "populationCurrency": {
+        "population": {
+          "value": 7498100,
+          "bracket": "5 - 8 million",
+          "choices": [
+            "< 3 million",
+            "3 - 5 million",
+            "5 - 8 million",
+            "8+ million"
+          ]
+        },
+        "currency": {
+          "name": "Dollar",
+          "choices": [
+            "Won",
+            "Yuan",
+            "Dollar",
+            "Rupee"
+          ]
+        }
+      },
+      "area": {
+        "choices": [
+          {
+            "code": "MO",
+            "name": "Macau",
+            "size": 30
+          },
+          {
+            "code": "HK",
+            "name": "Hong Kong",
+            "size": 2755
+          }
+        ],
+        "largestCode": "HK"
+      }
+    }
+  }
+}

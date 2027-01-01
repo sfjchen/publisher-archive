@@ -1,0 +1,365 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "statlas",
+  "editionId": 35,
+  "sourceDate": "2027-01-01",
+  "sourceUrl": "https://geographido.com/statlas",
+  "payload": {
+    "quizRamp": [
+      [
+        0.9,
+        0.91,
+        0.98
+      ],
+      [
+        0.73,
+        0.77,
+        0.98
+      ],
+      [
+        0.52,
+        0.58,
+        0.94
+      ],
+      [
+        0.27,
+        0.28,
+        0.7
+      ]
+    ],
+    "rounds": [
+      {
+        "answer": {
+          "id": "local-plants-papaver",
+          "name": "Poppy species",
+          "definition": "How many species of the genus Papaver are native to each botanical region: a country, or a state or province of a large one.",
+          "legend": [
+            "0 species",
+            "16 species or more"
+          ],
+          "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+          "licence": "CC BY 3.0",
+          "group": "plants"
+        },
+        "choices": [
+          {
+            "id": "local-plants-papaver",
+            "name": "Poppy species",
+            "definition": "How many species of the genus Papaver are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "16 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          },
+          {
+            "id": "local-near-world-cup-winner",
+            "name": "Distance to a World Cup-winning country",
+            "definition": "Straight-line distance to the nearest World Cup-winning country. Men’s football. England won in 1966, and the whole United Kingdom counts.",
+            "legend": [
+              "0 km",
+              "8,300 km or more"
+            ],
+            "source": "Natural Earth and Wikidata",
+            "licence": "public domain",
+            "group": "distance"
+          },
+          {
+            "id": "agave",
+            "name": "Agave fields",
+            "definition": "Share of the land harvested for agave fibre, 2020.",
+            "legend": [
+              "0% of the land",
+              "0.12% of the land or more"
+            ],
+            "source": "CROPGRIDS v1.07 (Tang et al. 2024)",
+            "licence": "CC BY 4.0"
+          },
+          {
+            "id": "local-plants-magnolia",
+            "name": "Magnolia species",
+            "definition": "How many species of the genus Magnolia are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "34 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-diversity-hystricidae",
+          "name": "Old World porcupine species",
+          "definition": "Number of species in Hystricidae whose mapped ranges include this place. Excludes humans and marine mammals. Places without data stay flat.",
+          "legend": [
+            "0 species",
+            "2 species or more"
+          ],
+          "source": "Faurby et al., PHYLACINE 1.2",
+          "licence": "CC0",
+          "group": "wildlife",
+          "focus": {
+            "lat": -1.3,
+            "lon": 36.7
+          }
+        },
+        "choices": [
+          {
+            "id": "lang-cariban-languages",
+            "name": "Cariban languages (one location each)",
+            "definition": "Glottolog marks each language at one location, however widely people use it. This map covers the Cariban family of northern South America. Taller columns mean more distinct languages per 10,000 km², smoothed over about 120 km.",
+            "legend": [
+              "0 per 10,000 km²",
+              "0.32 per 10,000 km² or more"
+            ],
+            "source": "Glottolog",
+            "licence": "CC BY 4.0"
+          },
+          {
+            "id": "local-diversity-hystricidae",
+            "name": "Old World porcupine species",
+            "definition": "Number of species in Hystricidae whose mapped ranges include this place. Excludes humans and marine mammals. Places without data stay flat.",
+            "legend": [
+              "0 species",
+              "2 species or more"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": -1.3,
+              "lon": 36.7
+            }
+          },
+          {
+            "id": "sheep",
+            "name": "Sheep per km²",
+            "definition": "Sheep per square kilometre, 2015.",
+            "legend": [
+              "0 per km²",
+              "90 per km² or more"
+            ],
+            "source": "Gridded Livestock of the World 4, FAO",
+            "licence": "CC0"
+          },
+          {
+            "id": "pm-industry",
+            "name": "Fine particles from factories",
+            "definition": "Tonnes a year of fine particles (PM2.5) from fuel burned in factories (EDGAR sector IND), for each square kilometre, 2022.",
+            "legend": [
+              "0 tonnes per km²",
+              "1.3 tonnes per km² or more"
+            ],
+            "source": "EDGAR v8.1 air pollutants, European Commission JRC",
+            "licence": "CC BY 4.0"
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-near-cricket-final",
+          "name": "Distance to a Cricket World Cup final host",
+          "definition": "Straight-line distance to the nearest Cricket World Cup final host. The cities where a men's 50-over World Cup was decided, up to Ahmedabad in 2023.",
+          "legend": [
+            "0 km",
+            "6,300 km or more"
+          ],
+          "source": "International Cricket Council",
+          "licence": "",
+          "group": "distance"
+        },
+        "choices": [
+          {
+            "id": "local-families-1000",
+            "name": "Language families within 1,000 km",
+            "definition": "How many different language families have a language marked within 1,000 km. A language with no known relatives counts as a family. Glottolog marks each language at one location and includes extinct ones.",
+            "legend": [
+              "0 families",
+              "37 families or more"
+            ],
+            "source": "Glottolog",
+            "licence": "CC BY 4.0",
+            "group": "earth"
+          },
+          {
+            "id": "local-plants-philodendron",
+            "name": "Philodendron species",
+            "definition": "How many species of the genus Philodendron are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "133 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          },
+          {
+            "id": "local-near-cricket-final",
+            "name": "Distance to a Cricket World Cup final host",
+            "definition": "Straight-line distance to the nearest Cricket World Cup final host. The cities where a men's 50-over World Cup was decided, up to Ahmedabad in 2023.",
+            "legend": [
+              "0 km",
+              "6,300 km or more"
+            ],
+            "source": "International Cricket Council",
+            "licence": "",
+            "group": "distance"
+          },
+          {
+            "id": "local-plants-only-share",
+            "name": "Share of plants found nowhere else",
+            "definition": "Percentage of the native plant species that grow wild in this botanical region and no other: a country, or a state or province of a large one.",
+            "legend": [
+              "0%",
+              "68% or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-near-wild-loxodonta-africana",
+          "name": "Distance to an African elephant",
+          "definition": "Straight-line distance to the nearest place where Loxodonta africana lives wild. Measured to the edge of its present range, not to zoos.",
+          "legend": [
+            "0 km",
+            "10,300 km or more"
+          ],
+          "source": "Faurby et al., PHYLACINE 1.2",
+          "licence": "CC0",
+          "group": "distance"
+        },
+        "choices": [
+          {
+            "id": "local-range-castor-fiber",
+            "name": "Eurasian beaver range",
+            "definition": "Percentage of land within 350 km in the mapped range of Castor fiber. This measures range, not abundance.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 59,
+              "lon": 34.4
+            }
+          },
+          {
+            "id": "local-snodp",
+            "name": "Snow depth",
+            "definition": "Average depth of snow on the ground. Based on 2001–2020 averages. Places without data stay flat.",
+            "legend": [
+              "0 cm",
+              "38.67 cm or more"
+            ],
+            "source": "NASA POWER MERRA-2",
+            "licence": "NASA open data",
+            "group": "earth"
+          },
+          {
+            "id": "local-near-wild-loxodonta-africana",
+            "name": "Distance to an African elephant",
+            "definition": "Straight-line distance to the nearest place where Loxodonta africana lives wild. Measured to the edge of its present range, not to zoos.",
+            "legend": [
+              "0 km",
+              "10,300 km or more"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "distance"
+          },
+          {
+            "id": "local-range-hippopotamus-amphibius",
+            "name": "Hippopotamus range",
+            "definition": "Percentage of land within 350 km in the mapped range of Hippopotamus amphibius. This measures range, not abundance.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": -8.9,
+              "lon": 27.1
+            }
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-grows-pinus-sibirica",
+          "name": "Where the Siberian pine grows wild",
+          "definition": "Percentage of the land within 350 km in a botanical region where Pinus sibirica is native. Places it was brought to do not count.",
+          "legend": [
+            "0%",
+            "100%"
+          ],
+          "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+          "licence": "CC BY 3.0",
+          "group": "plants"
+        },
+        "choices": [
+          {
+            "id": "local-near-plate-pacific",
+            "name": "Distance to the Pacific Plate",
+            "definition": "Straight-line distance to the Pacific Plate. One of the Earth’s tectonic plates.",
+            "legend": [
+              "0 km",
+              "11,000 km or more"
+            ],
+            "source": "Bird 2003, PB2002",
+            "licence": "ODC-By",
+            "group": "distance"
+          },
+          {
+            "id": "local-plants-lamiaceae",
+            "name": "Mint family species",
+            "definition": "How many species of the family Lamiaceae are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "249 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          },
+          {
+            "id": "local-near-louvre",
+            "name": "Distance to a Louvre museum",
+            "definition": "Straight-line distance to the nearest Louvre museum. The Louvre in Paris and its museums in Lens and Abu Dhabi.",
+            "legend": [
+              "0 km",
+              "11,000 km or more"
+            ],
+            "source": "Musée du Louvre and Wikidata",
+            "licence": "",
+            "group": "distance"
+          },
+          {
+            "id": "local-grows-pinus-sibirica",
+            "name": "Where the Siberian pine grows wild",
+            "definition": "Percentage of the land within 350 km in a botanical region where Pinus sibirica is native. Places it was brought to do not count.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          }
+        ]
+      }
+    ]
+  }
+}

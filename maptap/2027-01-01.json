@@ -1,0 +1,150 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "maptap",
+  "editionId": 924,
+  "sourceDate": "2027-01-01",
+  "sourceUrl": "https://maptap.gg/data/this_day_in_history/January1.js",
+  "payload": {
+    "cities": [
+      {
+        "id": "2027-01-01-granstrom",
+        "title": "Queen of the Polar Bears",
+        "name": "Vancouver, British Columbia, Canada",
+        "orangeText": "Stanley Park is bigger than Central Park.",
+        "showTriviaPicture": "./assets/January1/ivy1.jpeg",
+        "credit": "Tom Backman / The Spectrum",
+        "p2": "./assets/January1/ivy1.jpeg",
+        "c2": "Tom Backman / The Spectrum",
+        "p3": "./assets/January1/ivy2.jpeg",
+        "c3": "BC Women in Sport",
+        "p4": "./assets/January1/ivy2.jpeg",
+        "c4": "BC Women in Sport",
+        "lat": 49.2827,
+        "lng": -123.1207,
+        "labelLat": 45,
+        "labelLng": -135,
+        "trivia": "Ivy Granstrom, born September 28, 1911. When she was a baby, she had some sort of infection that was affecting her eyes. The doctor said it was only a cold. Within days, she was blind in one eye, and the sight in the other faded as she grew up. (p)By 1928, she was legally blind. On New Year's Day 1928, Ivy joined the Polar Bear Club, a group of Vancouver swimmers who go into the freezing water of English Bay every January 1. She was 16. That started an annual tradition for her ... she went back every year. (p)When Ivy was 60, a car crash severely damaged her back. A doctor told her she'd spend the rest of her life in a wheelchair. \"I told him to forget it\". She started walking. Then jogging. At 68, she started racing. (p)How do you run a race if you're blind? She would hold onto one end of a cloth band while a sighted guide ran beside her holding the other. By the time she was 86, she held 19 world records for her age group (for women 85-89, she held the record for the fastest mile for more than 25 years).(p)She never missed a New Year's Day swim. Vancouver called her the Queen of the Polar Bears, and every year, she got to go in first.(n)(n)Today, January 1, 2003, Ivy plunged into the 46°F waters of English Bay. She was 91 years old, and it was her 76th consecutive Polar Bear Swim.(n)(n)\"If God is willing, I am.\"",
+        "sources": [
+          "https://evelazarus.com/ivy-granstrom-queen-of-the-polar-bears/",
+          "https://dailyhive.com/vancouver/history-vancouver-polar-bear-swim-peter-pantages",
+          "https://fingerlakesrunners.org/race/hartshorne-masters-mile-2025/"
+        ]
+      },
+      {
+        "id": "2027-01-01-basil",
+        "title": "The Coin in the Cake",
+        "name": "Kayseri, Türkiye",
+        "orangeText": "Sits below a 3,917-meter volcano.",
+        "showTriviaPicture": "./assets/January1/basil1.jpeg",
+        "credit": "Public domain",
+        "p2": "./assets/January1/basil1.jpeg",
+        "c2": "Public domain",
+        "p3": "./assets/January1/basil2.jpeg",
+        "c3": "Dosseman / CC BY-SA 4.0",
+        "p4": "./assets/January1/basil2.jpeg",
+        "c4": "Dosseman / CC BY-SA 4.0",
+        "lat": 38.7322,
+        "lng": 35.4853,
+        "labelLat": 27,
+        "labelLng": 28,
+        "trivia": "Basil of Caesarea, born ~330 CE in what is now Kayseri, Türkiye. He grew up in a wealthy Christian family, and he was highly educated. In 368, the region was struck by a terrible famine. Basil set out food for the hungry, and served them with his own hands.(p) In 370, he became the bishop of Caesarea. He built a small town outside the city, where the poor could get food, travelers could find shelter, and the sick could receive medical care. Gregory called it \"the new city\". All of this so far we know is true ... on this next part, it's unclear where the history stops and the legend begins.(p)There was a powerful ruler threatening the city and demanding that Caesarea surrender their wealth. Basil asked everyone to gather their gold coins and jewelry to save the city. But the threat passed, and Basil had collected all this wealth. He had no idea which valuables belonged to which families.(p)He decided to have the gold and jewelry baked into loaves of bread, and then he distributed them among the families. Miraculously, when each family cut open its loaf, they found their own possessions inside.(p)Basil died on January 1, 379, and today is his feast day. Today, Greek families will celebrate New Year's Day by baking a sweet cake called a 'vasilopita' (translation: \"Basil's pie\"), with a single coin hidden inside. Whoever finds the coin is believed to have good fortune in the coming year. Many Greek children receive gifts from Saint Basil today, New Year's Day. Καλή Χρονιά, Greece!",
+        "sources": [
+          "https://www.newadvent.org/fathers/310243.htm",
+          "https://aleteia.org/2023/07/18/when-st-basil-hid-a-coin-in-a-cake",
+          "https://en.wikipedia.org/wiki/Vasilopita"
+        ]
+      },
+      {
+        "id": "2027-01-01-hieu",
+        "title": "The Fishing Boat",
+        "name": "Da Nang, Vietnam",
+        "orangeText": "Its Dragon Bridge breathes real fire, on weekends.",
+        "showTriviaPicture": "./assets/January1/hieu1.jpeg",
+        "credit": "Sciacchitano / CC BY-SA 3.0",
+        "p2": "./assets/January1/hieu2.jpeg",
+        "c2": "PH2 Phil Eggman / US Navy",
+        "p3": "./assets/January1/hieu2.jpeg",
+        "c3": "PH2 Phil Eggman / US Navy",
+        "p4": "./assets/January1/hieu3.jpeg",
+        "c4": "South Australia Club International",
+        "lat": 16.0678,
+        "lng": 108.2208,
+        "labelLat": 35,
+        "labelLng": 87,
+        "trivia": "Hieu Van Le, born January 1, 1954, in Quang Tri, Vietnam. The country was in the middle of its war for independence. Hieu's father was killed before he was born. After the fall of Saigon in 1975, two of his brothers were sent to \"re-education\" camps.(p)In 1977, Hieu and his wife, Lan, fled Vietnam on a wooden fishing boat with ~50 other refugees. Their captain became lost and Hieu took over the navigation. They reached Malaysia, but the authorities didn't want any more refugees. They kept towing their boat back out to sea. Eventually, they all abandoned their boat and swam ashore.(p)After months in a refugee camp, they set out for Australia. The trip was treacherous, with violent storms threatening to sink their boat. But they arrived in Darwin Harbour in November 1977. They had no idea how the Australians would receive them. A little motorboat emerged from the morning mist ... an Australian on board raised his beer and shouted, \"G'day, mate! Welcome to Australia!\"(p)Hieu and Lan settled in Adelaide. Hieu had a degree in economics from Vietnam ... but Australia wouldn't recognize it. So he went back to college, got another degree, and then worked investigating corporate misconduct. He fell in love with Australian cricket, and named his two sons after Australian cricketers.(p)In 2014, 37 years after arriving in Australia as a penniless refugee, Hieu was sworn in as the Governor of South Australia. He was the first Vietnamese-born person to hold a job like that, anywhere outside Vietnam.",
+        "sources": [
+          "https://www.abc.net.au/news/2014-06-26/gday-mate-greeting-for-vietnam-refugee-who-rose-to-sa-governor/5552828",
+          "https://www.sbs.com.au/news/article/former-refugee-hieu-van-le-assumes-role-as-sa-governor/qffy2s5vk",
+          "https://en.wikipedia.org/wiki/Hieu_Van_Le"
+        ]
+      },
+      {
+        "id": "2027-01-01-calendar",
+        "title": "The First of January",
+        "name": "Zaragoza, Spain",
+        "orangeText": "Its name comes from Caesar Augustus.",
+        "showTriviaPicture": "./assets/January1/calendar1.jpeg",
+        "credit": "MapTap",
+        "p2": "./assets/January1/calendar1.jpeg",
+        "c2": "MapTap",
+        "p3": "./assets/January1/calendar3.jpeg",
+        "c3": "Falconaumanni / CC BY-SA 3.0",
+        "p4": "./assets/January1/calendar4.jpeg",
+        "c4": "MapTap",
+        "p5": "./assets/January1/calendar4.jpeg",
+        "c5": "MapTap",
+        "lat": 41.6488,
+        "lng": -0.8891,
+        "labelLat": 40,
+        "labelLng": -30,
+        "trivia": "HAPPY NEW YEAR!! (n)(n)Why is January 1st the start of the new year? Why not June, or July, or Joctober? Joctober is my favorite month. For most ancient civilizations, the new year began in the spring, as nature was waking up from a winter hibernation. But our new year is in the middle of winter.(p)More than 2000 years ago, January wasn't the first month of the year. If you look at the month names, it kind of leaps out at you ... \"September\" starts with \"Sept\", which means 7. September is the 9th month. \"October\" has \"Oct\", which means 8, but October is our 10th month. (p)In other words, the new year used to start in March, in early spring. (n)(n)In 154 BCE, the people of Segeda (in modern-day Spain) began building an enormous wall around their city. Rome ordered them to stop, arguing that they were violating a peace treaty. The people of Segeda pointed out that the treaty prohibited them from building new cities, but there was no provision preventing them from building walls around existing cities. This made Rome mad, and so Rome declared war.(p)But there was a logistical problem ... Rome elected its leaders every year, and they took power in March. No one in Rome wanted to wait until March. So they decided the leaders would take power 2 months earlier. In January. And that became the beginning of the year.(n)(n)So why are you celebrating New Year's today, January 1, in the middle of winter? So Rome can raise an army two months earlier, and attack Segeda in the spring of 153 BCE. ",
+        "sources": [
+          "https://penelope.uchicago.edu/encyclopaedia_romana/calendar/consuls.html",
+          "https://www.livius.org/sources/content/appian/appian-the-spanish-wars/appian-the-spanish-wars-9/",
+          "https://en.wikipedia.org/wiki/Segeda"
+        ]
+      },
+      {
+        "id": "2027-01-01-nakajima",
+        "title": "The Man in the Suit",
+        "name": "Tsuruoka, Japan",
+        "orangeText": "Its aquarium holds a world record, for jellyfish.",
+        "showTriviaPicture": "./assets/January1/godzilla1.jpeg",
+        "credit": "The Hollywood Reporter",
+        "p2": "./assets/January1/godzilla1.jpeg",
+        "c2": "The Hollywood Reporter",
+        "p3": "./assets/January1/godzilla2.jpeg",
+        "c3": "Sky News",
+        "p4": "./assets/January1/godzilla3.jpeg",
+        "c4": "Instagram / prehistoric.park",
+        "lat": 38.7272,
+        "lng": 139.8267,
+        "labelLat": 32,
+        "labelLng": 165,
+        "trivia": "Haruo Nakajima, born January 1, 1929, in Sakata, Japan. He grew up and became a stuntman. He was in samurai movies and war films. (p)In 1954, a Japanese film studio (Toho) was making a movie about a huge monster named Godzilla that had been awakened by nuclear weapons. The filmmakers couldn't afford stop-motion animation ... so they built a miniature Tokyo, and hired Haruo to walk through it in a monster costume.(p)Haruo wanted to be an authentic monster ... so where do you study what a monster might move like? He went to the Tokyo Zoo and studied the reptiles, but they didn't move very much. So he watched how elephants walked, planting their feet flat on the ground. He studied how the bears moved their arms.(p)The original Godzilla costume weighed ~220 pounds (100kg). It was difficult to see out of, and temperatures inside reached 140°F (60°C). \"It was a very solitary feeling inside that suit.\"(n)(n)The movie was a massive hit. Over the next 18 years, Haruo played Godzilla in 12 consecutive movies. But ~ no one knew who he was. When his career as Godzilla ended in 1972, he went to work at a bowling alley.(p)Decades later, Haruo began traveling to fan conventions around the world. Here, he was famous. He traveled to America ~a dozen times, and it was his favorite thing to do. Fans lined up to meet him.",
+        "sources": [
+          "https://www.nippon.com/en/views/b04002/",
+          "https://www.cbsnews.com/news/original-godzilla-actor-keeping-monstrous-legacy-alive/",
+          "https://kotaku.com/secrets-from-the-man-inside-the-godzilla-suit-1640218985"
+        ]
+      }
+    ],
+    "readOrder": [
+      "2027-01-01-granstrom",
+      "2027-01-01-basil",
+      "2027-01-01-hieu",
+      "2027-01-01-calendar",
+      "2027-01-01-nakajima"
+    ],
+    "scoring": {
+      "_comment": "Round-scoring floors read at runtime by web (index.html/beta.html via js/scoring-config.js) AND iOS (ScoringConfig.swift). Edit roundScoring below to change scoring on BOTH platforms at once — no app release needed. Clients fall back to their built-in defaults (country 25 / continent 10 / cap 80) if this file is unreachable. iOS only picks up changes once a build containing ScoringConfig.swift is live and adopted.",
+      "version": 2,
+      "updated": "2026-06-19",
+      "roundScoring": {
+        "countryFloor": 25,
+        "continentFloor": 10,
+        "scoreCap": 80
+      }
+    }
+  }
+}
