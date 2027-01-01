@@ -7742,10 +7742,10 @@
   },
   "kabloom": {
    "scripts": [
-    "/assets/HotRockPlay-CUHYhrsf.js",
-    "/assets/gamePages-CR8wHYx6.js",
-    "/assets/index-dmnGXCCQ.js",
-    "/assets/refused-C8o9Eelq.js",
+    "/assets/HotRockPlay-CV0TYkGI.js",
+    "/assets/gamePages-8tfdPLoW.js",
+    "/assets/index-CojiXp75.js",
+    "/assets/refused-C3pfySvv.js",
     "/assets/skins-CCBhRXWa.js"
    ],
    "stylesheets": [
@@ -11428,7 +11428,7 @@
     ]
    },
    "scriptTokens": {
-    "/assets/HotRockPlay-CUHYhrsf.js": [
+    "/assets/HotRockPlay-CV0TYkGI.js": [
      "/api/hotrock-feedback",
      "/api/hotrock/human",
      "/api/hotrock/verify",
@@ -11439,7 +11439,7 @@
      "miss",
      "streak"
     ],
-    "/assets/gamePages-CR8wHYx6.js": [
+    "/assets/gamePages-8tfdPLoW.js": [
      "/api/feedback",
      "/api/level2",
      "/api/themes",
@@ -11452,7 +11452,7 @@
      "streak",
      "warm"
     ],
-    "/assets/index-dmnGXCCQ.js": [
+    "/assets/index-CojiXp75.js": [
      "/api/ad",
      "/api/box",
      "/api/category",
@@ -11492,7 +11492,7 @@
      "streak",
      "warm"
     ],
-    "/assets/refused-C8o9Eelq.js": [
+    "/assets/refused-C3pfySvv.js": [
      "/api/check",
      "/api/check-new",
      "/api/check-text",
@@ -11947,15 +11947,15 @@
   },
   "orbs": {
    "scripts": [
-    "/assets/RootErrorBoundary-DuCHh7o6.js",
-    "/assets/main-Q3lfBeu2.js"
+    "/assets/RootErrorBoundary-DqXiLNx8.js",
+    "/assets/main-yfr4n__g.js"
    ],
    "stylesheets": [
-    "/assets/RootErrorBoundary-DrvIiT43.css",
-    "/assets/main-CeihvkVt.css"
+    "/assets/RootErrorBoundary-B18eEEhy.css",
+    "/assets/main-jz5QGbyN.css"
    ],
    "cssRules": {
-    "/assets/RootErrorBoundary-DrvIiT43.css": [
+    "/assets/RootErrorBoundary-B18eEEhy.css": [
      "#root",
      "*",
      ".account-history-summary-notice",
@@ -12193,10 +12193,11 @@
      ".marker-blank",
      ".marker-image-desktop-float-left",
      ".marker-image-inline",
+     ".marker-image-toggle",
      ".marker-video-player",
-     ".marker-video-toggle",
-     ".marker-video-toggle:focus-visible",
-     ".marker-video-toggle:hover",
+     ".marker-video-toggle,.marker-image-toggle",
+     ".marker-video-toggle:focus-visible,.marker-image-toggle:focus-visible",
+     ".marker-video-toggle:hover,.marker-image-toggle:hover",
      ".mask-hint",
      ".mask-hint.active",
      ".mask-hint.active.shake-in",
@@ -12387,7 +12388,7 @@
      "input,button,textarea,select",
      "strong"
     ],
-    "/assets/main-CeihvkVt.css": [
+    "/assets/main-jz5QGbyN.css": [
      ".about-content .about-email",
      ".about-discord-link",
      ".about-social-link",
@@ -12835,17 +12836,17 @@
      ":is([data-puzzle-id=flagments--v1001],[data-puzzle-id=flagments]) .bijection-strip-placeholder",
      ":is([data-puzzle-id=flagments--v1001],[data-puzzle-id=flagments]) .bijection-strip-slot",
      ":is([data-puzzle-id=flagments--v1001],[data-puzzle-id=flagments]) img[src*=\"/flagments/field-\"]",
-     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes--v1001]) .bijection-blob-b .bijection-blob-cards",
-     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes--v1001]) .bijection-blob-b .bijection-card-slot",
-     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes--v1001]) .bijection-container",
-     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes--v1001]) .bijection-pair-text .marker-image",
-     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes--v1001]) .bijection-pair:not(.wrong,.neutral,.miss",
-     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes--v1001]) .bijection-strip",
-     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes--v1001]) .bijection-strip-arrow",
-     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes--v1001]) .bijection-strip-slot",
-     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes--v1001]) .tile-header-explanation>p:nth-child(2)",
-     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes--v1001]) :is(.bijection-blob-b,.bijection-strip)",
-     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes--v1001]) :is(.bijection-blob-b,.bijection-strip-sl",
+     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes-ii]) .bijection-blob-b .bijection-blob-cards",
+     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes-ii]) .bijection-blob-b .bijection-card-slot",
+     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes-ii]) .bijection-container",
+     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes-ii]) .bijection-pair-text .marker-image",
+     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes-ii]) .bijection-pair:not(.wrong,.neutral,.missed) ",
+     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes-ii]) .bijection-strip",
+     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes-ii]) .bijection-strip-arrow",
+     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes-ii]) .bijection-strip-slot",
+     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes-ii]) .tile-header-explanation>p:nth-child(2)",
+     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes-ii]) :is(.bijection-blob-b,.bijection-strip)",
+     ":is([data-puzzle-id=house-style-ii],[data-puzzle-id=different-strokes-ii]) :is(.bijection-blob-b,.bijection-strip-slot-b",
      ":is([data-puzzle-id=math-symbols],[data-puzzle-id=math-symbols-ii],[data-puzzle-id=math-symbols-iii]) .bijection-contain",
      ":is([data-puzzle-id=named-after-someone],[data-puzzle-id=cheese-or-disease-ii]) .cat-btn-with-count",
      ":is([data-puzzle-id=named-after-someone],[data-puzzle-id=cheese-or-disease-ii]) .cat-popover",
@@ -12939,7 +12940,7 @@
      "[data-puzzle-id=coast-check] .cat-btn-content-stacked",
      "[data-puzzle-id=coast-check] .cat-btn-icon",
      "[data-puzzle-id=different-strokes] .tile-header-explanation>p:nth-child(2)",
-     "[data-puzzle-id=figure-it-out--v3001] .bijection-pair.wrong .bijection-pair-etymology>.block-para:first-child",
+     "[data-puzzle-id=figure-it-out-ix] .bijection-pair.wrong .bijection-pair-etymology>.block-para:first-child",
      "[data-puzzle-id=five-oclock-shadow] .cat-list",
      "[data-puzzle-id=five-oclock-shadow] .cat-list .cat-btn",
      "[data-puzzle-id=five-oclock-shadow] .cat-list .cat-btn-icon",
@@ -13197,7 +13198,7 @@
     ]
    },
    "scriptTokens": {
-    "/assets/RootErrorBoundary-DuCHh7o6.js": [
+    "/assets/RootErrorBoundary-DqXiLNx8.js": [
      "/api/auth/claim-profile",
      "/api/auth/me",
      "/api/beta/status",
@@ -13205,7 +13206,7 @@
      "STATS_RELEASE",
      "close"
     ],
-    "/assets/main-Q3lfBeu2.js": [
+    "/assets/main-yfr4n__g.js": [
      "ACTIVE_TIME_BUCKET_MS",
      "ACTIVE_TIME_CAP_MS",
      "ACTIVE_TIME_MAX_BUCKET",
@@ -14542,57 +14543,57 @@
   },
   "crowdict": {
    "scripts": [
-    "/assets/_game-wABiJVST.js",
-    "/assets/app-store-badge-D7VRaxV0.js",
-    "/assets/art-eNAhB2RF.js",
-    "/assets/card-menu-button-C3ZcerX0.js",
-    "/assets/chunk-failed-BrCCkHKm.js",
-    "/assets/client-B22jJ0_D.js",
-    "/assets/countdown-DXOdR_zw.js",
-    "/assets/crowd-tier-Sgyn2GSV.js",
-    "/assets/crowdict-daily-DVUn50yH.js",
-    "/assets/dailies-DtrIOk6X.js",
-    "/assets/daily-stats-BlMcO9an.js",
-    "/assets/draft-entry-CwzyHKjD.js",
-    "/assets/edition-footer-BeP4O9xr.js",
-    "/assets/edition-nav-Cf-TO6qV.js",
-    "/assets/edition-site-header-mfYqaums.js",
-    "/assets/entry-app-04J7FLkE.js",
-    "/assets/entry-shared-2ICTiMvA.js",
-    "/assets/hero-guide-Lesh-SIw.js",
+    "/assets/_game-D2w7tDmr.js",
+    "/assets/app-store-badge-Ck2_x13H.js",
+    "/assets/art-C1LWoA1g.js",
+    "/assets/card-menu-button-DXHwJFYD.js",
+    "/assets/chunk-failed-DbaYSmDL.js",
+    "/assets/client-D4Sl9tcT.js",
+    "/assets/countdown-p8r3bWoi.js",
+    "/assets/crowd-tier-Bj4KimG3.js",
+    "/assets/crowdict-daily-CiagnyCl.js",
+    "/assets/dailies-Bj1AmTSk.js",
+    "/assets/daily-stats-CLv2Uc2a.js",
+    "/assets/draft-entry-tEBpRNO3.js",
+    "/assets/edition-footer-ChRO_y18.js",
+    "/assets/edition-nav-dtAq4_0C.js",
+    "/assets/edition-site-header-LyMm6rc_.js",
+    "/assets/entry-app-DZxtVTlG.js",
+    "/assets/entry-shared-BfgaEQK4.js",
+    "/assets/hero-guide-Cl88vHF9.js",
     "/assets/home-card-BvKzYx2I.js",
-    "/assets/home-faq-elm4GgQ6.js",
-    "/assets/home-sections-VVxwg2ej.js",
-    "/assets/icons-BWdyjJ97.js",
-    "/assets/intro-actions-B96yx7rx.js",
-    "/assets/main-C7KuRX-w.js",
-    "/assets/mascot-DtJPbYdm.js",
-    "/assets/open-C0AVfXTB.js",
-    "/assets/party-link-D7WikOwm.js",
-    "/assets/party-standby-later-C239mVkr.js",
-    "/assets/play-client-B4GBVopf.js",
-    "/assets/play-row-BxItsFBp.js",
-    "/assets/play-setup-CJUyCApJ.js",
-    "/assets/player-avatar-CKagExYn.js",
-    "/assets/profile-entry-DOn4FZIW.js",
-    "/assets/result-schema-2shft2bt.js",
+    "/assets/home-faq-B3tlzz0y.js",
+    "/assets/home-sections-DhOnzj7f.js",
+    "/assets/icons-B6Q6Mldn.js",
+    "/assets/intro-actions-DPz7GVAD.js",
+    "/assets/main-CtXRS0C0.js",
+    "/assets/mascot-DGZBvMfR.js",
+    "/assets/open-DpCVpc2q.js",
+    "/assets/party-link-np2GSPcd.js",
+    "/assets/party-standby-later-hfjlRan_.js",
+    "/assets/play-client-D8TZq2jc.js",
+    "/assets/play-row-COLXN6ju.js",
+    "/assets/play-setup-DwZaYSRT.js",
+    "/assets/player-avatar-BSd_ZyR7.js",
+    "/assets/profile-entry-BQ9WIzcv.js",
+    "/assets/result-schema-C9W3ybaD.js",
     "/assets/rolldown-runtime-Dw2cE7zH.js",
-    "/assets/route-DGN0WkMC.js",
-    "/assets/save-provider-D5_gDrsH.js",
+    "/assets/route-zp8XbiD4.js",
+    "/assets/save-provider-BrU696Y5.js",
     "/assets/scoring-pref-DigHb629.js",
-    "/assets/slot-Cu28bcww.js",
-    "/assets/sound-gate-C05k6PI7.js",
-    "/assets/stage-game-Bi5xNaDD.js",
-    "/assets/stage-toggle-DBm2IGyO.js",
-    "/assets/start-card-frame-BMTxBf87.js",
-    "/assets/theme-toggle-BNzOn3MM.js",
+    "/assets/slot-7NXf8-xc.js",
+    "/assets/sound-gate-CfkfShUa.js",
+    "/assets/stage-game-C4wKokqS.js",
+    "/assets/stage-toggle-CO4fyplQ.js",
+    "/assets/start-card-frame-D6Fpg0gw.js",
+    "/assets/theme-toggle-CZN8niPY.js",
     "/assets/transfer-yxsUxQAu.js",
-    "/assets/ui-theme-RBBZ02KB.js",
-    "/assets/updates-C_Kku7OT.js",
-    "/assets/use-daily-setup-BphlS6On.js",
-    "/assets/use-phone-DDnB72A-.js",
-    "/assets/waitlist-banner-a5TAl0pf.js",
-    "/assets/waitlist-link-uNpGuypT.js"
+    "/assets/ui-theme-DOQDGnSV.js",
+    "/assets/updates-CCyahrWn.js",
+    "/assets/use-daily-setup-r72V_2W2.js",
+    "/assets/use-phone-Cf3SI0vV.js",
+    "/assets/waitlist-banner-6sc-TmuI.js",
+    "/assets/waitlist-link-Bci4u8oo.js"
    ],
    "stylesheets": [
     "/assets/account-DrBUvI2c.css",
@@ -14646,7 +14647,7 @@
     "/assets/outrivia-4B3zeXBr.css",
     "/assets/outrivia-tokens-2s2RyGJW.css",
     "/assets/party-entry-CvHjlNK8.css",
-    "/assets/party-page-ByXYv8Q2.css",
+    "/assets/party-page-DRuB5hc1.css",
     "/assets/party-reveal-DRjeengN.css",
     "/assets/party_-CH8R-d8s.css",
     "/assets/profile-entry-BQWOOFvE.css",
@@ -14665,7 +14666,7 @@
     "/assets/topic-page-YKflNR9W.css",
     "/assets/topic-rating-DjEolx5E.css",
     "/assets/unlimited-card-MkQi_Gpk.css",
-    "/assets/use-end-tabs-C75-Z36s.css",
+    "/assets/use-end-tabs-CpeLSW5g.css",
     "/assets/use-geo-audio-CAioBnBK.css",
     "/assets/use-lobby-CD9NAFsr.css",
     "/assets/waitlist-link-DQ4r9P55.css",
@@ -14887,14 +14888,14 @@
     ]
    },
    "scriptTokens": {
-    "/assets/_game-wABiJVST.js": [
+    "/assets/_game-D2w7tDmr.js": [
      "/api/site-stats"
     ],
-    "/assets/app-store-badge-D7VRaxV0.js": [],
-    "/assets/art-eNAhB2RF.js": [],
-    "/assets/card-menu-button-C3ZcerX0.js": [],
-    "/assets/chunk-failed-BrCCkHKm.js": [],
-    "/assets/client-B22jJ0_D.js": [
+    "/assets/app-store-badge-Ck2_x13H.js": [],
+    "/assets/art-C1LWoA1g.js": [],
+    "/assets/card-menu-button-DXHwJFYD.js": [],
+    "/assets/chunk-failed-DbaYSmDL.js": [],
+    "/assets/client-D4Sl9tcT.js": [
      "/api/party",
      "/api/party/event"
     ]
