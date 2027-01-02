@@ -1,0 +1,80 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "headcount",
+  "editionId": 73,
+  "sourceDate": "2027-01-01",
+  "sourceUrl": "https://headcountgame.com/archive/73",
+  "payload": {
+    "date": "2027-01-01",
+    "party": {
+      "date": "2027-01-01",
+      "number": 73,
+      "questions": [
+        {
+          "type": "split",
+          "text": "Do you make New Year's resolutions?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "crowd": [
+            54,
+            46
+          ]
+        },
+        {
+          "type": "ranking",
+          "text": "What do you want more of next year?",
+          "options": [
+            "Money",
+            "Travel",
+            "Free time",
+            "Sleep"
+          ],
+          "crowd": [
+            60,
+            22,
+            11,
+            7
+          ]
+        },
+        {
+          "type": "typical",
+          "text": "How many years have you been at your current job? (0 if you have no job, or started under a year ago)",
+          "unit": "years",
+          "median": 1
+        },
+        {
+          "type": "underdog",
+          "text": "Honestly, how often do you wash your hands before eating at home?",
+          "options": [
+            "Usually",
+            "Only if they look dirty",
+            "Rarely",
+            "Every time"
+          ],
+          "crowd": [
+            34,
+            34,
+            18,
+            14
+          ]
+        },
+        {
+          "type": "pie",
+          "text": "January gym:",
+          "options": [
+            "Already go",
+            "Not happening",
+            "Start in January"
+          ],
+          "crowd": [
+            40,
+            38,
+            22
+          ]
+        }
+      ]
+    }
+  }
+}

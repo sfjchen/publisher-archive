@@ -1,0 +1,381 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "statlas",
+  "editionId": 36,
+  "sourceDate": "2027-01-02",
+  "sourceUrl": "https://geographido.com/statlas",
+  "payload": {
+    "quizRamp": [
+      [
+        0.9,
+        0.91,
+        0.98
+      ],
+      [
+        0.73,
+        0.77,
+        0.98
+      ],
+      [
+        0.52,
+        0.58,
+        0.94
+      ],
+      [
+        0.27,
+        0.28,
+        0.7
+      ]
+    ],
+    "rounds": [
+      {
+        "answer": {
+          "id": "local-range-vulpes-vulpes",
+          "name": "Red fox range",
+          "definition": "Percentage of land within 350 km in the mapped range of Vulpes vulpes. This measures range, not abundance. Places without data stay flat.",
+          "legend": [
+            "0%",
+            "100%"
+          ],
+          "source": "Faurby et al., PHYLACINE 1.2",
+          "licence": "CC0",
+          "group": "wildlife",
+          "focus": {
+            "lat": 51.6,
+            "lon": 73.7
+          }
+        },
+        "choices": [
+          {
+            "id": "local-range-vulpes-vulpes",
+            "name": "Red fox range",
+            "definition": "Percentage of land within 350 km in the mapped range of Vulpes vulpes. This measures range, not abundance. Places without data stay flat.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 51.6,
+              "lon": 73.7
+            }
+          },
+          {
+            "id": "lang-salishan-languages",
+            "name": "Salishan languages (one location each)",
+            "definition": "Glottolog marks each language at one location, however widely people use it. This map covers the Salishan family of the Pacific North-West. Taller columns mean more distinct languages per 10,000 km², smoothed over about 120 km.",
+            "legend": [
+              "0 per 10,000 km²",
+              "0.95 per 10,000 km² or more"
+            ],
+            "source": "Glottolog",
+            "licence": "CC BY 4.0"
+          },
+          {
+            "id": "local-grows-humulus-lupulus",
+            "name": "Where the hop grows wild",
+            "definition": "Percentage of the land within 350 km in a botanical region where Humulus lupulus is native. Places it was brought to do not count.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          },
+          {
+            "id": "local-rule-british",
+            "name": "Years under British rule",
+            "definition": "How many years each place was part of the British state or its empire, drawn year by year.",
+            "legend": [
+              "0 years",
+              "142 years or more"
+            ],
+            "source": "Cliopatria, Seshat Global History Databank",
+            "licence": "CC BY 4.0",
+            "group": "earth"
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-grows-nelumbo-nucifera",
+          "name": "Where the sacred lotus grows wild",
+          "definition": "Percentage of the land within 350 km in a botanical region where Nelumbo nucifera is native. Places it was brought to do not count.",
+          "legend": [
+            "0%",
+            "100%"
+          ],
+          "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+          "licence": "CC BY 3.0",
+          "group": "plants"
+        },
+        "choices": [
+          {
+            "id": "local-plants-gentiana",
+            "name": "Gentian species",
+            "definition": "How many species of the genus Gentiana are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "32 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          },
+          {
+            "id": "local-grows-nelumbo-nucifera",
+            "name": "Where the sacred lotus grows wild",
+            "definition": "Percentage of the land within 350 km in a botanical region where Nelumbo nucifera is native. Places it was brought to do not count.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          },
+          {
+            "id": "local-soiltype-chernozems",
+            "name": "Chance of black earth",
+            "definition": "How likely the soil is to be a Chernozem, the dark and very fertile soil of the steppes, estimated from soil samples and maps of climate, rock and terrain.",
+            "legend": [
+              "0%",
+              "26% or more"
+            ],
+            "source": "ISRIC SoilGrids 2017",
+            "licence": "ODbL",
+            "group": "earth"
+          },
+          {
+            "id": "summer-temperature",
+            "name": "Temperature of the warmest season",
+            "definition": "Average temperature of the warmest three months, 1981-2010.",
+            "legend": [
+              "−37 °C",
+              "35 °C"
+            ],
+            "source": "CHELSA V2.1 (bio10)",
+            "licence": "CC BY 4.0"
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-cropshare-rice",
+          "name": "Share of crops that are rice",
+          "definition": "Percentage of the harvested land that grows rice, 2020. Places where under 0.5% of the land is harvested stay flat.",
+          "legend": [
+            "0%",
+            "59% or more"
+          ],
+          "source": "CROPGRIDS (Tang et al. 2024)",
+          "licence": "CC BY 4.0",
+          "group": "earth"
+        },
+        "choices": [
+          {
+            "id": "local-cropshare-rice",
+            "name": "Share of crops that are rice",
+            "definition": "Percentage of the harvested land that grows rice, 2020. Places where under 0.5% of the land is harvested stay flat.",
+            "legend": [
+              "0%",
+              "59% or more"
+            ],
+            "source": "CROPGRIDS (Tang et al. 2024)",
+            "licence": "CC BY 4.0",
+            "group": "earth"
+          },
+          {
+            "id": "mate",
+            "name": "Yerba mate plantations",
+            "definition": "Share of the land harvested for yerba mate, 2020.",
+            "legend": [
+              "0% of the land",
+              "3.5% of the land or more"
+            ],
+            "source": "CROPGRIDS v1.07 (Tang et al. 2024)",
+            "licence": "CC BY 4.0"
+          },
+          {
+            "id": "local-diversity-caviidae",
+            "name": "Guinea pig family species",
+            "definition": "Number of species in Caviidae whose mapped ranges include this place. Excludes humans and marine mammals. Places without data stay flat.",
+            "legend": [
+              "0 species",
+              "3 species or more"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": -15.4,
+              "lon": -60.5
+            }
+          },
+          {
+            "id": "local-range-galictis-cuja",
+            "name": "Lesser grison range",
+            "definition": "Percentage of land within 350 km in the mapped range of Galictis cuja. This measures range, not abundance.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": -23.4,
+              "lon": -53.9
+            }
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-range-syncerus-caffer",
+          "name": "African buffalo range",
+          "definition": "Percentage of land within 350 km in the mapped range of Syncerus caffer. This measures range, not abundance.",
+          "legend": [
+            "0%",
+            "100%"
+          ],
+          "source": "Faurby et al., PHYLACINE 1.2",
+          "licence": "CC0",
+          "group": "wildlife",
+          "focus": {
+            "lat": -2.3,
+            "lon": 20.8
+          }
+        },
+        "choices": [
+          {
+            "id": "local-range-canis-aureus",
+            "name": "Golden jackal range",
+            "definition": "Percentage of land within 350 km in the mapped range of Canis aureus. This measures range, not abundance.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 24.8,
+              "lon": 34.4
+            }
+          },
+          {
+            "id": "local-grows-rhizophora-mangle",
+            "name": "Where the red mangrove grows wild",
+            "definition": "Percentage of the land within 350 km in a botanical region where Rhizophora mangle is native. Places it was brought to do not count.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          },
+          {
+            "id": "local-range-syncerus-caffer",
+            "name": "African buffalo range",
+            "definition": "Percentage of land within 350 km in the mapped range of Syncerus caffer. This measures range, not abundance.",
+            "legend": [
+              "0%",
+              "100%"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": -2.3,
+              "lon": 20.8
+            }
+          },
+          {
+            "id": "colour-green-january",
+            "name": "Land that looks green in January",
+            "definition": "Share of the land within about 10 km that looked green in NASA's cloud-free picture of the Earth for January 2004.",
+            "legend": [
+              "no",
+              "all of it"
+            ],
+            "source": "NASA Blue Marble: Next Generation (MODIS, 2004)",
+            "licence": "public domain"
+          }
+        ]
+      },
+      {
+        "answer": {
+          "id": "local-utc-ahead",
+          "name": "How early the day begins",
+          "definition": "Hours ahead of the last place on Earth to start each day, by the standard time on local clocks. Antarctica stays flat.",
+          "legend": [
+            "0 hours",
+            "24 hours"
+          ],
+          "source": "Time Zone Boundary Builder, OpenStreetMap",
+          "licence": "ODbL",
+          "group": "earth"
+        },
+        "choices": [
+          {
+            "id": "local-near-kilimanjaro",
+            "name": "Distance to Mount Kilimanjaro",
+            "definition": "Straight-line distance to Mount Kilimanjaro.",
+            "legend": [
+              "0 km",
+              "14,100 km or more"
+            ],
+            "source": "Wikidata",
+            "licence": "CC0",
+            "group": "distance"
+          },
+          {
+            "id": "local-utc-ahead",
+            "name": "How early the day begins",
+            "definition": "Hours ahead of the last place on Earth to start each day, by the standard time on local clocks. Antarctica stays flat.",
+            "legend": [
+              "0 hours",
+              "24 hours"
+            ],
+            "source": "Time Zone Boundary Builder, OpenStreetMap",
+            "licence": "ODbL",
+            "group": "earth"
+          },
+          {
+            "id": "local-diversity-viverridae",
+            "name": "Civet family species",
+            "definition": "Number of species in Viverridae whose mapped ranges include this place. Excludes humans and marine mammals. Places without data stay flat.",
+            "legend": [
+              "0 species",
+              "5 species or more"
+            ],
+            "source": "Faurby et al., PHYLACINE 1.2",
+            "licence": "CC0",
+            "group": "wildlife",
+            "focus": {
+              "lat": 9.8,
+              "lon": 43.3
+            }
+          },
+          {
+            "id": "local-plants-drosera",
+            "name": "Sundew species",
+            "definition": "How many species of the genus Drosera are native to each botanical region: a country, or a state or province of a large one.",
+            "legend": [
+              "0 species",
+              "11 species or more"
+            ],
+            "source": "Royal Botanic Gardens, Kew, World Checklist of Vascular Plants",
+            "licence": "CC BY 3.0",
+            "group": "plants"
+          }
+        ]
+      }
+    ]
+  }
+}

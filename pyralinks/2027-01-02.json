@@ -1,0 +1,71 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "pyralinks",
+  "editionId": "2027-01-02",
+  "sourceDate": "2027-01-02",
+  "sourceUrl": "https://www.pyralinks.com/",
+  "payload": {
+    "category": "pyraphemes",
+    "nodes": [
+      {
+        "text": "see"
+      },
+      {
+        "text": "k",
+        "clue": "try to find or obtain"
+      },
+      {
+        "text": "the",
+        "clue": "boil or churn; be filled with intense anger"
+      },
+      {
+        "text": "appa",
+        "clue": "10th letter of the Greek alphabet"
+      },
+      {
+        "text": "ava",
+        "clue": "calming kava-root drink originating in the South Pacific"
+      },
+      {
+        "text": "ses",
+        "clue": "statements put forward to be proved; long research papers"
+      },
+      {
+        "text": "ta",
+        "clue": "8th letter of the Greek alphabet"
+      },
+      {
+        "text": "ratus",
+        "clue": "equipment designed to serve a specific function"
+      },
+      {
+        "text": "rel",
+        "clue": "clothing, especially as sold in stores"
+      },
+      {
+        "text": "rice",
+        "clue": "extreme greed for wealth or gain"
+      },
+      {
+        "text": "ilability",
+        "clue": "state of being ready or free to use"
+      },
+      {
+        "text": "sion",
+        "clue": "period devoted to a particular activity"
+      },
+      {
+        "text": "ame",
+        "clue": "plant whose small seeds are used in cooking"
+      },
+      {
+        "text": "boo",
+        "clue": "banned or avoided by social custom"
+      },
+      {
+        "text": "bles",
+        "clue": "flat-topped pieces of furniture; data arranged in rows"
+      }
+    ]
+  }
+}

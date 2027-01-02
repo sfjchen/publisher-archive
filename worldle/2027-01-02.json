@@ -1,0 +1,336 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "worldle",
+  "editionId": "2027-01-02",
+  "sourceDate": "2027-01-02",
+  "sourceUrl": "https://cdn-assets.teuteuf.fr/data/worldle/games/2027/2027-01-02.json",
+  "payload": {
+    "countryCode": "BR",
+    "landmarkData": {
+      "landmarkCode": 148,
+      "imageCode": 1
+    },
+    "factData": {
+      "generalFactCode": 5,
+      "historyFactCode": 4
+    },
+    "bonus": {
+      "neighbours": [
+        "AR",
+        "BO",
+        "CO",
+        "GY",
+        "PY",
+        "PE",
+        "SR",
+        "UY",
+        "VE",
+        "GF"
+      ],
+      "capital": {
+        "capitals": [
+          {
+            "index": 99,
+            "name": "Brasília",
+            "acceptedNames": [
+              "Brasília",
+              "Brasilia",
+              "ブラジリア",
+              "Brasylia"
+            ]
+          }
+        ],
+        "pinpoint": {
+          "rightIds": [
+            "right-99"
+          ],
+          "wrongIds": [
+            "wrong-0",
+            "wrong-1",
+            "wrong-2"
+          ]
+        }
+      },
+      "orientation": {
+        "fromCapitalName": "Brasília",
+        "toCountryCode": "AR",
+        "toCountryName": "Argentina",
+        "toCapitalName": "Buenos Aires",
+        "targetBearingDeg": 205,
+        "targetDistanceKm": 2343
+      },
+      "flag": {
+        "choices": [
+          "BR",
+          "BO",
+          "GF",
+          "GY",
+          "PY",
+          "PE",
+          "AR",
+          "CO"
+        ]
+      },
+      "trivia": {
+        "facts": {
+          "mode": "true",
+          "choices": [
+            "has50Skyscrapers",
+            "top20ChocolateConsumption",
+            "bottom20PopulationDensity",
+            "inCommonwealth"
+          ],
+          "answer": "has50Skyscrapers"
+        },
+        "general": {
+          "question": "For about 150 years, Brazil has been the world's largest producer of _______.",
+          "choices": [
+            "Cocoa",
+            "Tea",
+            "Rubber",
+            "Coffee"
+          ],
+          "answer": "Coffee"
+        },
+        "history": {
+          "question": "With the Golden Law of 13 May 1888, Brazil became the last country in the Americas to abolish _______.",
+          "choices": [
+            "Slavery",
+            "Monarchy",
+            "Conscription",
+            "The Death Penalty"
+          ],
+          "answer": "Slavery"
+        }
+      },
+      "landmark": {
+        "landmarkCode": 148,
+        "imageCode": 1,
+        "name": "Iguazu Falls",
+        "imageChoices": [
+          {
+            "landmarkCode": 148,
+            "imageCode": 1,
+            "countryCode": "BR",
+            "name": "Iguazu Falls"
+          },
+          {
+            "landmarkCode": 439,
+            "imageCode": 1,
+            "countryCode": "HN",
+            "name": "Tegucigalpa Cathedral"
+          },
+          {
+            "landmarkCode": 899,
+            "imageCode": 2,
+            "countryCode": "SD",
+            "name": "Pyramids of Meroe"
+          },
+          {
+            "landmarkCode": 845,
+            "imageCode": 1,
+            "countryCode": "SN",
+            "name": "Mosque of Divinity"
+          }
+        ],
+        "nameChoices": [
+          {
+            "landmarkCode": 148,
+            "imageCode": 1,
+            "countryCode": "BR",
+            "name": "Iguazu Falls"
+          },
+          {
+            "landmarkCode": 407,
+            "imageCode": 2,
+            "countryCode": "GP",
+            "name": "Jardin Botanique de Deshaies"
+          },
+          {
+            "landmarkCode": 243,
+            "imageCode": 2,
+            "countryCode": "CR",
+            "name": "Arenal Volcano"
+          },
+          {
+            "landmarkCode": 151,
+            "imageCode": 2,
+            "countryCode": "IO",
+            "name": "Salomon Islands"
+          },
+          {
+            "landmarkCode": 759,
+            "imageCode": 1,
+            "countryCode": "PE",
+            "name": "Saqsayhuaman"
+          },
+          {
+            "landmarkCode": 583,
+            "imageCode": 4,
+            "countryCode": "LI",
+            "name": "Vaduz Castle"
+          },
+          {
+            "landmarkCode": 536,
+            "imageCode": 1,
+            "countryCode": "KI",
+            "name": "Phoenix Islands Protected Area"
+          },
+          {
+            "landmarkCode": 838,
+            "imageCode": 1,
+            "countryCode": "SA",
+            "name": "Masjid al-Haram"
+          }
+        ]
+      },
+      "emblem": {
+        "choices": [
+          "LA",
+          "FI",
+          "PN",
+          "BR",
+          "JO",
+          "CF",
+          "BL",
+          "BH"
+        ]
+      },
+      "spokenLanguages": {
+        "languages": [
+          {
+            "code": "por",
+            "name": "Portuguese",
+            "percentage": 97.9,
+            "phrase": "Meu nome é"
+          },
+          {
+            "code": "deu",
+            "name": "German",
+            "percentage": 1.9,
+            "phrase": "Ich heiße"
+          }
+        ],
+        "choices": [
+          {
+            "code": "ful",
+            "name": "Fulani"
+          },
+          {
+            "code": "deu",
+            "name": "German"
+          },
+          {
+            "code": "caz",
+            "name": "Canichana"
+          },
+          {
+            "code": "por",
+            "name": "Portuguese"
+          },
+          {
+            "code": "kir",
+            "name": "Kyrgyz"
+          },
+          {
+            "code": "kpe",
+            "name": "Kpelle"
+          },
+          {
+            "code": "jav",
+            "name": "Javanese"
+          },
+          {
+            "code": "mur",
+            "name": "Murle"
+          }
+        ]
+      },
+      "gdp": {
+        "perCapita": 12397,
+        "bracket": "$7.5K - $20K",
+        "comparisonCountries": [
+          {
+            "code": "AR",
+            "name": "Argentina",
+            "gdpPerCapita": 16021
+          },
+          {
+            "code": "CO",
+            "name": "Colombia",
+            "gdpPerCapita": 10726
+          },
+          {
+            "code": "PE",
+            "name": "Peru",
+            "gdpPerCapita": 11498
+          },
+          {
+            "code": "BR",
+            "name": "Brazil",
+            "gdpPerCapita": 12397
+          }
+        ],
+        "highestCode": "AR"
+      },
+      "populationCurrency": {
+        "population": {
+          "value": 214211951,
+          "bracket": "100+ million",
+          "choices": [
+            "< 60 million",
+            "60 - 80 million",
+            "80 - 100 million",
+            "100+ million"
+          ]
+        },
+        "currency": {
+          "name": "Real",
+          "choices": [
+            "Ouguiya",
+            "Peso",
+            "Real",
+            "Dollar"
+          ]
+        }
+      },
+      "populousCities": [
+        {
+          "index": 97,
+          "name": "São Paulo",
+          "population": 11904961
+        },
+        {
+          "index": 98,
+          "name": "Rio de Janeiro",
+          "population": 6730729
+        },
+        {
+          "index": 99,
+          "name": "Brasília",
+          "population": 2996899
+        },
+        {
+          "index": 100,
+          "name": "Fortaleza",
+          "population": 2578483
+        }
+      ],
+      "area": {
+        "choices": [
+          {
+            "code": "BR",
+            "name": "Brazil",
+            "size": 8515767
+          },
+          {
+            "code": "AR",
+            "name": "Argentina",
+            "size": 2780400
+          }
+        ],
+        "largestCode": "BR"
+      }
+    }
+  }
+}

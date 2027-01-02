@@ -1,0 +1,33 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "fermi",
+  "editionId": 160,
+  "sourceDate": "2027-01-02",
+  "sourceUrl": "https://fermi.gg/",
+  "payload": {
+    "rounds": [
+      {
+        "id": "q775",
+        "prompt": "On January 2, 2020, UPS had its busiest returns day of the year. How many returned packages entered its network that day?",
+        "unit": "packages",
+        "answer": 1900000,
+        "source": "UPS, via Retail Dive"
+      },
+      {
+        "id": "q831",
+        "prompt": "Michael Phelps won 23 Olympic gold medals. How long did he spend swimming in the finals he won, all added together?",
+        "unit": "minutes",
+        "answer": 37,
+        "source": "World Aquatics race results",
+        "stopwatch": true
+      },
+      {
+        "id": "q820",
+        "prompt": "Scrooge McDuck swims in his money. How much would it cost to fill an Olympic swimming pool with 1 euro coins?",
+        "unit": "euros",
+        "answer": 1400000000,
+        "source": "European Commission; Zou and Yu (1996)"
+      }
+    ]
+  }
+}

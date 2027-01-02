@@ -1,0 +1,156 @@
+{
+  "format": "publisher-edition/v1",
+  "game": "maptap",
+  "editionId": 925,
+  "sourceDate": "2027-01-02",
+  "sourceUrl": "https://maptap.gg/data/this_day_in_history/January2.js",
+  "payload": {
+    "cities": [
+      {
+        "id": "2027-01-02-conway",
+        "title": "Working Ahead",
+        "name": "San Jose, California, USA",
+        "orangeText": "California's first town, founded in 1777.",
+        "showTriviaPicture": "./assets/January2/conway1.jpeg",
+        "credit": "Charles Rogers / CC BY-SA 2.5",
+        "p2": "./assets/January2/conway1.jpeg",
+        "c2": "Charles Rogers / CC BY-SA 2.5",
+        "p3": "./assets/January2/conway2.jpeg",
+        "c3": "Dicklyon / CC BY-SA 4.0",
+        "p4": "./assets/January2/conway3.jpeg",
+        "c4": "Pauli Rautakorpi / CC BY 3.0",
+        "lat": 37.3323,
+        "lng": -121.8897,
+        "labelLat": 40,
+        "labelLng": -160,
+        "trivia": "Lynn Conway, born January 2, 1938, in Mount Vernon, New York. As a teenager, Lynn loved astronomy and she built her own telescope. She studied electrical engineering, and in 1964, IBM hired her to help design a supercomputer.(p)When a computer gets a long chain of instructions, it wants to execute those instructions in sequence. Lynn invented a way for computers to recognize instructions that could be finished early. So if the computer is waiting for something else to finish, it can work ahead. It's called 'dynamic instruction scheduling', and it is a massive optimization. It is used in (approximately) every high-performance processor.(p)Lynn had struggled with her gender identity since childhood. In 1968, she told IBM that she was transitioning from male to female. IBM fired her. Her marriage ended, and she lost access to her two daughters.(p)At 30, Lynn started over, as a contract programmer. She couldn't tell prospective employers about her accomplishments without revealing her past.(p)By 1973, she had worked her way into Xerox's Palo Alto Research Center. As computer chips became more complex, designing them was becoming incredibly difficult. Lynn and a Caltech professor named Carver Mead developed a way that dramatically simplified the process. We call it the Mead-Conway VLSI design revolution.(p)For decades, we didn't realize Lynn was the same person who worked at both IBM and Xerox. In ~2000, Lynn began publicly telling her story. In 2020, IBM formally apologized and presented her with its Lifetime Achievement Award.",
+        "sources": [
+          "https://computerhistory.org/blog/in-memoriam-lynn-conway-1938-2024/",
+          "https://record.umich.edu/articles/obituary-lynn-conway/",
+          "https://en.wikipedia.org/wiki/Lynn_Conway"
+        ]
+      },
+      {
+        "id": "2027-01-02-borges",
+        "title": "The Library of Babel",
+        "name": "Buenos Aires, Argentina",
+        "orangeText": "Founded twice, in 1536 and 1580.",
+        "showTriviaPicture": "./assets/January2/borges1.jpeg",
+        "credit": "Grete Stern / Public domain",
+        "p2": "./assets/January2/borges1.jpeg",
+        "c2": "Grete Stern / Public domain",
+        "p3": "./assets/January2/borges2.jpeg",
+        "c3": "ProtoplasmaKid / CC BY-SA 4.0",
+        "p4": "./assets/January2/borges3.jpeg",
+        "c4": "Jorge Royan / CC BY-SA 3.0",
+        "p5": "./assets/January2/borges3.jpeg",
+        "c5": "Jorge Royan / CC BY-SA 3.0",
+        "lat": -34.6037,
+        "lng": -58.3816,
+        "labelLat": 40,
+        "labelLng": -30,
+        "trivia": "Jorge Luis Borges, born August 24, 1899, in Buenos Aires, Argentina. His father had a massive personal library, and Jorge spent much of his childhood reading. In the late 1930s, Jorge got a job working at the municipal library. In 1941, he published a short science fiction story called \"The Library of Babel\". (p)In the story, he imagined a library the size of the universe. Every book had 410 pages, and in them, there was every combination of letters possible to assemble.(p)How many books is that? Every book would have 1,312,000 characters. Jorge used a 25 symbol alphabet ... with that, the number of books in this library = 25^1,312,000, or, a number that is 1,834,098 digits long. That's more books than the number of atoms in the universe. By a lot. I'd tell you how many universes you would need ... but that number has 1,834,018 digits in it.(p)What's in the library? Everything. Somewhere, there is a book that describes every moment of your life, including the moments that haven't happened yet. There are cures for diseases we haven't discovered. There are answers to virtually every question humanity has ever asked. (p)In the story, when the inhabitants of the library realize this, they're overjoyed. People abandon their homes and set off in search of answers. But there's a problem ... for every book that contains a truth, there are countless more that contain slightly different versions of that truth.(p)Jorge had imagined a future problem ... what happens when you have access to virtually unlimited information, but no reliable way of knowing which of it is true?",
+        "sources": [
+          "https://en.wikipedia.org/wiki/The_Library_of_Babel",
+          "https://interestingliterature.com/2021/07/jorge-luis-borges-the-library-of-babel-summary-analysis/",
+          "https://www.lanacion.com.ar/cultura/los-anos-desconocidos-grises-luminosos-borges-biblioteca-nid2188266/"
+        ]
+      },
+      {
+        "id": "2027-01-02-schmidt",
+        "title": "Where Eels Come From",
+        "name": "Hamilton, Bermuda",
+        "orangeText": "Took over as Bermuda's capital in 1815.",
+        "showTriviaPicture": "./assets/January2/johannes2.jpeg",
+        "credit": "Public domain",
+        "p2": "./assets/January2/johannes2.jpeg",
+        "c2": "Public domain",
+        "p3": "./assets/January2/johannes2.jpeg",
+        "c3": "Public domain",
+        "p4": "./assets/January2/johannes3.jpeg",
+        "c4": "Kils / CC BY-SA 3.0",
+        "p5": "./assets/January2/johannes4.jpeg",
+        "c5": "Reaperman / CC BY-SA 4.0",
+        "lat": 32.2942,
+        "lng": -64.7839,
+        "labelLat": 30,
+        "labelLng": -90,
+        "trivia": "For thousands of years, people wondered where eels came from. The rivers and lakes of Europe were full of them, but nobody could find their eggs, and nobody had ever seen them reproduce. Aristotle believed they spontaneously emerged from mud. (p)Johannes Schmidt, born January 2, 1877, in Denmark. In 1896, Italian scientists discovered that a transparent, leaf-shaped fish in the ocean was actually a baby eel. Mystery solved? Eels reproduce somewhere deep in the Mediterranean.(p)In 1904, while collecting specimens west of the Faroe Islands, Johannes caught one of these baby eels, nowhere near the Mediterranean. He thought to himself ... if he could keep finding smaller and smaller baby eels, eventually, he'd find the spot where they were born.(p)And so, for the next 18 years, that's what he did. Johannes collected thousands of baby eel specimens from across the Atlantic. He recruited ship captains to help him. The farther west he went, the smaller the eels became. In 1922, Johannes published his discovery.(p)European eels are born in the Sargasso Sea, southeast of Bermuda, thousands of miles from the European rivers where they spent most of their lives. Even today, no one has ever seen a European eel spawn, or found one of its eggs in the wild.",
+        "sources": [
+          "https://www.lindahall.org/about/news/scientist-of-the-day/johannes-schmidt/",
+          "https://www.nature.com/articles/s41598-022-19248-8",
+          "https://en.wikipedia.org/wiki/Eel_life_history"
+        ]
+      },
+      {
+        "id": "2027-01-02-therese",
+        "title": "The Little Way",
+        "name": "Le Mans, France",
+        "orangeText": "Wilbur Wright's first public flights, 1908.",
+        "showTriviaPicture": "./assets/January2/therese1.jpeg",
+        "credit": "Public domain",
+        "p2": "./assets/January2/therese2.jpeg",
+        "c2": "Enrico Canè (attributed) / Public domain",
+        "p3": "./assets/January2/therese3.jpeg",
+        "c3": "Céline Martin / Public domain",
+        "p4": "./assets/January2/therese4.jpeg",
+        "c4": "Céline Martin / Public domain",
+        "p5": "./assets/January2/therese4.jpeg",
+        "c5": "Céline Martin / Public domain",
+        "lat": 48.0042,
+        "lng": 0.1969,
+        "labelLat": 20,
+        "labelLng": 30,
+        "trivia": "Therese of Lisieux, born January 2, 1873, in Alençon, France, just north of Le Mans. She was the youngest of 9 children. When Therese was 4, her mom died of breast cancer. Her older sister Pauline became like a mother to her, but when Therese was 9, Pauline left to become a nun. Therese was devastated. (p)At 14, Therese wanted to join the same convent, but she was told she was too young. That year, her father took her on a pilgrimage to Rome ... where she got to meet the Pope. She was told not to talk to him. She knelt before Pope Leo XIII and begged him to let her become a nun at 15. Guards had to carry her away. A few months later, she entered the convent. (p)Therese dreamed of becoming a saint. But how could someone do something extraordinary from a convent? She decided that instead of doing great things, she would do little things ... with great love.(p)There was a nun who irritated her, so Therese made a point of seeking her out and being kind to her. When another nun repeatedly splashed dirty laundry water in her face, she resisted the urge to wipe it off. She decided she liked this \"new kind of sprinkling\".(n)(n)She called this philosophy \"the Little Way\". (p)Therese died at 24 from tuberculosis. But over the previous few years, she had written about her life and her philosophy. A year after her death, the convent published 2,000 copies of her autobiography, \"Story of a Soul\". It became an international sensation, and would sell millions of copies in dozens of languages. In 1925, she was declared a saint. ",
+        "sources": [
+          "https://www.gutenberg.org/ebooks/16772",
+          "https://archives.carmeldelisieux.fr/en/naissance-dune-sainte/lhistoire-du-ame/la-fabrication-de-lhistoire-dune-ame/",
+          "https://en.wikipedia.org/wiki/Th%C3%A9r%C3%A8se_of_Lisieux"
+        ]
+      },
+      {
+        "id": "2027-01-02-lucian",
+        "title": "A True Story",
+        "name": "Şanlıurfa, Türkiye",
+        "orangeText": "Göbekli Tepe is 12 km away, ~11,000 years old.",
+        "showTriviaPicture": "./assets/January2/lucian1.jpeg",
+        "credit": "William Faithorne / Public domain",
+        "p2": "./assets/January2/lucian1.jpeg",
+        "c2": "William Faithorne / Public domain",
+        "p3": "./assets/January2/lucian1.jpeg",
+        "c3": "William Faithorne / Public domain",
+        "p4": "./assets/January2/lucian2.jpeg",
+        "c4": "William Strang / Public domain",
+        "p5": "./assets/January2/lucian2.jpeg",
+        "c5": "William Strang / Public domain",
+        "lat": 37.1583,
+        "lng": 38.7917,
+        "labelLat": 33,
+        "labelLng": 90,
+        "trivia": "Lucian of Samosata, born ~125 CE in the Roman province of Syria (modern-day Türkiye). Lucian became a writer, and he was irritated with other authors ... their books had ridiculous stories about their travels that couldn't possibly be true. (p)Lucian decided to write a story of his own. He called it \"A True Story\", and then he promptly told his readers that the only true thing in the book was that he was lying.(p)In the story, Lucian and his crew of 50 sail west into the Atlantic Ocean, beyond the known world. A massive whirlwind lifts their ship out of the water, and for 7 days and nights, they sail through the sky. On the 8th day, they land on a giant, glowing, spherical island. That night, looking down, they can see the Earth below them. They had landed on the Moon.(p)They're captured by soldiers riding enormous three-headed vultures and brought before the king of the Moon. It turns out the inhabitants of the Moon are at war with the inhabitants of the Sun over who gets to colonize Venus. Giant spiders spin a web between the Moon and Venus as the battlefield.(p)Was this the first science fiction story ever written? Historians debate it, but thankfully, this is MapTap, so, I can answer clearly. Yes. It definitely was.(n)(n)If you decide to quote MapTap at dinner tonight, you might want to go with 'maybe'. ",
+        "sources": [
+          "https://www.gutenberg.org/files/45858/45858-h/45858-h.htm",
+          "https://publicdomainreview.org/essay/lucians-trips-to-the-moon/",
+          "https://en.wikipedia.org/wiki/A_True_Story"
+        ]
+      }
+    ],
+    "readOrder": [
+      "2027-01-02-conway",
+      "2027-01-02-borges",
+      "2027-01-02-schmidt",
+      "2027-01-02-therese",
+      "2027-01-02-lucian"
+    ],
+    "scoring": {
+      "_comment": "Round-scoring floors read at runtime by web (index.html/beta.html via js/scoring-config.js) AND iOS (ScoringConfig.swift). Edit roundScoring below to change scoring on BOTH platforms at once — no app release needed. Clients fall back to their built-in defaults (country 25 / continent 10 / cap 80) if this file is unreachable. iOS only picks up changes once a build containing ScoringConfig.swift is live and adopted.",
+      "version": 2,
+      "updated": "2026-06-19",
+      "roundScoring": {
+        "countryFloor": 25,
+        "continentFloor": 10,
+        "scoreCap": 80
+      }
+    }
+  }
+}
